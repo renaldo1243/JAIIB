@@ -69,4 +69,4 @@ def S(ch, stem, correct, wrongs, expl, fixed=False):
 
 def is_basic(q):
     s = q['s']
-    return (not q['id'].startswith('AF-May26')) and (not q['id'].startswith('AF-H')) and len(s) < 170 and '\n' not in s
+    return (not q.get('src','').startswith('PYQ')) and (not q['id'].startswith('AF-H')) and len(s) < 170 and '\n' not in s

@@ -222,7 +222,7 @@ function buildDaily(){
 }
 function isDrill(q){return SUB==='AFM'?q.lv==='exam':/^(IE|RB)-G-/.test(q.id)}
 function buildTopic(ch,lv){
-  const all=BANK.filter(q=>q.ch===ch&&(!lv||q.lv===lv));
+  const all=BANK.filter(q=>q.ch===ch&&(!lv||(lv==='pyq'?/^PYQ/.test(q.src||''):q.lv===lv)));
   const unseen=shuffle(all.filter(q=>!card(q.id)));
   const weak=shuffle(all.filter(q=>card(q.id)&&card(q.id).b<3));
   const rest=shuffle(all.filter(q=>card(q.id)&&card(q.id).b>=3));
@@ -237,7 +237,7 @@ function buildNew(ch){
 function newCardHtml(){
   const all=BANK.filter(q=>isDrill(q)); if(!all.length) return '';
   const left=all.filter(q=>!card(q.id)).length;
-  return `<section class="card"><div class="eyebrow">${SUB==='AFM'?'Beat the examiner':'Beyond past papers'}</div><h2>${SUB==='AFM'?'Exam level':'New-angle questions'}</h2><p style="margin:0">${all.length} ${SUB==='AFM'?'questions at the level of the real paper: May 2026 questions and May 2026-style cases. Each chapter also has a Basic set for revision.':'questions on facts that past papers have <b>not</b> asked yet — the likely new questions.'} <b>${left}</b> not tried yet.</p><div class="row"><button class="primary" id="newall">${SUB==='AFM'?'Practise 20 exam-level questions':'Practise 20 new-angle questions'}</button></div><p class="note">Also available chapter-wise: the “${SUB==='AFM'?'Exam level':'New angle'}” button next to each chapter.</p></section>`;
+  return `<section class="card"><div class="eyebrow">${SUB==='AFM'?'Beat the examiner':'Beyond past papers'}</div><h2>${SUB==='AFM'?'Exam level':'New-angle questions'}</h2><p style="margin:0">${all.length} ${SUB==='AFM'?'questions at the level of the real paper: past-paper questions from May 2023 to May 2026 (each marked with its paper) and original cases, each marked with the past-paper question it is based on. Use “Past papers” in a chapter to do only the real questions.':'questions on facts that past papers have <b>not</b> asked yet — the likely new questions.'} <b>${left}</b> not tried yet.</p><div class="row"><button class="primary" id="newall">${SUB==='AFM'?'Practise 20 exam-level questions':'Practise 20 new-angle questions'}</button></div><p class="note">Also available chapter-wise: the “${SUB==='AFM'?'Exam level':'New angle'}” button next to each chapter.</p></section>`;
 }
 function mistakes(){return BANK.filter(q=>{const c=card(q.id);return c&&c.lw})}
 
@@ -426,7 +426,7 @@ function render(){
       ledger+=`<div class="ch"><span class="code">${c}</span><div class="name"><div>${esc(CH[c])}</div>
       <div class="bar" title="${s.solid} solid, ${s.learn} learning, ${s.weak} to fix, of ${s.n}"><i class="s" style="width:${pct(s.solid)}%"></i><i class="l" style="width:${pct(s.learn)}%"></i><i class="w" style="width:${pct(s.weak)}%"></i></div>
       <div class="note">${s.seen}/${s.n} attempted${s.weak?` · <span style="color:var(--bad)">${s.weak} to fix</span>`:''}</div></div>
-      <div class="act"><button data-notes="${c}">Notes</button>${SUB==='AFM'?`<button data-basic="${c}">Basic ${BANK.filter(q=>q.ch===c&&q.lv==='basic').length}</button>`:`<button data-topic="${c}">Practise all ${s.n}</button>`}${BANK.some(q=>q.ch===c&&isDrill(q))?`<button data-new="${c}">${SUB==='AFM'?'Exam level':'New angle'} ${BANK.filter(q=>q.ch===c&&isDrill(q)).length}</button>`:''}<button class="studied" data-st="${c}" aria-pressed="${st}" title="Include in daily quiz">${st?'✓ Studied':'Mark studied'}</button></div></div>`});
+      <div class="act"><button data-notes="${c}">Notes</button>${SUB==='AFM'?`<button data-pyq="${c}">Past papers ${BANK.filter(q=>q.ch===c&&/^PYQ/.test(q.src||'')).length}</button>`:`<button data-topic="${c}">Practise all ${s.n}</button>`}${BANK.some(q=>q.ch===c&&isDrill(q))?`<button data-new="${c}">${SUB==='AFM'?'Exam level':'New angle'} ${BANK.filter(q=>q.ch===c&&isDrill(q)).length}</button>`:''}<button class="studied" data-st="${c}" aria-pressed="${st}" title="Include in daily quiz">${st?'✓ Studied':'Mark studied'}</button></div></div>`});
   });
   app.innerHTML=hdr+`
   <section class="card today"><div class="eyebrow">Today · ${new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'short'})}</div><h2>Daily quiz</h2>${todayBody}</section>
@@ -447,7 +447,7 @@ function render(){
   <p class="note" id="sync">${esc(syncMsg)}</p>`;
   app.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{const c=b.dataset.st; const i=S.studied.indexOf(c); if(i<0) S.studied.push(c); else S.studied.splice(i,1); save(); render()});
   app.querySelectorAll('[data-topic]').forEach(b=>b.onclick=()=>start('topic',buildTopic(b.dataset.topic),b.dataset.topic));
-  app.querySelectorAll('[data-basic]').forEach(b=>b.onclick=()=>start('topic',buildTopic(b.dataset.basic,'basic'),b.dataset.basic));
+  app.querySelectorAll('[data-pyq]').forEach(b=>b.onclick=()=>start('topic',buildTopic(b.dataset.pyq,'pyq'),b.dataset.pyq));
   app.querySelectorAll('[data-new]').forEach(b=>b.onclick=()=>start('new',buildNew(b.dataset.new),b.dataset.new));
   on2('newall',()=>start('new',buildNew(null)));
   app.querySelectorAll('[data-notes]').forEach(b=>b.onclick=()=>notesView(b.dataset.notes));
@@ -472,6 +472,7 @@ function srcTag(q){
   const s=q.src||'';
   if(/^PYQ/.test(s)){const when=s.replace(/^PYQ\s*·\s*/,'').replace(/\(.*?\)/g,'').trim();return `<div class="pyq">★ Previous-year question · asked in ${esc(when)}</div>`}
   if(/^New angle/.test(s)) return `<div class="srcl">New angle · not asked in past papers yet</div>`;
+  if(/\(original\) · /.test(s)) return `<div class="srcl">${esc(s)}</div>`;
   if(/^Trap drill/.test(s)) return `<div class="srcl">Trap drill · the wrong options are classic exam traps</div>`;
   if(/May 2026 exam style/.test(s)) return `<div class="srcl">Exam-style case · written like the May 2026 paper</div>`;
   return `<div class="srcl">${esc(s.split('·')[0].trim()||'Practice')} · original practice question</div>`;
