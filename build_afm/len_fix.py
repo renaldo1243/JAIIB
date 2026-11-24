@@ -444,3 +444,17 @@ FIX.update({
 'AF-H-C10-03': {"₹20 profit at ₹540; loss limited to the ₹20 premium at ₹480": "₹20 profit at ₹540; ₹20 loss at ₹480"},
 'AF-H-D6-05': {"Performance (outcome) budgeting": "Performance budgeting", "Fixed budgeting": "Flexible budgeting"},
 })
+FIX.update({
+'AF-H-C7-13': {"Long gestation and payback periods, high debt-equity and exposure to cost overruns and policy risk": "Long gestation, high debt-equity and cost-overrun risk",
+  "Short implementation periods and low leverage": "Short implementation periods and low leverage overall",
+  "Guaranteed returns from the government on every project": "Guaranteed government returns on every such project",
+  "Repayment from the sponsor's other businesses": "Assured repayment from the sponsor's other businesses"},
+'AF-H-D1-12': {"Firms and LLPs pay a flat 30% (plus surcharge, if any, and cess); slabs and the 87A rebate don't apply": "A flat 30% plus cess; no slabs and no 87A rebate",
+  "The LLP pays slab rates like an individual": "Slab rates like an individual, with the 87A rebate",
+  "The LLP is exempt as partners pay tax on their share": "Exempt, as the partners pay tax on their shares",
+  "The LLP pays 25% if turnover is below ₹400 crore": "A flat 25%, as turnover is below ₹400 crore"},
+'AF-H-D2-11': {"GST of ₹1,800 on the processing fee only; loan interest is exempt": "₹1,800 on the fee only; interest is exempt",
+  "GST of ₹23,400 on both amounts": "₹23,400 at 18% on both fee and interest",
+  "GST of ₹1,200 on the fee at 12%": "₹1,200 on the fee at 12%; interest exempt",
+  "No GST, as banking services are exempt": "Nil, as all banking services are exempt"},
+})

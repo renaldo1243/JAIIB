@@ -15,7 +15,7 @@ for c in CHAPTERS:
         built.append(c)
 import pyq_may26  # adds PYQs
 import pyq_edutap  # May 2023 - Nov 2025 recalled papers
-for tf in ['trap_A','trap_B','trap_C','trap_D','case_A','case_B','case_C','case_D']:
+for tf in ['trap_A','trap_B','trap_C','trap_D','case_A','case_B','case_C','case_D','case_E']:
     if os.path.exists(os.path.join(os.path.dirname(__file__), tf+'.py')):
         importlib.import_module(tf)
 
@@ -65,6 +65,33 @@ for q in bank:
     # explanations must not reference option letters
     assert not re.search(r'\b(option|Option) [A-D]\b|(?<![A-Za-z])\(?[A-D]\) is', q['w']), ('letter ref', q['id'], q['w'][:80])
 notes = {c: qb.NOTES[c] for c in built}
+# ---- "Asked in all past papers" box on every chapter ----
+import coverage, html as _h
+GAPFACTS = {
+ 'A1': ['<b>Sec 129(5), Companies Act:</b> if financial statements do not follow an accounting standard, disclose (i) the deviation, (ii) the reasons and (iii) the financial effect. (May 2023)',
+        '<b>Inflation accounting</b> corrects distortions caused by price changes; <b>fair value accounting</b> uses current market values; <b>management accounting</b> covers cost accounting and budgeting. (Oct 2023)'],
+ 'B4': ['<b>Cash flow statement</b> is required for all companies <b>except</b> one-person companies, small companies and dormant companies (Sec 2(40)). (Nov 2025)'],
+ 'C5': ['The rupee rate is <b>market-determined</b>; RBI does not fix it, it only intervenes to curb volatility. (Oct 2023)'],
+ 'C7': ['<b>Capital investment decisions</b> are long-term, involve large outlays and are <b>not easily reversible</b>. Inventory level is a working-capital decision, not a capital investment decision. (Oct 2024)',
+        '<b>Infrastructure projects</b>: long implementation, gestation and payback periods and high debt-equity, so <b>higher</b> risk for lenders, not lower. (May 2023, Oct 2024)'],
+ 'C9': ['<b>Internal source</b> of finance = retained earnings (and depreciation provisions). Factoring, trade credit and debentures are external. (Oct 2024)',
+        'Banks give MSE working-capital limits of at least <b>20% of projected annual turnover</b> for borrowers with fund-based limits up to <b>₹5 crore</b>. (May 2023)'],
+ 'D1': ['<b>Firms and LLPs</b> pay a flat <b>30%</b> (plus surcharge and cess); no slabs, no 87A rebate. (Oct 2024, asked twice)'],
+ 'D2': ['GST on <b>banking services</b> (fund transfer, processing fees) is <b>18%</b>; interest on loans is exempt. (May 2023)',
+        'Interest on late GST payment is <b>18% p.a.</b> from the <b>day after</b> the due date till payment. (May 2023, Nov 2025)'],
+ 'D3': ['<b>Linear programming</b>: a mathematical/graphical technique for allocating scarce resources to maximise profit or minimise cost. (Oct 2023)'],
+}
+_cov = coverage.compute(bank, notes)
+for c in built:
+    rows = [r for r in _cov if r[0] == c and r[2] > 0]
+    if not rows and c not in GAPFACTS: continue
+    trs = ''.join(f"<tr><td>{_h.escape(n)}</td><td>{', '.join(s.replace(' 20', ' ') for s in ss)}</td><td>{k}</td></tr>" for _, n, k, ss, _i, _o in sorted(rows, key=lambda r: -len(r[3])))
+    box = ('<h3>Asked in past papers (May 2023 – May 2026)</h3>'
+           '<p class="small">Every concept below appeared in at least one recalled paper. All of these past questions are in the app under <b>Past papers</b> for this chapter.</p>'
+           + (f'<table class="small"><tr><th>Concept</th><th>Papers</th><th>Qs</th></tr>{trs}</table>' if trs else '')
+           + (('<p class="small"><b>Also asked — facts to know:</b></p><ul class="small">' + ''.join(f'<li>{f}</li>' for f in GAPFACTS[c]) + '</ul>') if c in GAPFACTS else ''))
+    h = notes[c]; i = h.find('<h3>')
+    notes[c] = (h[:i] + box + h[i:]) if i >= 0 else (box + h)
 json.dump(bank, open(os.path.join(out_dir, 'bank_afm.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 json.dump(notes, open(os.path.join(out_dir, 'notes_afm.json'), 'w'), ensure_ascii=False, separators=(',', ':'))
 cnt = Counter(q['ch'] for q in bank)
