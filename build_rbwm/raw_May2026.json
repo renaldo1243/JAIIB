@@ -1,0 +1,968 @@
+[
+{
+"sess": "May 2026",
+"n": 1,
+"s": "Consider the following statements regarding the core characteristics of retail and\ncorporate banking:\nI. Retail banking is characterized by a high volume of low-value transactions.\nII. Corporate banking requires highly customized financial products tailored to specific client\nneeds.\nIII. Retail banking risk is highly concentrated, whereas corporate banking risk is highly\ndiversified.\nWhich of the statements given above are correct?",
+"o": [
+"I and II only",
+"II and III only",
+"I and III only",
+"I, II, and III"
+],
+"ans": "A",
+"w": "Statement I is correct because retail banking serves millions of individual consumers, leading to a high frequency of small-value transactions. Statement II is correct because large corporations have complex operational needs that require customized, structured solutions rather than standard, off-the-shelf products. Statement III is incorrect because it reverses the actual risk profiles. Retail banking risk is highly diversified across millions of independent individual borrowers.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 2,
+"s": "An institutional bank records the following balance sheet and income details:\nI. Total Assets at Start of Fiscal Year: Rs 4,500,000\nII. Total Assets at End of Fiscal Year: Rs 5,500,000\nIII. Net Income for the Year: Rs 75,000\nCalculate the bank's Return on Asset (ROA) based on the Average Total Assets.",
+"o": [
+"1.36%",
+"1.50%",
+"1.67%",
+"1.88%"
+],
+"ans": "B",
+"w": "Step-by-step: 1. Calculate Average Total Assets Average Total Asset = (Assets in Starting + Assets in Ending)/2 = (45,00,000 +55,00,000)/2 = 5,000,000 2. Calculate ROA ROA = Net Income /Average Total Assets = 75,000/5,000,000 = 0.015 or 1.50%",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 3,
+"s": "Vikas Bank Ltd. is an old-generation private sector bank in India with a strong traditional\ncustomer base. Currently, the bank treats retail banking as a secondary activity embedded\nwithin its overall organizational framework rather than as a focused, standalone business\nmodel. The bank’s operations are heavily segmented into distinct, specialized functional\ndivisions like accounting, marketing, and planning, each governed by its own department\nmanager and a rigid chain of command. Confronted by fierce competition from new-\ngeneration private sector banks, the management of Vikas Bank Ltd. is reviewing its\ncorporate structure. The board is evaluating a proposal to transition toward a modern\nsystem. This new system would divide the bank into autonomous, flexible, and profit-\ncentric entities. These entities would focus exclusively on specific product offerings and\ntargeted market segments using Management by Objectives (MBO). During the board\nmeeting, a director suggests a third alternative: a unified setup that combines all socio-\neconomic aspects across business lines into a single, cohesive framework to drive cost\nefficiency and risk reduction through sheer scale.\nIf Vikas Bank Ltd. adopts the proposal to establish autonomous profit centers using a\nmodular strategy for targeted profits, which model will it implement, and which peer group\nprimarily adopts this approach?",
+"o": [
+"Integrated Approach; Primarily adopted by smaller businesses.",
+"Departmental Approach; Generally followed by Public Sector Banks in India.",
+"Strategic Business Unit (SBU) Approach; Followed by all foreign banks and new-generation\nprivate sector banks.",
+"Strategic Business Unit (SBU) Approach; Followed exclusively by old-generation\nconservative private sector banks"
+],
+"ans": "C",
+"w": "The Case Scenario States: \"The board is evaluating a proposal to transition toward a modern system. This new system would divide the bank into autonomous, flexible, profit- centric entities. These entities would focus exclusively on specific product offerings and targeted market segments using Management by Objectives (MBO).\" Strategic Business Unit (SBU) Approach: It defines the business as divided into SBUs which are \"profit center’s focusing on product offering and market segment.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 4,
+"s": "The structuring of a retail banking business model is not a random setup; rather, it\nfundamentally depends on the bank's strategic vision. Which of the following internal\nstrategic factors primarily dictate how a bank structures its retail business model?\n1. Corporate Objectives\n2. Business Projection\n3. Business Mix",
+"o": [
+"Only 1 and 2",
+"Only 2 and 3",
+"Only 1 and 3",
+"All 1, 2, and 3"
+],
+"ans": "D",
+"w": "A bank’s choice of organizational structure (e.g., SBU, Departmental, or Integrated) is directly driven by its long-term strategic goals (corporate objectives), future growth estimations (business projections), and the combination of products or asset-liability targets it wants to focus on (business mix).",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 5,
+"s": "Consider the following services related to Para Banking:\n1. Current Deposit\n2. Bancassurance\n3. Portfolio Management\n4. Depository Service\n5. Mortgage Loan\nWhich of the above are included under Para Banking?",
+"o": [
+"1, 2 and 3 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4 only",
+"2, 3, 4 and 5 only\nE. 1, 2, 3, 4 and 5"
+],
+"ans": "B",
+"w": "Current Deposit: This is a core commercial banking function (accepting demand deposits), not an ancillary or para-banking service. Bancassurance (Included): This refers to the selling of insurance products through bank branches. It is explicitly classified by the Reserve Bank of India (RBI) as a para-banking activity. Portfolio Management (Included): Providing investment and asset portfolio management services to clients is a non-core, fee-based service under RBI's Para Banking Master Circular.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 6,
+"s": "Consider the following statements related to banks’ profitability and Cash Reserve\nRatio:\n1. Traditional measures of profitability include Return on Assets (ROA) and Return on Equity\n(ROE).\n2. Commercial banks get CRR at 3% from RBI.\n3. Banks can increase their profit by using leverage.\n4. Commercial banks maintain CRR with RBI.\nWhich of the above statements is NOT true?",
+"o": [
+"1 ,2 and 3 Only",
+"2,3 and 4 Only",
+"1 and 2 Only",
+"2 Only"
+],
+"ans": "B",
+"w": "measures of profitability. ROA shows how efficiently a bank is using its assets to earn profit, while ROE shows how efficiently a bank is using shareholders’ equity to generate profit. Therefore, both are important indicators for measuring the profitability performance of banks. Reserve Ratio. It is the portion of a bank’s deposits that the bank has to keep with the Reserve Bank of India (RBI) in the form of cash balance. Hence, CRR is not an amount received by banks from RBI. It is a mandatory reserve that banks maintain with RBI.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 7,
+"s": "Consider the following statements regarding Asset-Based Securitization:\n1. Asset-Based Securitization may cover auto loans.\n2. Asset-Based Securitization may cover personal loans.\n3. Asset-Based Securitization may cover housing loans.\nWhich of the above statements is/are correct?",
+"o": [
+"1 and 3 only",
+"1 and 2 only",
+"2 and 3 only",
+"1, 2 and 3 only"
+],
+"ans": "D",
+"w": "Statement 1 is correct: Asset-Based Securitization may cover auto loans. In this, loans given for vehicles can be pooled together and converted into marketable securities. Statement 2 is correct: Asset-Based Securitization may cover personal loans. These loans can also be grouped and converted into securities backed by the repayment cash flows from borrowers. Statement 3 is correct: Asset-Based Securitization may cover housing loans. Housing loans can be securitized because they generate regular repayment flows through EMIs.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 8,
+"s": "Consider the following statements regarding cases that are not included under Genuine\nDefault:\n1. The borrower is waiting for a loan waiver by the Government.\n2. The borrower faces difficulty due to environmental change.\n3. The borrower faces difficulty due to technological change.\nWhich of the above are not included under Genuine Default?",
+"o": [
+"1 only",
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only\nE. 1, 2 and 3"
+],
+"ans": "A",
+"w": "Analysis of Each Statement The borrower is waiting for a loan waiver by the Government (Not Included under Genuine Default): This case constitutes an intentional or tactical delay in repayment. Even if the borrower has the capacity to pay, they choose to withhold funds in expectation of state relief. Because the lack of repayment stems from intent rather than an absolute, unavoidable lack of cash flow, it is not a genuine default. Instead, it is treated as a wilful r strategic default.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 9,
+"s": "At which stage of the Product Life Cycle do product sales pick up and the product is\nlikely to break even?",
+"o": [
+"Introduction Stage",
+"Growth Stage",
+"Maturity Stage",
+"Decline Stage"
+],
+"ans": "B",
+"w": "low, and heavy promotional expenses are incurred. So, break-even is usually not reached at this stage. At this stage, sales increase rapidly, demand rises, and the firm begins to recover its earlier costs. Therefore, the product is likely to break even during this stage. starts slowing down. Break-even would generally have been achieved earlier. market saturation.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 10,
+"s": "Consider the following statements regarding the National Automated Clearing House\n(NACH):\n1. NACH was established on May 1, 2016 by NPCI.\n2. NACH is meant only for banks and financial institutions and does not cover corporates and\nGovernment.\n3. NACH facilitates bulk payments such as subsidies, dividends, interest, salary and pension.\n4. The Aadhaar Payment Bridge (APB) System under NACH was developed by NPCI and\nsupports the success of Direct Benefit Transfer using Aadhaar.\nWhich of the above statements are correct?",
+"o": [
+"1 and 2 only",
+"1, 3 and 4 only",
+"2, 3 and 4 only",
+"1, 2 and 3 only"
+],
+"ans": "B",
+"w": "Statement 1 is correct: NACH was established on May 1, 2016 by the National Payments Corporation of India (NPCI). Statement 2 is incorrect: NACH is not meant only for banks and financial institutions. It is for banks, financial institutions, corporate and Government. Statement 3 is correct: NACH supports bulk payments such as subsidies, dividends, interest, salary and pension. Statement 4 is correct: The Aadhaar Payment Bridge (APB) System was developed by NPCI and it facilitates the success of Direct Benefit Transfer (DBT) using Aadhaar.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 11,
+"s": "Consider the following statements regarding Fixed Obligation to Income Ratio (FOIR):\n1. FOIR is considered for borrowers from the salaried class.\n2. FOIR helps ensure that the borrower has a minimum net take-home pay after meeting\nfixed obligations.\n3. FOIR encourages borrowers to resort to excessive borrowing.\n4. FOIR is used to check whether the borrower can manage repayment obligations without\nfinancial stress.\nWhich of the above statements are correct?",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1, 2 and 4 only",
+"1, 3 and 4 only"
+],
+"ans": "C",
+"w": "Statement 1 is correct: Fixed Obligation to Income Ratio (FOIR) is generally used for borrowers from the salaried class. It helps the bank assess how much of the borrower’s income is already committed towards fixed obligations such as existing EMIs, loan repayments, and other regular liabilities. Statement 2 is correct: FOIR helps ensure that the borrower has a minimum net take- home pay after paying all fixed obligations. This is important because the borrower should have enough income left for regular household expenses and day-to-day financial needs.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 12,
+"s": "Bank uses ______ report for processing loans in the retail segment.",
+"o": [
+"Audit Report",
+"Credit Information Report",
+"Valuation Report",
+"Inspection Report"
+],
+"ans": "B",
+"w": "compliance. It is not the standard report used for processing retail loans. the retail segment. This report gives information about the borrower’s past and present credit behaviour, such as existing loans, repayment history, overdue amounts, defaults, and overall credit discipline. It helps the bank assess whether the borrower is financially reliable and capable of repaying the new loan. property or asset security, but it does not show the borrower’s credit behaviour. business premises, but it is not the primary report for retail loan processing.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 13,
+"s": "________is an example of Operational Risk from Banks Perspective:",
+"o": [
+"Maturity Mismatch while returning Deposits",
+"Internal External Fraud",
+"Fluctuation in stock price of Bank",
+"Customer inability to pay"
+],
+"ans": "B",
+"w": "Risk. It represents the bank's inability to meet its short-term payment obligations due to timing differences between incoming cash from assets and outgoing cash for liabilities. control procedures, or malicious external entities, which directly falls under the perational risk categories. risk involves losses in on- or off-balance sheet positions arising from movements in market prices, such as equity prices, interest rates, or foreign exchange rates. f financial loss if a borrower or counterparty defaults and fails to meet their contractual bligations.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 14,
+"s": "Consider the following statements regarding Electronic Clearing Service (ECS):\n1. ECS is used for bulk payments that are repetitive and periodic in nature.\n2. Salary, dividend, interest and pension are examples of payments that can be made\nthrough ECS.\n3. ECS cannot be used to transfer NRE/NRO funds under any condition.\n4. National ECS covers all core-banking-enabled branches nationwide and is operated by RBI\nin Mumbai.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 4 only",
+"1 and 3 only",
+"2, 3 and 4 only",
+"1, 2 and 3 only"
+],
+"ans": "A",
+"w": "Statement 1 is correct: Electronic Clearing Service (ECS) is used for bulk payments that are repetitive and periodic in nature. This means ECS is useful where payments have to be made regularly to many beneficiaries. Statement 2 is correct: ECS can be used for payments such as salary, dividend, interest and pension. These payments are generally recurring or periodic, so ECS helps in processing them efficiently. Statement 3 is incorrect: ECS can be used to transfer NRE/NRO funds, but this is subject to FEMA provisions.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 15,
+"s": "Match the banking payment/messaging system on the Left with its correct description\nor characteristic on the Right:\nI. System          Description / Characteristic.\nII. SWIFT            A. ATM Services.\nIII. RTGS            B. Delivery vs Payment\nIV. SFMSC.           C. Global interbank financial messages\nV. NFSD.            D. Inland LC communication\nChoose the correct combination:",
+"o": [
+"I-C, II-B, III-D, IV-A",
+"I-D, II-B, III-C, IV-A",
+"I-C, II-A, III-D, IV-B",
+"I-D, II-A, III-B, IV-C"
+],
+"ans": "A",
+"w": "SWIFT (Global interbank financial messages): Used internationally for secure financial messaging across borders. RTGS (Delivery vs Payment): Real Time Gross Settlement processes large-value transfers n a transaction-by-transaction basis, often tied to financial settlement modes like Delivery versus Payment (DvP). SFMS (Inland LC communication): Structured Financial Messaging System is India's domestic messaging platform used heavily for secure banking communications like Letters f Credit (LC) and Bank Guarantees.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 16,
+"s": "Which of the following Statement is correct?\n1. Reward Point on credit cards vary for different classes like Silver, Gold, Platinum etc.\n2. Reward points in credit card are automatically redeemed and credited to card holder\naccount periodically.\n3. The Credit Card points can be redeemed for cash in select category of cards.",
+"o": [
+"1 & 2 Only",
+"1 & 3 Only",
+"2 & 3 Only",
+"1,2 & 3"
+],
+"ans": "B",
+"w": "Let's verify each statement against the guidelines: ● Statement I is correct: The guidelines clearly state that a minor above 10 years can open and operate an account independently if they meet the conditions of being able to read and write, sign in the presence of an official, and provide the necessary documents. ● Statement II is correct: The guidelines explicitly mention \"Max Balance is Rs. 1,00,000\" for a minor's account. ● Statement III is incorrect: This statement is too absolute. The rule states that the PAN of the parent/guardian should be provided.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 17,
+"s": "Consider the following actions with regard to a Wilful Defaulter:\n1. Banks may deny further credit facility to the wilful defaulter.\n2. Banks may initiate criminal proceedings against the wilful defaulter wherever required.\n3. The name of the wilful defaulter may be reported to RBI.\n4. Banks may proceed only against the borrower, and not against the guarantor.\nWhich of the above statements is incorrect?",
+"o": [
+"Statement 1 only",
+"Statement 2 only",
+"Statement 3 only",
+"Statement 4 only"
+],
+"ans": "D",
+"w": "Statement 1 is correct: In case of wilful default, banks may deny further credit facility to the wilful defaulter because such borrowers are considered high-risk borrowers. Statement 2 is correct: Banks may initiate criminal proceedings against wilful defaulters wherever required, especially in cases involving diversion of funds, siphoning of funds, fraud, or deliberate non-repayment. Statement 3 is correct: The name/details of wilful defaulters may be reported to the concerned regulatory/reporting authorities as per the applicable framework.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 18,
+"s": "A borrower takes a loan of Rs. 1,00,000 from a bank at an annual interest rate of 12%\nfor 12 months. Using the EMI formula, what will be the approximate monthly EMI?",
+"o": [
+"Rs. 8,000",
+"Rs. 8,885",
+"Rs. 9,500",
+"Rs. 10,000"
+],
+"ans": "B",
+"w": "Formula used: EMI = [P x r x (1+r)^n] / [(1+r)^n - 1] Given: Principal amount, P = Rs. 1,00,000 Annual rate of interest = 12% Monthly rate of interest, r = 12 / (12 x 100) = 0.01 Number of months, n = 12 Step 1: (1+r)^n = (1+0.01)^12 (1.01)^12 = 1.1268 approximately Step 2: EMI = [1,00,000 x 0.01 x 1.1268] / [1.1268 - 1] Step 3: EMI = 1126.8 / 0.1268 Step 4: EMI = Rs. 8,885 approximately",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 19,
+"s": "Consider the following statements regarding the National Automated Clearing House\n(NACH) and its Mandate Management System (MMS):\n1. The Sponsor Bank forwards the mandate to the Destination Bank and must have an\nagreement with NPCI and membership of an RBI-approved Payment System.\n2. The Destination Bank authorises or rejects the mandate and must also have an agreement\nwith NPCI and membership of an RBI-approved Payment System.\n3. Under MMS, Unique Mandate Reference Number (UMRN) is used for tracking mandates.\n4. For e-mandates under NACH, the amount is capped at ₹5 lakh per mandate.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 3 only",
+"1 and 4 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "A",
+"w": "Statement 1 is correct: The Sponsor Bank forwards the mandate to the Destination Bank. It must have an agreement with NPCI and should be a member of an RBI-approved Payment System. Statement 2 is correct: The Destination Bank authorises or rejects the mandate. It also needs an agreement with NPCI and membership of an RBI-approved Payment System. Statement 3 is correct: Under the Mandate Management System, a Unique Mandate Reference Number (UMRN) is used for tracking mandates. Statement 4 is Incorrect: For e-mandates, the amount is capped at ₹1 lakh per mandate, not ₹5 lakh per mandate.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 20,
+"s": "Consider the following statements regarding Aadhaar Enabled Payment System\n(AePS):\n1. AePS is a bank-led model for online interoperable financial transactions.\n2. AePS operates at Point of Sale (PoS) / Micro ATM through Aadhaar authentication.\n3. AePS requires a KYC-compliant bank account linked with Aadhaar.\n4. AePS can be used only through the customer’s own bank branch and does not use\nBusiness Correspondents or Bank Mitras.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 3 only",
+"1 and 4 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "A",
+"w": "Statement 1 is correct: Aadhaar Enabled Payment System (AePS) is a bank-led model used for online interoperable financial transactions. This means customers can perform basic banking transactions through Aadhaar-based authentication, even if the service point is not their home bank branch. Statement 2 is correct: AePS operates at Point of Sale (PoS) / Micro ATM. The customer’s identity is verified through Aadhaar authentication, which helps in carrying out financial inclusion transactions in a simple and accessible manner.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 21,
+"s": "Consider the following statements regarding the difference between Artificial\nIntelligence (AI) and Machine Learning (ML):\n1. Artificial Intelligence is a broader concept that enables machines to perform tasks that\nnormally require human intelligence.\n2. Machine Learning is a subset of Artificial Intelligence where systems learn from data and\nimprove performance without being explicitly programmed for every task.\n3. All Artificial Intelligence systems are necessarily Machine Learning systems.\n4. Machine Learning mainly depends on data patterns, while Artificial Intelligence may\ninclude rule-based systems, reasoning, decision-making, automation, and learning-based\nsystems.\nWhich of the above statements are correct?",
+"o": [
+"1 and 2 only",
+"1, 2 and 4 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "B",
+"w": "Statement 1 is correct: Artificial Intelligence is a broader concept. It focuses on making machines capable of performing tasks that usually need human intelligence, such as reasoning, decision-making, problem-solving, language understanding, and automation. Statement 2 is correct: Machine Learning is a subset of Artificial Intelligence. In Machine Learning, the system learns from data, identifies patterns, and improves its performance ver time without being manually programmed for every specific situation.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 22,
+"s": "A bank is planning to launch a new retail loan product for salaried customers. Before\nlaunching it, the bank studies customer expectations, takes suggestions from staff, checks\nwhether there is a need for the product, verifies whether existing infrastructure can support\nit, takes feedback from customers, examines financial viability, assesses impact on profit\nand market share, and finally launches the product after test marketing. Which of the\nfollowing correctly represents the stages followed by the bank in the product development\nprocess?",
+"o": [
+"Idea Screening → Idea Generation → Concept Testing → Business and Market Analysis →\nProduct Development, Test Marketing and Commercialisation",
+"Idea Generation → Idea Screening → Concept Testing → Business and Market Analysis →\nProduct Development, Test Marketing and Commercialisation",
+"Concept Testing → Idea Generation → Business and Market Analysis → Idea Screening →\nProduct Development, Test Marketing and Commercialisation",
+"Business and Market Analysis → Idea Screening → Idea Generation → Concept Testing →\nProduct Development, Test Marketing and Commercialisation"
+],
+"ans": "B",
+"w": "product idea must first be generated before it can be screened. collected through market research, customer expectations and staff suggestions. It is followed by Idea Screening, where the bank checks the need for the product, improvement over existing products and infrastructure capability. Then Concept Testing is done by taking customer feedback and assessing whether the product is attractive enough for launch. After that, Business and Market Analysis is conducted to assess financial viability, impact on profit and impact on market share.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 23,
+"s": "Consider the following statements regarding Tax Deducted at Source (TDS) on Time\nDeposits:\n1. TDS on interest from time deposits is applicable under Section 194A of the Income Tax\nAct, 1961.\n2. TDS is applicable if interest paid exceeds Rs. 50,000 for a single person and Rs. 1,00,000\nfor a senior citizen.\n3. The rate of TDS is 10% if the depositor has PAN and 20% if the depositor does not have\nPAN.\n4. TDS deducted on time deposit interest cannot be adjusted while filing the income tax\nreturn.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 3 only",
+"1 and 4 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "A",
+"w": "Statement 1 is correct: TDS on interest from time deposits is applicable under Section 194A of the Income Tax Act, 1961. Statement 2 is correct: As per the given information, TDS is applicable if interest paid exceeds Rs. 50,000 for a single person and Rs. 1,00,000 for a senior citizen. Statement 3 is correct: The rate of TDS is 10% if the depositor has PAN and 20% if the depositor does not have PAN. Statement 4 is incorrect: TDS deducted on interest from time deposits can be adjusted while filing the income tax return.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 24,
+"s": "Consider the following statements regarding the SARFAESI Act:\n1. Once an account is classified as NPA, the secured creditor can issue a demand notice\nunder Section 13(2) to the borrower, mortgagor or guarantor.\n2. After receiving the demand notice, the borrower is required to discharge the dues in full\nwithin 60 days from the date of receipt of the notice.\n3. If the borrower raises objections or representations after receiving the notice, the secured\ncreditor must respond within 30 days.\n4. In case of non-compliance with the demand notice, the secured creditor may take\nrecovery measures, including taking possession of secured assets or management\ntakeover, without court intervention.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 4 only",
+"1 and 3 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "A",
+"w": "Statement 1 is correct: Once an account is classified as NPA, the SARFAESI Act empowers the secured creditor to issue a demand notice under Section 13(2) to the defaulting borrower, mortgagor or guarantor. Statement 2 is correct: The borrower, mortgagor or guarantor is required to discharge the dues in full within 60 days from the receipt of the demand notice. Statement 3 is incorrect: If the borrower raises objections or representations after receiving the notice, the secured creditor must respond within 15 days, not 30 days.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 25,
+"s": "Consider the following statements regarding KYC Guidelines:\n1. KYC Guidelines are covered under the Prevention of Money Laundering Act, 2002 and\nRules, 2005.\n2. The KYC Policy of a bank requires approval of the Board of Directors (BOD).\n3. Customer Acceptance Policy, Risk Management, Customer Identification Procedure and\nMonitoring of Transactions are important components of KYC.\n4. As per the PMLA Amendment 2017, Aadhaar number and Permanent Account Number,\nor declaration in Form 60, are mandatory documents, but PAN is not required even if cash\ndeposit exceeds Rs. 50,000.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 3 only",
+"1 and 4 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "A",
+"w": "Statement 1 is correct: KYC Guidelines are governed under the Prevention of Money Laundering Act, 2002 and Rules, 2005. Statement 2 is correct: The KYC Policy of a bank requires approval from the Board of Directors. Statement 3 is correct: The key components of KYC include Customer Acceptance Policy, Risk Management, Customer Identification Procedure and Monitoring of Transactions. Statement 4 is incorrect: As per the PMLA Amendment 2017, Aadhaar number and Permanent Account Number, or declaration in Form 60, are mandatory documents. However, if cash deposit exceeds Rs.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 26,
+"s": "Consider the following statements regarding INFINET:\n1. INFINET acts as the communication backbone of the Indian banking and financial sector.\n2. INFINET is an open public network that can be accessed by any customer for retail banking\ntransactions.\n3. INFINET is a membership-only Closed User Group network comprising the Reserve Bank\nof India, member banks and financial institutions.\n4. INFINET supports interbank applications such as NEFT and RTGS and also helps member\nbanks access systems such as RBI e-Kuber and CCIL systems.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 3 only",
+"1, 3 and 4 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "B",
+"w": "Statement 1 is correct: INFINET is considered the communication backbone of the Indian banking and financial sector. It provides a secure network infrastructure for financial communication among member institutions. Statement 2 is incorrect: INFINET is not an open public network for general customers. It is a restricted network meant for authorised member institutions. Statement 3 is correct: INFINET is a membership-only Closed User Group network that includes the Reserve Bank of India, member banks and financial institutions.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 28,
+"s": "Consider the following statements regarding settlement of claims in respect of\ndeceased customers of banks:\n1. For accounts with nominee/survivorship clause, banks should not insist on Succession\nCertificate, Letter of Administration, Probate of Will, indemnity bond or surety,\nirrespective of the amount.\n2. For accounts without nominee/survivorship clause, simplified procedure applies up to the\nthreshold limit of Rs. 15 lakh for commercial banks/other banks and Rs. 5 lakh for co-\noperative banks.\n3. Premature termination of term deposits due to the death of the depositor is allowed, but\nbanks must levy penal charges if the deposit is closed before maturity.\n4. Banks must settle deposit account claims within 15 calendar days from the date of receipt\nof all required documents.\n5. If delay in settlement of deposit claims is attributable to the bank, compensation must be\npaid at a rate not less than Bank Rate + 4% per annum.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 3 only",
+"1, 2, 4 and 5 only",
+"2, 3, 4 and 5 only",
+"1, 3 and 5 only\nE. 1, 2, 3, 4 and 5"
+],
+"ans": "B",
+"w": "Statement 1 is correct: Where a valid nominee or survivorship clause exists, banks should settle the claim after proper verification and should not insist on Succession Certificate, Letter of Administration, Probate of Will, indemnity bond or surety. Statement 2 is correct: For accounts without nominee or survivorship clause, simplified procedure applies up to the threshold limit of Rs. 15 lakh for commercial banks/other banks and Rs. 5 lakh for co-operative banks.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 29,
+"s": "Consider the following statements regarding provisioning norms for irregular loan\naccounts:\n1. A loss asset should be written off; however, if it is kept in the books for any reason, 100%\nof the outstanding amount should be provided for.\n2. For a doubtful asset, 100% provision is required for the portion not covered by the\nrealizable value of security, while the secured portion attracts provisioning of 25% up to\n1 year, 40% for 1 to 3 years, and 100% for more than 3 years.\n3. For a substandard asset, a general provision of 15% is required on total outstanding, and\nan additional 10% provision is required for unsecured substandard exposures.\n4. For standard assets, farm credit to agricultural activities, individual housing loans, Small\nand Micro Enterprises, and Medium Enterprises all attract 0.25% provision.\n5. Commercial Real Estate attracts 1%, Commercial Real Estate – Residential Housing\nattracts 0.75%, and all other loans and advances attract 0.40% provision.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 3 only",
+"1, 3 and 4 only",
+"2, 4 and 5 only",
+"1, 2, 3 and 5 only"
+],
+"ans": "D",
+"w": "Statement 1 is correct: A loss asset should normally be written off. If it is kept in the books for any reason, 100% provision is required on the outstanding amount. Statement 2 is correct: For a doubtful asset, the unsecured portion, i.e., the portion not covered by the realizable value of security, requires 100% provision. For the secured portion, provision is based on the period for which the asset has remained doubtful: 25% up to 1 year, 40% for 1 to 3 years, and 100% for more than 3 years. Statement 3 is correct: For a substandard asset, the general provision is 15% on total utstanding.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 30,
+"s": "Deceased depositor claims must be settled by banks within ______ from the date of\nreceipt of the claim, subject to submission of all required documents.",
+"o": [
+"7 working days",
+"10 calendar days",
+"15 calendar days",
+"30 calendar days"
+],
+"ans": "B",
+"w": "As per the RBI’s Settlement of Claims in respect of Deceased Customers of Banks Directions, 2025, banks must settle claims related to deposit accounts of deceased customers within a period not exceeding 15 calendar days from the date of receipt of all required documents. This means the 15-day period starts only after the claimant submits the complete required documents.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 31,
+"s": "Which of the following are key benefits of technology advancement in retail banking?\n1. Increase in operational efficiency\n2. Improvement in accuracy of banking services\n3. Reduction in operational cost\n4. Easier and faster communication with customers",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1, 2 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "D",
+"w": "Statement 1 is correct: Technology advancement increases operational efficiency in retail banking. Earlier, many banking activities were done manually, which consumed more time. With technology, banks can process transactions, account updates, fund transfers, loan applications, customer requests, and service delivery faster and with less manual effort. Statement 2 is correct: Technology improves accuracy in banking operations.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 32,
+"s": "Consider the following elements of a Management Information System (MIS):\n1. Integrated system serving many users\n2. Database for linking information\n3. Interface allowing searches\n4. Accessible information for management\n5. Support in decision-making\nWhich of the above are main elements of MIS?",
+"o": [
+"1, 2 and 3 only",
+"2, 3 and 5 only",
+"1, 2, 3, 4 and 5",
+"1 and 4 only"
+],
+"ans": "C",
+"w": "Management Information System consists of an integrated system that serves many users, a database that links information, an interface that allows searches, accessible information for management, and decision-making support. These elements help management collect, process, access, and use information effectively for better decisions.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 33,
+"s": "With the help of which of the following, without a bank account a person can transfer\nfunds?",
+"o": [
+"RTGS",
+"NEFT",
+"NACH",
+"None"
+],
+"ans": "B",
+"w": "is normally account-based. It is not the best answer for fund transfer by a person without a bank account. NEFT by depositing cash at the nearest NEFT-enabled bank branch. However, such cash remittance is restricted to a maximum of ₹50,000 per transaction. salaries, pensions, dividends, subsidies, utility payments, EMIs, etc. It is not the correct ption for a walk-in person without a bank account to transfer funds. a bank account, “None” is not correct.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 34,
+"s": "Which has higher risk weight as per guidelines on capital Adequacy?",
+"o": [
+"Commercial Real Estate – Residential Housing",
+"Unsecured Personal Loan",
+"Education Loan",
+"Credit Card Receivable"
+],
+"ans": "D",
+"w": "Credit Card Receivables: These carry a risk weight of 125% for commercial banks. Prior to November 2023, credit card risk weights were 150%, which was revised to 125% for commercial banks (and 150% for NBFCs). Under current Basel III framework iterations, they consistently top standard retail asset categories. Unsecured Personal Loans: These carry a risk weight of 125%.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 35,
+"s": "Which of the following is not a direct benefit of Customer Relationship Management\n(CRM) in retail banking?",
+"o": [
+"Better regulatory compliance",
+"Lower operational cost",
+"Increase in fee-based income",
+"Increase in customer-wise profitability"
+],
+"ans": "A",
+"w": "mainly focuses on understanding customers, improving customer service, increasing customer retention, and improving customer profitability. data management, reducing duplication of efforts, and enabling better service delivery. suitable products and services for customers, such as cards, insurance, mutual funds, and ther banking products. can improve customer-wise profitability through cross-selling, up-selling, and better relationship management.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 36,
+"s": "Which of the following are the four subsystems of Marketing Information System\n(MKIS)?",
+"o": [
+"Internal Records System, Marketing Intelligence System, Marketing Research System,\nMarketing Management &Science System.",
+"Product Planning System, Sales Promotion System, Customer Service System and Pricing\nSystem.",
+"Advertising System, Branding System, Distribution System and Sales Forecasting System.",
+"Market Segmentation System, Product Launch System, Customer Feedback System and\nProfitability System."
+],
+"ans": "A",
+"w": "The four subsystems of Marketing Information System (MKIS) are: 1. Internal Records System: It includes internal data of the organisation such as sales records, customer records, transaction details, inventory data and performance reports. 2. Marketing Intelligence System: It collects regular information from the external environment, such as competitors, market trends, customer preferences and industry developments. 3. Marketing Research System: It is used for collecting and analysing specific information to solve a particular marketing problem or to take a marketing decision. 4.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 37,
+"s": "Which of the following is not an element of the Marketing Mix?",
+"o": [
+"Price",
+"People",
+"Presence",
+"Product"
+],
+"ans": "C",
+"w": "that a customer pays for a product or service. Pricing decisions include cost, discounts, interest charges, service fees, and overall affordability for the customer. in service-based industries like banking. It includes employees, relationship managers, customer service staff, sales teams, and all people involved in delivering the service to customers. Marketing Mix, the correct term is usually Place, which means the channel or location through which the product or service reaches the customer. Therefore, “Presence” is not the correct element. goods or services offered to customers.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 38,
+"s": "Consider the following statements regarding Delivery Channels in Retail Banking:\n1. A delivery channel is the mechanism through which a customer accesses banking services,\nconducts transactions and interacts with the bank.\n2. Branches, Business Correspondents and Business Facilitators are examples of direct\nchannels in retail banking.\n3. ATMs, POS, Internet Banking and Mobile Banking are examples of e-channels in retail\nbanking.\n4. The objective of channel management is only to reduce branch operations, and it has no\nlink with customer satisfaction or profitability.\n5. Multi-channel distribution is adopted by banks to improve the total customer experience.\nWhich of the above statements are correct?",
+"o": [
+"1, 2, 3 and 5 only",
+"1, 3 and 4 only",
+"2, 4 and 5 only",
+"1, 2, 3, 4 and 5"
+],
+"ans": "A",
+"w": "Statement 1 is correct: A delivery channel in retail banking is the mechanism through which customers access banking services, perform transactions and interact with the bank. Statement 2 is correct: Branches, Business Correspondents and Business Facilitators are direct channels because they involve direct service delivery to customers. Statement 3 is correct: ATMs, POS, Internet Banking and Mobile Banking are e-channels because they use electronic or digital modes for delivering banking services. Statement 4 is incorrect: Channel management is not only about reducing branch perations.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 39,
+"s": "Which best aligns with proactive bank marketing strategy aimed at organizational\nexcellence?",
+"o": [
+"Targeting only the most profitable customers and ignoring future market trends.",
+"Focusing only short-term profitability by increasing service charges.",
+"Continuing with existing profitable products without any changes to avoid risk.",
+"Integrating customer need assessment with product innovation and adopting to Market\nchanges."
+],
+"ans": "D",
+"w": "trends is not proactive. A proactive strategy requires banks to understand changing customer needs and future market opportunities. charges may affect customer satisfaction and long-term growth. innovation and make the bank less competitive in a changing market. customer needs, developing suitable products, improving service delivery, and adapting to market changes. This supports long-term customer satisfaction, competitiveness, and rganizational excellence.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 40,
+"s": "Which of the following is/are correct regarding UPI?\n1. QR Code and VPA are unique for same person.\n2. NRI can also use UPI while on visit to India.\n3. Any Credit Card can be linked to UPI.\n4. UPI gets blocked while blocking debit card.\n5. UPI cannot be used for P2P payments.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"ans": "A",
+"w": "Statement 1 is correct: A Virtual Payment Address (VPA) is a custom, unique ID linked to a single individual's account. A personalized QR code encodes this exact VPA, making both markers completely unique to that user. Statement 2 is correct: NRIs can use UPI, subject to required conditions such as eligible NRE/NRO account linkage and compliance requirements. NPCI has enabled UPI access for NRIs using international mobile numbers linked with NRE/NRO accounts, and it helps them make payments while visiting India. Statement 3 is incorrect: Any credit card cannot be linked to UPI.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 41,
+"s": "Consider the following statements regarding the functions of Marketing Information\nSystem (MKIS):\n1. MKIS collects and assembles data from both internal sources, such as sales reports, and\nexternal sources, such as newspapers, trade journals and market agency reports.\n2. Processing of data under MKIS includes classification, tabulation and summarisation of\ninformation.\n3. Analysing the data under MKIS involves the use of statistical and operational tools for\ndrawing conclusions.\n4. Storage of data means preserving information for ready availability.\n5. Dissemination of information means keeping the information only with the data collection\nteam and not sharing it with decision makers.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 3 only",
+"1, 2, 3 and 4 only",
+"2, 3, 4 and 5 only",
+"1, 3 and 5 only"
+],
+"ans": "B",
+"w": "Statement 1 is correct: MKIS collects and assembles data from internal sources like sales reports and external sources like newspapers, trade journals and market agency reports. Statement 2 is correct: Processing of data means that the collected information is classified, tabulated and summarised to make it useful. Statement 3 is correct: Analysing the data involves the use of statistical and operational tools to draw meaningful conclusions. Statement 4 is correct: Storage of data means preserving the processed information so that it is available whenever required.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 42,
+"s": "Which of the following is not a component of Assurance in service quality?",
+"o": [
+"Credibility",
+"Competence",
+"Courtesy",
+"Communication"
+],
+"ans": "D",
+"w": "trustworthiness and reliability of the service provider. r service provider has the required knowledge and skill to deliver the service properly. respectful and helpful behaviour towards customers. generally linked with understanding customer needs and explaining information clearly, but it is not included under Assurance. Module D",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 43,
+"s": "Which of the following statements is true regarding the New Tax Regime?",
+"o": [
+"A taxpayer can pay income tax at lower tax rates by foregoing most permissible\nexemptions and deductions.",
+"A taxpayer can pay income tax at existing higher tax rates by foregoing exemptions and\ndeductions.",
+"A taxpayer can pay income tax at existing tax rates and avail all deductions and\nexemptions.",
+"None of the above"
+],
+"ans": "A",
+"w": "limited deductions and exemptions. Therefore, taxpayers choosing the New Tax Regime generally have to forego many exemptions and deductions that are available under the Old Tax Regime. is not the correct feature of the New Tax Regime. The key benefit of the New Tax Regime is lower tax rates, not existing higher rates. exemptions is more aligned with the Old Tax Regime, not the New Tax Regime. Under the Old Tax Regime, various deductions and exemptions are available. above” is not correct.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 44,
+"s": "Match the following types of portfolio management with their key features:\nColumn I                                      Column II\n1. Active Portfolio Management                     A. Advisory role\n2. Passive Portfolio Management                    B. Higher risk\n3. Discretionary Portfolio Management              C. Higher fees\n4. Non-Discretionary Portfolio Management          D. Market return\nWhich of the following is the correct match?",
+"o": [
+"1-B, 2-D, 3-C, 4-A",
+"1-D, 2-B, 3-A, 4-C",
+"1-C, 2-A, 3-B, 4-D",
+"1-A, 2-C, 3-D, 4-B"
+],
+"ans": "A",
+"w": "Active Portfolio Management – Higher risk: In active portfolio management, the portfolio manager actively buys and sells securities to generate better returns than the market. Since it involves active decision-making and frequent changes, the risk is generally higher. Passive Portfolio Management – Market return: Passive portfolio management aims to replicate the performance of a market index. The objective is not to beat the market but to earn returns similar to the market return.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 45,
+"s": "Which of the following services are included under Para Banking?\n1. Current Deposit\n2. Bancassurance\n3. Portfolio Management\n4. Depository Service\n5. Mortgage Loan",
+"o": [
+"1, 2 and 3 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4 only",
+"1, 2, 3, 4 and 5"
+],
+"ans": "B",
+"w": "Current Deposit: This is a core/primary banking function under the Banking Regulation Act, 1949, where banks accept demand deposits from the public. It is not an ancillary or para-banking activity. Bancassurance: This involves banks acting as corporate agents to sell insurance products f various companies, which is a classic para-banking activity. Portfolio Management: Providing specialized investment and portfolio management services to clients is classified under para-banking.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 46,
+"s": "In investment banking, which type of underwriting arrangement requires that the\nentire issue must be sold, and if the full issue is not subscribed, the issue is cancelled?",
+"o": [
+"Firm Commitment Underwriting",
+"Best Efforts Underwriting",
+"All-or-None Underwriting",
+"Standby Underwriting"
+],
+"ans": "C",
+"w": "entire issue from the issuer and then sells it to investors. The underwriter takes the risk f selling the securities. the best possible effort to sell the securities, but does not guarantee full subscription. complete issue is not subscribed, the issue is cancelled and the money collected from investors is returned. unsubscribed portion of an issue, generally in case of rights issues.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 47,
+"s": "Consider the following statements regarding Pradhan Mantri Vaya Vandana Yojana\n(PMVVY):\n1. PMVVY was launched to provide social security during old age and protect elderly persons\nagainst fall in interest income.\n2. The scheme is meant for senior citizens aged 60 years and above.\n3. The scheme provides pension based on the subscription amount and is linked with\ngovernment guarantee to Life Insurance Corporation of India (LIC).\n4. PMVVY is a health insurance scheme that provides hospitalisation cover to senior citizens.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 3 only",
+"1 and 4 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "A",
+"w": "Statement 1 is correct: PMVVY was launched to provide old-age social security and protect elderly persons from a fall in interest income due to uncertain market conditions. Statement 2 is correct: The scheme is meant for elderly persons aged 60 years and above. Statement 3 is correct: PMVVY provides assured pension/return linked to the subscription amount, backed by government guarantee to LIC. Statement 4 is incorrect: PMVVY is not a health insurance scheme. It is a pension/social security scheme for senior citizens.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 48,
+"s": "In the context of Wealth Management, what does AUM refer to?",
+"o": [
+"Annual Utility Margin",
+"Assets Under Management",
+"Average Unit Market",
+"Account Utilization Measure"
+],
+"ans": "B",
+"w": "management. market value of investments or assets that a wealth manager, portfolio manager, mutual fund, or financial institution manages on behalf of clients.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 49,
+"s": "As per the Income Tax Act, the residential status of an individual assessee may be\nclassified into which of the following?\n1. Resident\n2. OCI\n3. Resident but Not Ordinarily Resident\n4. Non-Resident",
+"o": [
+"1, 2 and 3 only",
+"1, 3 and 4 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "B",
+"w": "Statement 1 is correct: An individual assessee may be classified as Resident under the Income Tax Act. Residential status is determined mainly on the basis of the number of days the individual stays in India during the relevant previous year and earlier years. The Income Tax Department states that residential status of an individual is determined under Section 6 of the Income Tax Act, 1961. Statement 2 is incorrect: OCI means Overseas Citizen of India. It is an immigration/citizenship-related status, not a residential status classification for income tax purposes.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 50,
+"s": "A 58-year-old woman wants to purchase a health insurance policy strictly suited to her\nhealthcare needs. She requires a large sum insured, coverage for critical illnesses through\nsuitable riders/add-ons, and wants to include her 60-year-old spouse in the same policy.\nWhich of the following options would be most suitable for her?",
+"o": [
+"A family floater policy from a specialized health insurance company with tailor-made\nhealth coverage",
+"A floater policy from a general life insurance company with health benefits included in it",
+"A group insurance policy available through the spouse’s previous employer",
+"A life insurance policy with a health rider included in it"
+],
+"ans": "A",
+"w": "is most suitable because the requirement is strictly related to health insurance. It can provide a higher sum insured, health-specific coverage, critical illness add-ons/riders, and coverage for both spouses under one policy. benefits may not provide the same level of specialised health coverage as a dedicated health insurance product. have limited coverage, may not be customisable, and may not continue permanently after retirement or exit from employment. product with additional health-related benefits.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 51,
+"s": "Consider the following statements regarding Portfolio Management Services (PMS)\nand Mutual Funds (MF):\n1. PMS offers a high degree of customization aligned with individual financial goals, while\nMutual Funds are limited to predefined fund categories.\n2. Under PMS, investors directly own the securities in their portfolio, whereas in Mutual\nFunds, investors own units of the fund, not the underlying assets.\n3. The minimum investment required for PMS is set by SEBI at around ₹25 lakh, whereas\nMutual Funds have no minimum investment limit.\n4. Mutual Funds typically charge a hurdle rate-based profit-sharing model, while PMS\ncharges a fixed expense ratio.\nWhich of the above statements are correct?",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1, 2 and 3 only",
+"1, 2 and 4 only"
+],
+"ans": "A",
+"w": "Statement 1: PMS offers a high degree of customization aligned with individual financial goals, while Mutual Funds are limited to predefined fund categories. ● PMS is personalized portfolios are tailored to individual risk appetite, goals, and preferences. ● Mutual Funds offer schemes (e.g., equity, debt, hybrid) but no customization within a scheme—all investors in a fund get the same portfolio. Statement 2: Under PMS, investors directly own the securities in their portfolio, whereas in Mutual Funds, investors own units of the fund, not the underlying assets.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 52,
+"s": "Consider the following statements regarding Pradhan Mantri Jeevan Jyoti Bima Yojana\n(PMJJBY):\n1. It provides life insurance coverage of ₹2 lakh in case of death due to any reason.\n2. The annual premium is ₹436 per member, auto debited from the subscriber’s bank/post\noffice account.\n3. Individuals in the age group of 18 to 50 years can enroll, and coverage can continue up to\nthe age of 55 years, subject to renewal.\n4. It provides permanent partial disability coverage of ₹1 lakh.\nWhich of the above statements are correct?",
+"o": [
+"1 and 2 only",
+"1, 2 and 3 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "B",
+"w": "Statement 1: It provides life insurance coverage of ₹2 lakh in case of death due to any reason. PMJJBY is a life insurance scheme. It provides a fixed cover of ₹2 lakh to the nominee if the insured member dies due to any reason, whether natural death or accidental death. It is not limited only to accident-related death. Statement 2: The annual premium is ₹436 per member, auto debited from the subscriber’s bank/post office account. The annual premium under PMJJBY is ₹436 per subscriber.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 53,
+"s": "Consider the following statements regarding deductions under Section 80C of the\nIncome Tax Act, 1961:\n1. Section 80C deduction can be claimed by individuals and Hindu Undivided Families (HUFs),\nsubject to an overall limit of ₹1.5 lakh in a financial year.\n2. Tuition fees paid for full-time education of up to two children and repayment of the\nprincipal amount of a housing loan are eligible for deduction under Section 80C.\n3. Interest paid on a housing loan is eligible for deduction under Section 80C.\n4. Medical insurance premium paid for self and family is eligible for deduction under Section\n80C.\nWhich of the above statements are correct?",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1, 2 and 3 only",
+"1, 3 and 4 only"
+],
+"ans": "A",
+"w": "Statement 1 is correct because Section 80C deduction can be claimed by an individual or a Hindu Undivided Family (HUF), and the total deduction allowed under this section is capped at ₹1.5 lakh in a financial year, irrespective of the number of eligible investment instruments used by the taxpayer. Statement 2 is correct because tuition fees paid for the full-time education of up to two children are eligible for deduction under Section 80C. In addition, repayment of the principal component of a housing loan also qualifies for deduction under this section.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 54,
+"s": "Ms. Kavita Nair, aged 39, a resident individual, had the following receipts during FY\n2024–25:\n1. Interest on savings bank account: ₹18,000\n2. Gift from father: ₹3,00,000\n3. Agricultural income from agricultural land in India: ₹90,000\n4. Winnings from lottery: ₹40,000\nWhich of the above receipts are taxable under the head “Income from Other Sources” as\nper Section 56 of the Income Tax Act, 1961?",
+"o": [
+"1 and 4 only",
+"1, 2 and 4 only",
+"2 and 3 only",
+"1, 3 and 4 only"
+],
+"ans": "A",
+"w": "Receipt 1: Interest on savings bank account: ₹18,000 is taxable under the head “Income from Other Sources” because interest income is generally taxable when it is not chargeable under any other head of income. However, the taxpayer may separately claim deduction under Section 80TTA, if eligible, but that does not change the nature of the income. Therefore, this receipt is taxable under Income from Other Sources. Receipt 2: Gift from father: ₹3,00,000 is not taxable under the head “Income from Other Sources” because father is covered within the meaning of “relative” for an individual.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 55,
+"s": "A mutual fund house is planning to launch three open-ended equity schemes. The\nproposed investment strategy of the schemes is as follows:\n• Scheme Alpha will invest at least 80% of its total assets in companies ranked from 1st to\n100th in terms of full market capitalization.\n• Scheme Beta will invest at least 65% of its total assets in companies ranked from 101st to\n250th in terms of full market capitalization.\n• Scheme Gamma will invest at least 65% of its total assets in companies ranked 251st\nonwards in terms of full market capitalization.\n• Scheme Delta will invest at least 80% of its total assets in companies belonging to one\nspecific sector, irrespective of whether they are large-cap, mid-cap, or small-cap\ncompanies.\nBased on SEBI’s classification of equity mutual fund schemes, consider the following\nstatements:\n1. Scheme Alpha can be classified as a Large Cap Fund.\n2. Scheme Beta can be classified as a Mid Cap Fund.\n3. Scheme Gamma can be classified as a Small Cap Fund.\n4. Scheme Delta should necessarily be classified as a Large Cap Fund if most of its\ninvestments are in large-cap companies.\nWhich of the above statements are correct?",
+"o": [
+"1 and 2 only",
+"1, 2 and 3 only",
+"2, 3 and 4 only",
+"All of the above\nModule E"
+],
+"ans": "B",
+"w": "● Statement 1 is correct because a Large Cap Fund is an open-ended equity scheme predominantly investing in large-cap stocks. Large-cap entities are those ranked from 1st to 100th in terms of full market capitalization, and such funds are required to invest a prescribed minimum portion in large-cap companies. ● Statement 2 is correct because a Mid Cap Fund predominantly invests in mid-cap stocks. Mid-cap entities are those ranked from 101st to 250th in terms of full market capitalization, and Scheme Beta follows this classification by investing mainly in such companies.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 56,
+"s": "Mr. A deposits ₹10,000 in CAD Bank at an annual compound interest rate of 12%. Using\nthe Rule of 72, approximately how many years will it take for his investment to become\n₹20,000?",
+"o": [
+"4 years",
+"6 years",
+"8 years",
+"10 years"
+],
+"ans": "B",
+"w": "As per the Rule of 72, the approximate time required to double an investment is calculated by dividing 72 by the annual rate of return. Here, the annual rate is 12%. Therefore, doubling time = 72 ÷ 12 = 6 years. Hence, Mr. A’s investment of ₹10,000 will approximately become ₹20,000 in 6 years.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 57,
+"s": "A borrower creates more than one equitable mortgage over the same immovable\nproperty in favour of three different banks. In such a case, which bank will have priority of\ncharge over the property? (Select the most appropriate answer from the options given\nbelow)",
+"o": [
+"All banks will have equal priority",
+"The bank in whose favour the equitable mortgage was created first",
+"The bank having the highest loan outstanding",
+"The bank which initiates recovery action first"
+],
+"ans": "B",
+"w": "When more than one mortgage is created over the same property, the priority of charge is generally decided on the basis of the order in which the mortgages were created. Therefore, the bank in whose favour the equitable mortgage was created first will have the first charge over the property, followed by subsequent mortgagees in chronological rder, unless there is any specific agreement to the contrary.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 58,
+"s": "An unlimited company has availed a loan from a bank. As security for the loan, one of\nits directors mortgages his personal immovable property in favour of the bank. In this case,\nthe charge/mortgage over the director’s personal property should be registered with\nwhom?",
+"o": [
+"Registrar of Companies, because the loan is taken by the company",
+"Registrar of Companies, because the director relates to the company",
+"Appropriate property/security registration authority, as the property belongs personally\nto the director",
+"No registration is required in any case"
+],
+"ans": "B",
+"w": "If a company creates a charge on its own assets, the charge is required to be registered with the Registrar of Companies. However, in this case, the mortgaged property belongs personally to the director and not to the company. Therefore, it is not treated as a charge n the company’s assets for registration with the Registrar of Companies. The mortgage/security interest should be registered with the relevant authority applicable to the property/security, such as the property registration authority or security interest registry, as per applicable law and banking practice.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 59,
+"s": "A sum of ₹15,00,000 is receivable after 15 years. If the applicable discount rate is 13%\nper annum, what is the present value of this amount? (Select the most appropriate answer\nfrom the options given below)",
+"o": [
+"₹2,39,836 approximately",
+"₹3,15,000 approximately",
+"₹4,25,500 approximately",
+"₹5,10,000 approximately"
+],
+"ans": "A",
+"w": "Given FV = ₹15,00,000 r = 13% = 0.13 n = 15 years Using the formula, PV= FV÷(1+r)˄n PV = 15,00,000 / (1 + 0.13)¹⁵ PV = 15,00,000 / (1.13)¹⁵ PV = 15,00,000 / 6.2545 PV = ₹2,39,836 approximately",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 60,
+"s": "Why is legal advice or legal scrutiny advisable before accepting an immovable property\nas security for a bank loan? (Select the most appropriate answer from the options given\nbelow)",
+"o": [
+"To ensure that the property is free from legal encumbrances and disputes",
+"To verify whether the current owner has a valid title and the right to transfer or mortgage\nthe property",
+"To check whether there are any tenancy, litigation, or restriction-related issues affecting\nthe property",
+"All of the above"
+],
+"ans": "D",
+"w": "● Legal advice is advisable before accepting property as security because the bank must ensure that the property has a clear and marketable title. It helps confirm that the property is free from legal encumbrances, disputes, tenancy claims, or pending cases. It also verifies whether the current owner has the legal right to sell, transfer, or mortgage the property in favour of the bank. Therefore, all the given points are relevant.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 61,
+"s": "For how many months should jewelry be held to qualify the gain as Long-Term Capital\nGain (LTCG) under the Income Tax provisions? (Select the most appropriate answer from\nthe options given below)",
+"o": [
+"More than 12 months",
+"More than 24 months",
+"More than 36 months",
+"More than 60 months"
+],
+"ans": "B",
+"w": "Jewelry is not covered under the category of listed securities. Therefore, as per the current capital gains holding period rules, it should be held for more than 24 months to qualify as a long-term capital asset. If jewelry is sold after holding it for more than 24 months, the gain will be treated as Long-Term Capital Gain. If it is sold within 24 months, the gain will be treated as Short-Term Capital Gain.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 62,
+"s": "Which of the following statements is incorrect with respect to an equitable mortgage?",
+"o": [
+"An equitable mortgage can be created at any place in India.",
+"A letter of intent may be obtained to evidence the intention to create security.",
+"It is created by deposit of title deeds relating to immovable property.",
+"The deposit of title deeds may be made by the mortgagor himself or through his\nauthorized agent."
+],
+"ans": "A",
+"w": "An equitable mortgage, also known as mortgage by deposit of title deeds, is created when the title deeds of immovable property are deposited with the creditor with an intention to create security. However, it cannot be created at any place in India; it can be created nly at places notified for this purpose. A letter of intent is generally obtained as evidence f the intention to create the mortgage. The title deeds may be deposited either by the mortgagor himself or through his authorized agent.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 63,
+"s": "Consider the following statements regarding the Reverse Mortgage Loan (RML)\nScheme:\n1. The maximum period of loan under the RML scheme is 20 years.\n2. Married couples are eligible as joint borrowers, subject to prescribed age conditions.\n3. The amount received by the borrower under the RML scheme is treated as tax-free\nincome.\n4. The borrower should own a self-acquired, self-occupied residential property with clear\ntitle.\nWhich of the above statements are correct?",
+"o": [
+"1 and 2 only",
+"2 and 4 only",
+"1, 2 and 3 only",
+"1, 2, 3 and 4"
+],
+"ans": "D",
+"w": "Statement 1: The maximum period of loan under the RML scheme is 20 years. This statement is correct because the loan under the Reverse Mortgage Loan scheme is not granted for a period exceeding 20 years from the date of signing the agreement between the reverse mortgagor and the approved lending institution. Hence, 20 years is the maximum prescribed tenure under the scheme. Statement 2: Married couples are eligible as joint borrowers, subject to prescribed age conditions. This statement is correct because married couples can avail financial assistance as joint borrowers under the RML scheme.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 64,
+"s": "Which of the following best explains the Belting Method of land valuation?",
+"o": [
+"Valuing land only on the basis of its total area, without considering location or road access",
+"Dividing land into different belts or zones based on frontage and depth, with different\nvalues assigned to each belt",
+"Valuing land only according to the type of construction made on it",
+"Applying the same value to all parts of the land irrespective of accessibility"
+],
+"ans": "B",
+"w": "The Belting Method is used in land valuation where land is divided into different belts or zones based on its frontage and depth. Land closer to the road or having better frontage is generally valued higher because it has better accessibility and commercial utility. Land located further away from the road is usually assigned a lower value.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 65,
+"s": "Consider the following statements regarding deduction under Section 80EE of the\nIncome Tax Act, 1961 under the old tax regime:\n1. Section 80EE deduction is available only to an individual for interest payable on loan taken\nfor acquisition of a residential house property.\n2. The maximum deduction allowed under Section 80EE is ₹50,000.\n3. The loan must have been sanctioned by a financial institution between 1st April 2016 and\n31st March 2017.\n4. The assessee may own another residential house property on the date of sanction of the\nloan and still claim this deduction.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 3 only",
+"1 and 4 only",
+"2, 3 and 4 only",
+"All of the above"
+],
+"ans": "A",
+"w": "Statement 1 is correct because Section 80EE deduction is available to an individual for interest payable on a loan taken from a financial institution for the acquisition of a residential house property. Statement 2 is correct because the maximum deduction allowed under Section 80EE is ₹50,000. Statement 3 is correct because one of the conditions is that the loan should have been sanctioned between 1st April 2016 and 31st March 2017. Statement 4 is incorrect because the assessee should not own any residential house property on the date of sanction of the loan.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 66,
+"s": "A sinking fund is required to accumulate ₹30,00,000 at the end of 25 years. The fund\nearns interest at 5% per annum, compounded yearly. If the Uniform Sinking Fund Factor\n(USSF) is 0.02095, what should be the annual installment? (Select the most appropriate\nanswer from the options given below)",
+"o": [
+"₹52,850",
+"₹62,850",
+"₹72,850",
+"₹82,850"
+],
+"ans": "B",
+"w": "The annual installment is calculated by multiplying the required future amount with the Uniform Sinking Fund Factor. Here, the required sinking fund amount is ₹30,00,000 and the USSF is 0.02095. Therefore, Annual Installment = ₹30,00,000 × 0.02095 = ₹62,850.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 67,
+"s": "In which of the following transactions can a taxpayer claim exemption on Long-Term\nCapital Gain (LTCG) under Section 54 of the Income Tax Act, 1961? (Select the most\nappropriate answer from the options given below)",
+"o": [
+"Sale of shares",
+"Sale of bonds",
+"Sale of residential house property",
+"Sale of vehicle"
+],
+"ans": "C",
+"w": "Section 54 provides exemption on LTCG arising from the transfer of a long-term residential house property, if the taxpayer invests the capital gain in the purchase or construction of another residential house, subject to prescribed conditions. Therefore, exemption under Section 54 is not available for sale of shares, bonds, or vehicles.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 68,
+"s": "A building was purchased for ₹12,00,000. Its estimated salvage value at the end of its\nuseful life is ₹2,00,000. If the useful life of the building is 10 years, what will be the annual\ndepreciation under the Straight-Line Method?",
+"o": [
+"₹80,000",
+"₹1,00,000",
+"₹1,20,000",
+"₹1,40,000"
+],
+"ans": "A",
+"w": "Under the Straight-Line Method, annual depreciation is calculated as: Annual Depreciation = (Original Cost – Salvage Value) ÷ Useful Life. Here, Original Cost = ₹12,00,000, Salvage Value = ₹2,00,000, and Useful Life = 10 years. Therefore, Annual Depreciation = (₹12,00,000 – ₹2,00,000) ÷ 10 = ₹10,00,000 ÷ 10 = ₹1,00,000. Hence, the annual depreciation will be ₹1,00,000.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 69,
+"s": "Consider the following statements regarding compounding:\n1. In annual compounding, interest is calculated and added to the principal once in a year.\n2. In quarterly compounding, interest is calculated four times a year, usually every three\nmonths.\n3. In monthly compounding, interest is calculated twelve times a year.\n4. Quarterly compounding means interest is calculated once every six months.\nWhich of the above statements are correct?",
+"o": [
+"1 and 2 only",
+"1, 2 and 3 only",
+"2, 3 and 4 only",
+"All of the above"
+],
+"ans": "B",
+"w": "Statement 1 is correct because annual compounding means interest is calculated and added to the principal once per year. Statement 2 is correct because quarterly compounding means interest is calculated four times in a year, generally once every three months. Statement 3 is correct because monthly compounding means interest is calculated twelve times in a year, generally once every month. Statement 4 is incorrect because interest calculated once every six months is semi-annual compounding, not quarterly compounding.",
+"ref": ""
+},
+{
+"sess": "May 2026",
+"n": 70,
+"s": "Consider the following statements regarding tax benefits on a home loan taken in joint\nnames:\n1. In case of a home loan in joint names, tax benefits are divided among the co-owners in\nthe same proportion in which the property is owned by them.\n2. Each eligible co-applicant can claim deduction up to ₹1.5 lakh for principal repayment\nunder Section 80C and up to ₹2 lakh for interest payment under Section 24.\n3. To claim tax benefits on a joint home loan, the house property should be jointly owned\nand the ownership share of each co-owner should be clearly mentioned.\n4. Tax benefits on a joint home loan are always divided equally among co-applicants,\nirrespective of their ownership share.\nWhich of the above statements are correct?",
+"o": [
+"1, 2 and 3 only",
+"1 and 4 only",
+"2, 3 and 4 only",
+"All of the above"
+],
+"ans": "A",
+"w": "Statement 1 is correct because in a joint home loan, tax benefits are generally divided among co-owners according to their ownership ratio in the property. Statement 2 is correct because each eligible co-applicant can separately claim deduction up to ₹1.5 lakh for principal repayment under Section 80C and up to ₹2 lakh for interest payment under Section 24. Statement 3 is correct because the property should be jointly owned, and the ownership share of each co-owner should be clearly specified to claim the benefit properly.",
+"ref": ""
+}
+]

@@ -1,0 +1,1066 @@
+[
+{
+"sess": "May 2025",
+"n": 1,
+"s": "Regarding the product offerings and delivery channels of retail banking, which of the\nfollowing statements are true?\nI. Retail banking offers a limited range of liability products but a wide array of asset products.\nII. A plethora of service products are available to various customer categories.\nIII. Services are extended through both physical branches and technology-driven electronic\nchannels.\nIV. Retail banking primarily serves small- and medium-sized businesses, not individuals.",
+"o": [
+"I and II only",
+"II and III only",
+"I, III, and IV only",
+"II, III, and IV only"
+],
+"ans": "B",
+"w": "\"Retail banking offers a limited range of liability products but a wide array of asset products.\" Incorrect – Retail banking typically offers a wide range of both liability products (like savings accounts, current accounts, fixed deposits) and asset products (like personal loans, home loans, credit cards). It does not have a limited liability product range.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 2,
+"s": "Which of the following statements about the advantages of retail banking are true?\nI. Attractive and wide interest spreads are possible because customers are too fragmented to\nbargain effectively.\nII. Credit risk is generally well diversified due to relatively small loan amounts.\nIII. Large numbers of clients simplify marketing and mass selling efforts.\nIV. Customers frequently switch from one bank to another, leading to low loyalty.",
+"o": [
+"I and II only",
+"I, II, and III only",
+"I, III, and IV only",
+"All of the above"
+],
+"ans": "B",
+"w": "\"Attractive and wide interest spreads are possible because customers are too fragmented to bargain effectively.\" True – In retail banking, the customer base is typically very large and fragmented. Individual customers have limited bargaining power compared to corporate clients. This allows banks to maintain favorable interest spreads between lending and deposit rates.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 3,
+"s": "Match the following:\n1. SBU – (A) Cohesive Unified Business through Scale\n2. Integrated – (B) Management by Objective\n3. Departmental – (C) Through Manager and chain of Command",
+"o": [
+"1-B,2-A,3-C",
+"1-A,2-B,3-C",
+"1-A,2-C,3-B",
+"1-C,2-B,3-A"
+],
+"ans": "A",
+"w": "Strategic Business Unit Overview The SBU approach divides a business into smaller autonomous divisions called Strategic Business Units (SBUs). These SBUs are designed to be small enough to be flexible but large enough to control important factors affecting long-term performance. SBUs are profit centers focused on product offering and market segment. An SBU can either be a unit within a larger corporation or a standalone business. Research based on about 10 banks (public, private, and foreign) shows the SBU approach is widely adopted.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 4,
+"s": "Evaluate the strategic rationales behind the business approaches in retail banking.\nWhich of the following statements are correct?\nI. The core idea behind the Segmented Approach for PSBs with large networks is to enable\nfocused strategies for different branch classifications.\nII. Old private banks' limited extent of segmentation indicates a stronger adherence to a\nunified corporate objective for retail operations rather than distinct segment strategies.\nIII. New generation private sector banks' adoption of a \"mix of segmented model and\nclassification-based model\" signifies a deliberate strategy to capture retail potential in a\nstructured and relevant manner.\nIV. The absence of \"specific business model on the above lines\" for most PSBs necessarily\nmeans they lack any form of strategic planning for their retail operations.",
+"o": [
+"I and II only",
+"I, II, and III only",
+"II, III, and IV only",
+"I, III, and IV only"
+],
+"ans": "B",
+"w": "The core idea behind the Segmented Approach for PSBs with large networks is to enable focused strategies for different branch classifications. This statement aligns with the general purpose of a segmented approach. For Public Sector Banks (PSBs) with extensive branch networks, segmenting customers or branches allows them to tailor products, services, and marketing efforts more effectively to specific needs and demographics. This helps in optimizing resource allocation and improving customer satisfaction by avoiding a one-size-fits-all approach. This statement appears correct.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 5,
+"s": "Regarding risk and returns, which of the following statements are true when comparing\nRetail Banking and Corporate Banking?\nI. Risk is more concentrated in Corporate Banking due to a smaller customer base and high-\nticket sizes.\nII. Returns are generally higher in Corporate Banking because corporate clients bargain for\nlower rates.\nIII. In Retail Banking, risk is widespread due to a large customer base.\nIV. Spreads are typically lower in Retail Banking across different asset classes.",
+"o": [
+"I and III only",
+"II and IV only",
+"I, II, and III only",
+"I, III, and IV only"
+],
+"ans": "A",
+"w": "Risk is more concentrated in Corporate Banking due to a smaller customer base and high-ticket sizes. This statement is true. Corporate banking deals with a smaller number of large clients, meaning that the default of even one or a few major clients can have a significant impact on the bank's portfolio. The loans and transactions are ften of very high value (\"high-ticket sizes\"), leading to concentrated risk. Returns are generally higher in Corporate Banking because corporate clients bargain for lower rates. This statement is generally false .",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 6,
+"s": "Which of the following statements accurately describe the characteristics of the\n\"Horizontally Organised Model\" and \"Vertically Organised Model\"?\nI. A Horizontally Organised Model uses different process models for different products,\noffering end-to-end solutions product-wise.\nII. A Vertically Organised Model provides functionality across products with a customer data\nbase orientation and a centralized customer data base.\nIII. The horizontal or vertical model choice depends on the level of customer information\navailable in a single platform.\nIV. Horizontally organized models are generally more product-oriented with common\ncustomer information for most products.",
+"o": [
+"I and II only",
+"I, II, and III only",
+"II, III, and IV only",
+"All of the above"
+],
+"ans": "B",
+"w": "A Horizontally Organized Model uses different process models for different products, offering end-to-end solutions product-wise. This statement is true. In a horizontally organized model, each product operates with its own dedicated process platform, providing end-to-end solutions specific to that product. This structure is modular, with separate systems for each product line. A Vertically Organized Model provides functionality across products with a customer database orientation and a centralized customer database. This statement is true.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 7,
+"s": "\"Innovate Tech Solutions\" is a company that specializes in manufacturing and selling\nelectronic gadgets. For the most recent quarter, their sales figures were ₹1,50,00,000/-. The\ncost of goods sold (COGS) for this period amounted to ₹90,00,000/-. Additionally, Innovate\nTech incurred operating expenses, including selling, general, and administrative costs,\ntotaling ₹35,00,000/-. \nI. Innovate Tech Solutions' Gross Profit for the quarter is ₹60,00,000/-.\nII. The Gross Profit Margin for Innovate Tech Solutions is 40%.\nIII. Innovate Tech Solutions' Operating Profit for the quarter is ₹25,00,000/-.\nIV. The Operating Profit Margin for Innovate Tech Solutions is approximately 16.67%.",
+"o": [
+"I and III only",
+"II and IV only",
+"I, III, and IV only",
+"I, II, III, and IV"
+],
+"ans": "D",
+"w": "Innovate Tech Solutions' Gross Profit for the quarter is ₹60,00,000. Calculation: Gross Profit = Sales Revenue – COGS Gross Profit = ₹1,50,00,000 – ₹90,00,000 = ₹60,00,000 Conclusion: True. The gross profit is ₹60,00,000. The Gross Profit Margin for Innovate Tech Solutions is 40%. Calculation: Gross Profit Margin = (Gross Profit / Sales Revenue) × 100 Gross Profit Margin = (₹60,00,000 / ₹1,50,00,000) × 100 = 40% Conclusion: True. The gross profit margin is 40%. Innovate Tech Solutions' Operating Profit for the quarter is ₹25,00,000.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 8,
+"s": "Which of the following statements accurately reflect the current challenges and\nstrategic needs of banks?\nI. Banks must ensure that every resource expenditure yields optimal returns, seeking the \"best\nbang for the buck.\"\nII. Focusing solely on reducing costs is a sustainable strategy for long-term operational success\nand future preparedness.\nIII. A balanced approach involves both improving operating efficiency and upgrading\ncapabilities to meet market demands.\nIV. The banking industry is facing an environment of widening margins and rapid deposit\ngrowth.",
+"o": [
+"I and III only",
+"II and IV only",
+"I, III, and IV only",
+"I, II, and III only"
+],
+"ans": "A",
+"w": "Banks must ensure that every resource expenditure yields optimal returns, seeking the \"best bang for the buck.\" True — Banks aim to maximize the return on investment and ensure efficient allocation of resources. Focusing solely on reducing costs is a sustainable strategy for long-term operational success and future preparedness. False — Cost-cutting alone is not sustainable; banks need to balance cost control with investment in growth and capabilities. A balanced approach involves both improving operating efficiency and upgrading capabilities to meet market demands.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 9,
+"s": "Mr. Ramesh, a 30-year-old software engineer, is planning his financial future. He\ncurrently has a stable job and is looking to:\n1. Secure his immediate savings and handle minor emergencies.\n2. Invest for his retirement, considering long-term growth and tax benefits.\n3. Purchase his first car.\n4. Enhance his professional skills through a specialized certification course.\n5. Plan for his parents' medical expenses as they age.\nBased on the provided \"Needs-based Product Mapping\" and the case study of Mr.\nRamesh, which of the following statements correctly categorize the banking products\nthat would address his needs?\nI. A Core Savings Account and Personal Accident Cover would address his Physiological\nNeeds.\nII. Recurring Deposits and Tax Planning Banking Products (like Mutual Funds) would\nbe suitable for his Security/Safety Needs.\nIII. A Car Loan would fall under his Social Needs, while a loan for Professional\nDevelopment would address his Esteem Needs.\nIV. Health Policies for self and family, and Investment Products like Mutual Fund\nSchemes, would be classified under his Social Needs.",
+"o": [
+"I and II only",
+"I, II, and III only",
+"I, II, and IV only",
+"I, II, III, and IV"
+],
+"ans": "B",
+"w": "I. A Core Savings Account and Personal Accident Cover would address his Physiological Needs. Physiological needs are basic survival needs (food, water, shelter). A Core Savings Account supports basic financial security; Personal Accident Cover provides protection against unforeseen risks. While insurance is often linked to safety needs, sometimes in banking products, these are considered part of basic needs for survival/security.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 10,
+"s": "Consider the limits and provisions for a BSBDA. Which of the following statements are\ncorrect?\nI. There is a specific limit on the number of deposits that can be made in a month.\nII. Account holders are allowed a maximum of four withdrawals per month, which includes\nATM withdrawals.\nIII. An ATM card or ATM-cum-Debit card facility is provided with the account.\nIV. The BSBDA replaced the previous \"no frill\" savings bank accounts as per RBI guidelines.",
+"o": [
+"I and II only",
+"I, III, and IV only",
+"II, III, and IV only",
+"I, II, III, and IV"
+],
+"ans": "C",
+"w": "The Basic Savings Bank Deposit Account (BSBDA) is designed to provide essential banking services with minimal restrictions. There is no limit on the number of deposits you can make in a month. However, withdrawals are limited to four per month, including ATM transactions. Account holders receive an ATM or debit card to facilitate easy access to their funds. Importantly, BSBDA was introduced by the RBI to replace the earlier “no frills” savings accounts, standardizing basic banking facilities for all.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 11,
+"s": "Rahul is a 32-year-old software engineer working in a metropolitan city. He has\nrecently started planning his financial future more systematically. He is currently focused\non ensuring basic financial stability, planning for his safety and long-term goals, and\ngradually aiming for self-actualization.\nRahul begins by opening a core savings account and avails a housing loan to buy an\napartment. He then opts for life insurance and starts a recurring deposit to build a safety\nnet. As his income increases, he takes out a second home loan for renovation and invests\nin mutual fund SIPs. Eventually, he plans to take a professional development loan for a\ncertification course and explores pension schemes for long-term planning.\nBy starting a recurring deposit and purchasing life insurance with long tenor and high\nmaturity, Rahul is primarily fulfilling which category of need?",
+"o": [
+"Esteem Needs",
+"Physiological Needs",
+"Security/Safety Needs",
+"Social Needs"
+],
+"ans": "C",
+"w": "By starting a recurring deposit and purchasing life insurance with a long tenor and high maturity, Rahul is primarily addressing his Security/Safety Needs. These products provide financial protection and stability against uncertainties, helping to build a safety net for the future",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 12,
+"s": "A company named Tech Nova, which recently launched a wearable smart fitness\ndevice. Initially, the product struggled to gain traction despite aggressive advertising\ncampaigns. Over time, health-conscious consumers started noticing the product, and its\nsales began to rise steadily. Within a year, Tech Nova’s product became highly popular\namong urban youth and fitness enthusiasts. However, two years later, newer and more\nadvanced fitness trackers from competitors began dominating the market. Tech Nova’s\nproduct sales started declining, and loyal customers began shifting to other brands with\nbetter features. In which stage of the Product Life Cycle was Tech Nova’s fitness device\nwhen it was first launched with low sales and high marketing costs?",
+"o": [
+"Growth Stage",
+"Introduction Stage",
+"Decline Stage",
+"Maturity Stage"
+],
+"ans": "B",
+"w": "The Product Life Cycle (PLC) consists of four main stages: Introduction, Growth, Maturity, and Decline. Introduction Stage: This is the launch phase of a new product. Sales are typically low because the market is just becoming aware of the product. Companies invest heavily in marketing and advertising to create awareness and encourage early adoption. Profit margins are often negative or minimal due to high costs and low sales volume. This stage is marked by uncertainty and slow growth as the product tries to gain traction.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 13,
+"s": "A customer opens a Small Account in January 2023 without submitting any Officially\nValid Document (OVD). In December 2023, he applies for an OVD and submits proof of\napplication. By which month will his account remain fully operational before being blocked,\nassuming no further documents are submitted?",
+"o": [
+"January 2024",
+"December 2024",
+"January 2025",
+"December 2025"
+],
+"ans": "B",
+"w": "Here’s the key point from RBI guidelines for Small Accounts without OVD: When a Small Account is opened without submitting any Officially Valid Document (OVD), it remains operational for 12 months from the date of opening. If the customer submits proof of application for OVD within these 12 months, the account can remain operational for an additional 12 months (grace period) to allow time to submit the actual document. If the document is not submitted within this extended period, the account is then blocked.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 14,
+"s": "According to Theodore Levitt, products are:",
+"o": [
+"Purely physical items",
+"Only services offered by banks",
+"A combination of tangible and intangible aspects",
+"Defined solely by their cost"
+],
+"ans": "C",
+"w": "Theodore Levitt emphasized that products are not just physical items, but a combination of tangible and intangible aspects that provide value to the customer. This includes the physical product, services, brand, reputation, and customer experience.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 15,
+"s": "Which of the following statements is/are true about the Basic Savings Bank Deposit\nAccount (BSBDA)?\n1.BSBDA requires a minimum balance to be maintained at all times.\n2.Account holders are allowed unlimited withdrawals per month.\n3.ATM-cum-Debit card facility is available with BSBDA.\n4.No charges are levied for activation of in-operative BSBDA.",
+"o": [
+"1 and 2 only",
+"3 and 4 only",
+"2 and 3 only",
+"1, 3 and 4 only"
+],
+"ans": "B",
+"w": "Let's evaluate the statements based on RBI guidelines for BSBDA: BSBDA requires a minimum balance to be maintained at all times. False. BSBDA is meant to provide basic banking without the burden of minimum balance requirements. Account holders are allowed unlimited withdrawals per month. False. Withdrawals are limited to four per month (including ATM withdrawals); beyond that, charges may apply. ATM-cum-Debit card facility is available with BSBDA. True. RBI mandates providing ATM/debit cards to BSBDA holders. No charges are levied for activation of in-operative BSBDA. True.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 16,
+"s": "A person opens a Small Account and does not apply for an OVD. After 12 months, the\naccount is still operational. What must be ensured to legally continue operations for\nanother 12 months?",
+"o": [
+"Account holder must update address proof",
+"KYC documents must be submitted and verified",
+"Proof of application for an OVD must be submitted",
+"Monthly transactions must be reduced by half"
+],
+"ans": "C",
+"w": "To legally continue operating a Small Account beyond 12 months without submitting full KYC documents, the customer must submit proof of application for an Officially Valid Document (OVD). This gives an additional 12-month grace period to provide the full KYC.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 17,
+"s": "Who has been authorized to perform the functions of the Central KYC Records Registry\n(CKYCR)?",
+"o": [
+"Reserve Bank of India (RBI)",
+"Central Registry of Securitization Asset Reconstruction and Security Interest of India\n(CERSAI)",
+"Securities and Exchange Board of India (SEBI)",
+"National Payments Corporation of India (NPCI)"
+],
+"ans": "B",
+"w": "The Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI) has been authorized to perform the functions of the Central KYC Records Registry (CKYCR).",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 18,
+"s": "Priya opens a savings bank account. She expects to access her account online,\nwithdraw cash from ATMs 24/7, and receive SMS updates after each transaction. The bank\nensures all these features are available in the product she selects. The features are based\non what customers usually expect not necessarily as additional perks. The features included\nin Priya’s account are best described as part of which product level?",
+"o": [
+"Generic Product",
+"Augmented Product",
+"Potential Product",
+"Expected Product"
+],
+"ans": "D",
+"w": "The features Priya expects—online access, 24/7 ATM withdrawals, and SMS alerts— are basic attributes that customers typically expect from a savings bank account, not extras or future enhancements. These features represent the Expected Product level, which includes all the attributes and conditions customers normally anticipate when buying a product.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 19,
+"s": "A financial institution launches a new investment product without thorough market\nresearch. The product fails to attract customers and results in a financial loss.\nWhich type of risk does this reflect?",
+"o": [
+"Credit Risk",
+"Business Risk",
+"Market Risk",
+"Operational Risk"
+],
+"ans": "B",
+"w": "Credit Risk: This is the risk that a borrower will fail to repay a loan or meet contractual bligations. It mainly affects lenders and financial institutions extending credit. Business Risk: This relates to risks arising from a company’s operations, strategy, or decisions that may affect its profitability. Examples include product failure, poor management decisions, or changes in consumer demand. Market Risk: This involves potential losses due to fluctuations in market variables like stock prices, interest rates, currency exchange rates, or commodity prices.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 20,
+"s": "If a borrower has a total credit exposure of less than ₹5 crore in the banking system,\nwhich of the following is true?",
+"o": [
+"The borrower cannot open a current account under any circumstances.",
+"The borrower may open current accounts freely but must inform the bank(s) once exposure\nreaches ₹5 crore or more.",
+"Only CC/OD accounts are allowed, no current accounts.",
+"Only the lead bank can open a current account."
+],
+"ans": "B",
+"w": "RBI Guidelines on Current Accounts and Credit Exposure: For borrowers with credit exposure less than ₹5 crore: They can open and maintain multiple current accounts freely across different banks without any special restrictions. This flexibility helps businesses manage their cash flows efficiently. When the total credit exposure reaches or exceeds ₹5 crore: The borrower is required to inform all banks where they hold current accounts about their total credit exposure.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 21,
+"s": "Which of the following statements is/are true regarding the operation of a minor’s\nsavings bank account as per RBI guidelines?\n1.The minor must be at least 10 years old to open and operate the account independently.\n2.The minor must be able to read and write any language and understand banking rules.\n3.The account must be signed and operated by a guardian only.\n4.Photograph and proper introduction of the minor are mandatory for account opening.",
+"o": [
+"1, 2, and 4 only",
+"1 and 3 only",
+"2 and 3 only",
+"All of the above"
+],
+"ans": "A",
+"w": "Let's analyze each statement based on RBI guidelines for minor savings accounts: The minor must be at least 10 years old to open and operate the account independently. True. RBI allows minors aged 10 years and above to operate savings accounts independently, without the guardian. The minor must be able to read and write any language and understand banking rules. True. The minor should have the basic understanding to operate the account responsibly. The account must be signed and operated by a guardian only. False.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 22,
+"s": "Mrs. D’Souza is 81 years old with an annual interest income of ₹4.8 lakh from fixed\ndeposits. She approaches the bank to avoid TDS on her interest income.\nIs she eligible to submit Form 15H?",
+"o": [
+"No, she is overage for Form 15H",
+"Yes, because super senior citizens are exempt up to ₹5 lakh",
+"Yes, but only if income is under ₹2.5 lakh",
+"No, only salaried individuals can submit the form"
+],
+"ans": "B",
+"w": "Form 15H is a declaration submitted by individuals who are 65 years or older (senior citizens) to avoid TDS deduction on their interest income, provided their total income is below the taxable limit.Mrs. D’Souza is 81 years old (a senior citizen). Her annual interest income is ₹4.8 lakh.The exemption limit for senior citizens is ₹3 lakh (for super senior citizens—80 years and above—the basic exemption limit is ₹5 lakh, but that applies to total income, not just interest). For submitting Form 15H, the total income should be below the basic exemption limit applicable to the individual.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 23,
+"s": "A borrower constructs a house with bank finance and now seeks additional funds for\nstructural modifications. Which financing route is most suitable under RBI’s guidelines?",
+"o": [
+"Apply for a top-up personal loan",
+"Take a gold loan to avoid regulatory scrutiny",
+"Avail supplementary finance within overall ceiling for alterations/repairs",
+"Liquidate the original loan and take a fresh housing loan"
+],
+"ans": "C",
+"w": "Apply for a top-up personal loan: This is a separate unsecured loan, usually with higher interest rates. It’s not ideal for house modifications because it’s costlier and unrelated to the original housing loan. Take a gold loan to avoid regulatory scrutiny: Gold loans are secured loans against gold jewelry. While quick, this option is unrelated to the house loan and may have higher interest rates. Also, it doesn’t align with RBI’s guidelines for housing finance.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 24,
+"s": "Under CSIS, what is considered the “moratorium period” for which the interest subsidy\nis applicable?",
+"o": [
+"Course period only",
+"Course period plus one year after completion",
+"One year after loan sanction",
+"Course period plus two years grace"
+],
+"ans": "B",
+"w": "What is CSIS: The Credit Subsidy Scheme for Interest Subsidy is a government initiative that provides interest subsidy on educational loans to eligible students pursuing professional or technical courses. This subsidy helps reduce the financial burden on students and encourages higher education. What is Included in the Moratorium Period: Course period: This is the actual duration f the educational course, during which the student is generally not earning and hence not expected to repay the loan.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 25,
+"s": "A customer notices that his loan application is appraised more leniently compared to\nhis colleague’s, even though they applied for the same loan at the same branch. The\nmanager explains that it's due to his long-standing relationship and clean repayment\nrecord. This approach reflects characteristics of which model?",
+"o": [
+"Centralised Model",
+"Branchless Banking Model",
+"Standalone Model",
+"AI-Based Model"
+],
+"ans": "C",
+"w": "The scenario where the loan appraisal is influenced by the customer’s long-standing relationship and repayment history reflects a Standalone Model. This model relies heavily on local branch discretion, personal knowledge of customers, and relationship banking. Centralized Model involves decision-making at a central location with standardized processes. Branchless Banking Model uses digital platforms without physical branches. AI-Based Model relies on algorithms and data analytics for credit decisions Q26 Answer: A Credit cards have a fixed usage limit known as the card limit. True.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 27,
+"s": "Which of the following statements is false as per the PPI guidelines?",
+"o": [
+"Open PPIs allow transfer to pre-registered beneficiaries up to ₹1,00,000/month.",
+"Fund transfer limit for non-pre-registered beneficiaries is ₹50,000/month.",
+"Semi-closed PPIs do not permit cash withdrawal.",
+"All PPIs must have a minimum validity of one year from the last load/reload date."
+],
+"ans": "B",
+"w": "Open PPIs allow transfer to pre-registered beneficiaries up to ₹1,00,000/month. True. Open PPIs have higher transfer limits to pre-registered beneficiaries. Fund transfer limit for non-pre-registered beneficiaries is ₹50,000/month. False. For non-pre-registered beneficiaries, fund transfer limits are much lower, often ₹10,000/month or less, as per RBI guidelines. Semi-closed PPIs do not permit cash withdrawal. True. Semi-closed PPIs allow payments only to merchant outlets and do not permit cash withdrawal. All PPIs must have a minimum validity of one year from the last load/reload date. True.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 28,
+"s": "Identify the false statements regarding the benefits of co-branding:",
+"o": [
+"It helps increase market share and customer loyalty.",
+"It enables retailers to leave a stronger impression on customers.",
+"It eliminates the need for partnerships with payment networks like Visa or MasterCard.",
+"It enhances exposure and builds brand awareness."
+],
+"ans": "C",
+"w": "It helps increase market share and customer loyalty, True. Co-branding leverages strengths of both brands, attracting more customers and boosting loyalty. It enables retailers to leave a stronger impression on customers, True. Partnering with a well-known brand enhances retailer credibility and customer recall. It eliminates the need for partnerships with payment networks like Visa or MasterCard, False. Co-branded cards still require network partnerships for processing payments. It enhances exposure and builds brand awareness, True.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 29,
+"s": "What is the penal interest rate applicable for delayed credit by the destination bank\nin ECS?",
+"o": [
+"RBI LAF Repo Rate only",
+"RBI LAF Repo Rate + 1%",
+"RBI LAF Repo Rate + 2%",
+"RBI Bank Rate + 2%"
+],
+"ans": "C",
+"w": "The Electronic Clearing Service (ECS) is a facility offered by banks to enable bulk payments or receipts electronically. It is widely used for transactions like dividend payments, salaries, pensions, and loan repayments. Delay in Credit by Destination Bank: When the destination bank (the bank where the beneficiary holds the account) fails to credit the beneficiary’s account on the due date as per ECS instructions, it causes inconvenience and financial impact.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 30,
+"s": "As per RBI’s regulatory framework, who is responsible for reporting lending sourced\nthrough DLAs to Credit Information Companies (CICs)?",
+"o": [
+"Digital Lending Apps (DLAs)",
+"Lending Service Providers (LSPs)",
+"Regulated Entities (REs)",
+"Borrowers"
+],
+"ans": "C",
+"w": "Digital Lending Apps (DLAs) facilitate credit disbursal by connecting borrowers with financial institutions. However, DLAs themselves are not lenders; they act as intermediaries or platforms. Lending Service Providers (LSPs) assist regulated entities (REs) in customer acquisition, credit assessment, documentation, and loan servicing. Regulated Entities (REs) include banks, Non-Banking Financial Companies (NBFCs), and ther financial institutions licensed and regulated by RBI, which provide the actual loans.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 31,
+"s": "What type of ATM transactions may attract an interchange fee under the NFS\nnetwork?\n1.Cash withdrawal\n2.Balance enquiry\n3.PIN change\n4.Mobile recharge",
+"o": [
+"Only 1 and 2",
+"1, 2, and 3",
+"All 4",
+"Only 1"
+],
+"ans": "A",
+"w": "NFS Network National Financial Switch (NFS) is India's largest network of shared ATMs. It is operated by the National Payments Corporation of India (NPCI) and allows customers of any member bank to access their account and perform basic banking functions from any bank's ATM in the country.When a customer uses an ATM of another bank, it’s termed as an interbank or interoperable transaction. In such cases, interchange fees may be applicable.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 32,
+"s": "Who coined the term \"artificial intelligence\"?",
+"o": [
+"Alan Turing",
+"Marvin Minsky",
+"John McCarthy",
+"Geoffrey Hinton"
+],
+"ans": "C",
+"w": "John McCarthy, an American computer scientist and cognitive scientist, is credited with coining the term \"Artificial Intelligence\" (AI) in 1955. He used this term in a proposal for the famous Dartmouth Conference held in the summer of 1956, which is considered the birthplace of AI as a field. The Dartmouth Conference (1956) Organized by John McCarthy, along with Marvin Minsky, Nathaniel Rochester, and Claude Shannon.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 34,
+"s": "Which of the following statements are true regarding siphoning of funds?\n1.It refers to using borrowed funds for purposes unrelated to the borrower’s operations.\n2.It must always involve misuse of more than ₹50 lakh.\n3.The act can harm the financial health of the borrower or lender.\n4.The judgment of siphoning is based on objective facts and case circumstances.",
+"o": [
+"1, 3, and 4 only",
+"1 and 2 only",
+"2 and 3 only",
+"All of the above"
+],
+"ans": "A",
+"w": "Siphoning of Funds Siphoning of funds generally refers to the diversion of borrowed money for unauthorized r unrelated purposes, rather than for the specific business operations it was intended for. This can be seen as financial mismanagement or even fraud in certain cases. Statement-wise Evaluation “It refers to using borrowed funds for purposes unrelated to the borrower’s perations.” True – This is the core definition of siphoning. It indicates diversion of funds, e.g., using a business loan to buy personal assets or fund other businesses.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 35,
+"s": "Which of the following statements are true about the bank's rights and responsibilities\nduring the valuation and sale of repossessed property?\n1.The bank must conduct the sale of repossessed property in a lawful and transparent\nmanner.\n2.The bank has a right of set-off and lien over all deposits of the borrower, even in joint\naccounts.\n3Any surplus from the sale of property will be retained by the bank under all circumstances.\n4.The bank may close deposits prematurely and apply a penal rate of interest.",
+"o": [
+"1, 2, and 4 only",
+"2 and 3 only",
+"1 and 3 only",
+"All of the above"
+],
+"ans": "A",
+"w": "“The bank must conduct the sale of repossessed property in a lawful and transparent manner.” True -Banks are obligated to follow due legal process and provide clear notices under acts such as SARFAESI Act, 2002. Sales must be fair, publicly notified, and offer the borrower an opportunity to repay before auction.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 36,
+"s": "A borrower has filed a suit against a bank for deficiency of services and breach of\ncontract. The bank approaches the Debt Recovery Tribunal (DRT) seeking recovery of dues.\nCan the DRT hear the borrower’s claim for deficiency of services or breach of contract?",
+"o": [
+"Yes, DRT can hear all claims related to banking disputes.",
+"No, DRT cannot hear claims of deficiency of services or breach of contract.",
+"Only if both parties agree to it.",
+"Yes, but only after referring to the Civil Court."
+],
+"ans": "B",
+"w": "The Debt Recovery Tribunal (DRT) is a specialized quasi-judicial body established under the Recovery of Debts Due to Banks and Financial Institutions Act, 1993 (RDDBFI Act). Its primary purpose is to expedite the recovery of debts owed to banks and financial institutions. Jurisdiction of DRT: The DRT has limited jurisdiction and can only adjudicate matters related to debt recovery initiated by banks and financial institutions.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 37,
+"s": "LoanFast Inc.\" is a mortgage lender with a large portfolio of residential home loans.\nThey are looking for ways to free up capital and reduce their credit risk. They decide to use\na financial practice that involves packaging some of their similar home loans into a new\nfinancial product, which they then sell to investors. A new, legally separate entity is created\nspecifically for this purpose.Which of the following best describes the initial step taken by\nLoanFast Inc. in the securitization process, according to the \"Securitization Process\"\nsection?",
+"o": [
+"Establishing a Special Purpose Vehicle (SPV) first.",
+"Transferring all their assets to a new entity.",
+"Segregating loans/lease/receivables into relatively homogenous pools.",
+"Selling individual loans directly to third-party investors."
+],
+"ans": "C",
+"w": "Understanding the Initial Step in the Securitization Process Securitization is a structured finance process where financial assets (like home loans) are pooled together and repackaged into interest-bearing securities that are sold to investors. This process allows institutions like LoanFast Inc. to: Free up capital Reduce credit risk Improve liquidity Key Steps in the Securitization Process: Pooling of Assets (Initial Step): The lender identifies and segregates similar financial assets (e.g., home loans) into homogeneous pools. These pools ensure predictable cash flows and risk uniformity.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 38,
+"s": "AgroFinance Bank\" specializes in agricultural loans. They are planning to securitize a\nportfolio of their loans to free up capital. Their portfolio includes:\nA set of 50 agricultural loans, each with an original maturity of 18 months. The total book\nvalue of these loans is ₹10 crore.\nA set of 30 agricultural loans, each with an original maturity of 30 months. The total book\nvalue of these loans is ₹8 crore.\nA few \"bullet repayment\" agricultural loans with a tenor of 20 months\nBased on the MRR guidelines, what percentage of the book value must AgroFinance Bank\nretain for the set of 50 agricultural loans with an 18-month original maturity?",
+"o": [
+"24%",
+"10%",
+"5%",
+"20%"
+],
+"ans": "C",
+"w": "The Minimum Retention Requirement (MRR) is a regulatory guideline issued by the Reserve Bank of India (RBI) to ensure that originators (like banks or NBFCs) retain a certain portion of credit risk in the securitized assets. This aligns the interest of the originator with those of investors and promotes responsible lending. Key Rules for MRR in Securitization (as per RBI Master Directions on Securitization): For loans with original maturity of less than or equal to 24 months: MRR = 5% of the book value of the loans being securitized.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 39,
+"s": "In a Registered or Simple Mortgage, the registration of the Deed of Mortgage must\noccur within how many months from its date of execution?",
+"o": [
+"One month",
+"Two months",
+"Three months",
+"Four months"
+],
+"ans": "A",
+"w": "Under the Indian Registration Act, 1908, any mortgage deed that involves the transfer of an interest in immovable property — such as a Registered Mortgage (often a Simple Mortgage) — must be registered to be legally enforceable. Time Limit for Registration: According to Section 23 of the Registration Act, 1908: A document must be presented for registration within four months from the date of execution.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 40,
+"s": "If a housing loan involves an \"Equitable Mortgage,\" which two specific letters are listed\nas being required for the appraisal process?",
+"o": [
+"Housing Loan application and Appraisal form.",
+"Term Loan agreement for Home Finance and Guarantee Agreement.",
+"Equitable Mortgage intent letter and Equitable Mortgage confirmation letter.",
+"Letter of undertaking and Letter to be addressed by the borrower to his/her employer."
+],
+"ans": "C",
+"w": "An Equitable Mortgage (also known as a Mortgage by Deposit of Title Deeds) is a type of mortgage where the borrower deposits original title deeds of the property with the lender to create a charge without registering a formal mortgage deed. During the housing loan appraisal process, banks/lenders require specific documents and declarations to validate the creation of the equitable mortgage. Required Letters in EM Process: Equitable Mortgage Intent Letter This letter confirms the borrower’s intent to create an equitable mortgage by depositing title deeds.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 41,
+"s": "What is the time limit within which a suit for foreclosure must be filed?",
+"o": [
+"Within 10 years from the day the mortgage money becomes due.",
+"Within 20 years from the day the mortgage money becomes due.",
+"Within 30 years from the day the mortgage money becomes due.",
+"There is no specific time limit mentioned in the text."
+],
+"ans": "C",
+"w": "In India, the time limit for filing a suit for foreclosure is governed by the Limitation Act, 1963. for foreclosure by a mortgagee. It states: Description of suit: By a mortgagee - For foreclosure. Period of limitation: Thirty years. Time from which period begins to run: When the money secured by the mortgage becomes due.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 42,
+"s": "GreenAcres Bank\" is appraising a loan application where Mr. Rao wants to mortgage\na plot of land he inherited recently. The bank needs to determine the land's value and\nverify the property's title. Mr. Rao claims the land is worth ₹1 crore, but the bank's initial\nchecks suggest otherwise. He also has some pending property tax dues. GreenAcres Bank\nhires a qualified valuer to assess the land. According to the document, what additional\nstep should the bank take regarding the valuer's report?",
+"o": [
+"Accept the report as final without any further checks.",
+"Cross-check the given valuation through independent inquiries.",
+"Forward the report directly to the borrower for approval.",
+"Immediately adjust the loan amount based on the report."
+],
+"ans": "B",
+"w": "Accept the report as final without any further checks. This would be a highly risky approach, especially given the initial discrepancy in valuation and pending tax dues. Banks have a responsibility to protect their assets and ensure the accuracy of valuations. Cross-check the given valuation through independent inquiries. This is the most prudent and responsible course of action for a bank. Given the initial doubts about Mr.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 43,
+"s": "Which of the following conditions must be met for a taxpayer to avail deduction under\nSection 80EE?",
+"o": [
+"The deduction is available for any home loan, regardless of the buyer's status.",
+"The home loan must be sanctioned after March 31st of the financial year.",
+"The value of the property for which the loan is taken must be ₹50 Lakh or more.",
+"The deduction is available only to first-time home buyers."
+],
+"ans": "D",
+"w": "The deduction is available for any home loan, regardless of the buyer's status. Incorrect. It is specifically for first-time home buyers, and there are conditions on the loan and property value. The home loan must be sanctioned after March 31st of the financial year. Incorrect. The specific period for loan sanction was April 1, 2016, to March 31, 2017, not just \"after March 31st of the financial year.\" The value of the property for which the loan is taken must be ₹50 Lakh or more. Incorrect. The value of the property must be ₹50 Lakh or LESS, not more.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 44,
+"s": "Ms. Pooja wants to have ₹1,50,000 after 5 years. If she can invest her money at an\nannual interest rate of 10%, approximately how much should she invest today (Present\nValue)?",
+"o": [
+"₹93,167.70",
+"₹99,343.80",
+"₹1,00,000",
+"₹1,20,000"
+],
+"ans": "A",
+"w": "To solve this problem, we need to calculate the Present Value (PV) of a future amount. The formula for Present Value is: PV=FV/(1+r) n Where: PV = Present Value (the amount Ms. Pooja should invest today) FV = Future Value (the amount Ms. Pooja wants to have after 5 years, which is ₹1,50,000) r = Annual interest rate (10% or 0.10) n = Number of years (5 years) Let's plug in the values: PV=1,50,000/(1+0.10) 5 PV=1,50,000/(1.10) 5 Now, divide the Future Value by this factor: PV=1,50,000/1.61051 PV≈93,138.82",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 45,
+"s": "Which among the following institution(s) has not been established by the Reserve\nBank of India (RBI)?",
+"o": [
+"Industrial Development Bank of India (IDBI)",
+"National Bank for Agriculture and Rural Development (NABARD)",
+"Industrial Finance Corporation of India (IFCI)",
+"Export Import Bank (EXIM)"
+],
+"ans": "C",
+"w": "Industrial Development Bank of India (IDBI): IDBI was established in 1964 by the Government of India under an Act of Parliament, the Industrial Development Bank of India Act, 1964. It was initially set up as a wholly-owned subsidiary of the Reserve Bank f India (RBI), but its ownership was later transferred to the Government of India in 1976. So, while RBI played a role as its initial parent, it was ultimately established by the Government of India through an Act of Parliament.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 46,
+"s": "Mr. Singh made an improvement costing ₹2,50,000 in Financial Year 2015-16. He sold\nthe asset in Financial Year 2020-21. What is the approximate indexed cost of this\nimprovement?",
+"o": [
+"₹2,50,000",
+"₹2,98,031",
+"₹3,01,000",
+"₹3,31,000"
+],
+"ans": "B",
+"w": "To calculate the indexed cost of improvement, we need to use the Cost Inflation Index (CII) for the relevant financial years. The formula for indexed cost of improvement is: Indexed Cost of Improvement = Cost of Improvement * (CII of the year of sale / CII f the year of improvement) Let's break down the information given: Cost of Improvement = ₹2,50,000 Financial Year of Improvement = 2015-16 Financial Year of Sale = 2020-21 Now, we need to find the CII values for these financial years CII for Financial Year 2015-16 = 254 CII for Financial Year 2020-21 = 301 Now, apply the formula: Indexed Cos…",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 47,
+"s": "Under Section 54EC, what type of capital gain is eligible for claiming exemption?",
+"o": [
+"Short-term capital gain arising on transfer of any capital asset.",
+"Long-term capital gain arising on transfer of residential house property only.",
+"Long-term capital gain arising on transfer of any capital asset.",
+"Capital gain from sale of agricultural land."
+],
+"ans": "C",
+"w": "Let's evaluate the options: Short-term capital gain arising on transfer of any capital asset. - Incorrect, as 54EC is for long-term capital gains. Long-term capital gain arising on transfer of residential house property only. - Incorrect. While it includes residential house property, it's not restricted to it. It applies to any long-term capital asset. Long-term capital gain arising on transfer of any capital asset. - Correct. This accurately describes the scope of Section 54EC. Capital gain from sale of agricultural land. - This is too specific.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 48,
+"s": "What is the primary purpose of a Sinking Fund?",
+"o": [
+"To increase the income generated by a property.",
+"To recover the original capital invested in a property when it ceases to yield desired income.",
+"To cover the annual maintenance costs of a structure.",
+"To fund new property acquisitions"
+],
+"ans": "B",
+"w": "A sinking fund is a fund established by an organization (or individual) by setting aside money over a period of time to meet a future financial obligation. This obligation often relates to the replacement of a depreciating asset or the repayment of a debt. Let's evaluate the given options: To increase the income generated by a property, Incorrect. A sinking fund is about saving for future expenses or replacement, not about directly increasing current income. Income generation is usually from rents, operations, etc.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 49,
+"s": "A building was purchased for ₹20,00,000. Its estimated useful life is 20 years, and its\nsalvage value at the end of its useful life is estimated to be ₹4,00,000. Using the Straight\nLine Method, what is the annual depreciation of the building?",
+"o": [
+"₹80,000",
+"₹1,00,000",
+"₹1,20,000",
+"₹1,60,000"
+],
+"ans": "A",
+"w": "To calculate the annual depreciation using the Straight-Line Method, we use the following formula: Annual Depreciation = (Cost of Asset - Salvage Value) / Useful Life Let's plug in the given values: Cost of Asset (Purchase Price) = ₹20,00,000 Salvage Value = ₹4,00,000 Useful Life = 20 years Now, substitute these values into the formula: Annual Depreciation = (₹20,00,000 - ₹4,00,000) / 20 Annual Depreciation = ₹16,00,000 / 20 Annual Depreciation = ₹80,000",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 51,
+"s": "Who are the Primary Lending Institutions (PLIs) mentioned as extending Reverse\nMortgage Loans (RMLs)?",
+"o": [
+"Only Public Sector Banks.",
+"Scheduled Banks and Housing Finance Companies (HFCs).",
+"Only Private Sector Banks.",
+"Non-Banking Financial Companies (NBFCs) exclusively."
+],
+"ans": "B",
+"w": "Only Public Sector Banks: While Public Sector Banks do offer RMLs (e.g., SBI, PNB, Bank of Baroda), stating \"Only Public Sector Banks\" is incorrect as it excludes other authorized lenders. Scheduled Banks and Housing Finance Companies (HFCs): This statement is correct. Official guidelines from the National Housing Bank (NHB) consistently state that RMLs are extended by Primary Lending Institutions (PLIs) which primarily include \"Scheduled Banks and Housing Finance Companies (HFCs) registered with NHB.\" Scheduled Banks include both public sector and private sector banks.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 52,
+"s": "CERSAI has been set up under which Act?",
+"o": [
+"The Companies Act, 2013",
+"The SARFAESI Act, 2002",
+"The Banking Regulation Act, 1949",
+"The Insolvency and Bankruptcy Code, 2016"
+],
+"ans": "B",
+"w": "CERSAI stands for Central Registry of Securitisation Asset Reconstruction and Security Interest of India. Its primary function is to maintain a central registry of equitable mortgages and other security interests created on properties. This helps prevent fraudulent transactions involving the same property being mortgaged multiple times to different lenders. CERSAI was established under the provisions of the Securitisation and Reconstruction f Financial Assets and Enforcement of Security Interest (SARFAESI) Act, 2002.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 53,
+"s": "Which of the following is NOT listed as a parameter that could be included in an annual\ncredit rating review?",
+"o": [
+"Record of repayment during the past 12 months.",
+"Documentation as per sanctioned terms.",
+"Borrower's age and marital status.",
+"Percentage of security coverage of the outstanding loan."
+],
+"ans": "C",
+"w": "Record of repayment during the past 12 months: This is a crucial parameter. A borrower's payment history is a primary indicator of their financial discipline and ability to meet obligations. Timely repayments improve credit ratings, while defaults r delays negatively impact them. This would definitely be included. Documentation as per sanctioned terms: This is also a very important parameter.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 54,
+"s": "What is the key characteristic that distinguishes a \"special power of attorney\" from a\n\"general power of attorney\"?",
+"o": [
+"A special power of attorney is executed by more than one person, while a general power\nof attorney is by a single person.",
+"A special power of attorney grants authority for a specific act or related acts to form one\njudicial transaction, whereas a general power of attorney is for generally representing\nanother person or performing multiple acts.",
+"A special power of attorney is always time-bound, while a general power of attorney is\nperpetual.",
+"A special power of attorney can only be executed in a foreign country, while a general\npower of attorney is for domestic use."
+],
+"ans": "B",
+"w": "A special power of attorney is executed by more than one person, while a general power of attorney is by a single person. This is incorrect. The number f people executing a power of attorney doesn't differentiate between special and general. A special power of attorney grants authority for a specific act or related acts to form one judicial transaction, whereas a general power of attorney is for generally representing another person or performing multiple acts. This is purpose (e.g., selling a specific property, representing someone in a particular court case).",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 55,
+"s": "The processes of loan origination primarily revolve around two key aspects. What are\nthey?",
+"o": [
+"Customer service and marketing strategies.",
+"Critical appraisal of creditworthiness and analysis of risk in lending.",
+"Loan disbursement speed and interest rate negotiation.",
+"Post-sanction monitoring and collection of EMIs."
+],
+"ans": "B",
+"w": "Customer service and marketing strategies. While customer service and marketing are important for attracting borrowers, they are not the primary core processes of loan rigination itself, which is about assessing and approving the loan. Critical appraisal of creditworthiness and analysis of risk in lending. This perfectly aligns with the core activities of loan origination. Lenders need to understand who they are lending to and what the potential downsides are. Loan disbursement speed and interest rate negotiation.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 56,
+"s": "\"Sunrise Bank, a new player in the retail banking sector, is strategizing its market\nentry. They are considering launching a new savings account tailored for young\nprofessionals. Their internal team is debating how to define the features of this account,\nincluding its core benefits, how it will meet customer needs, and what ancillary services\ncould be bundled with it. They also need to decide on the interest rate to offer, considering\nboth competitor rates and the bank's profitability goals. Furthermore, they are exploring\nvarious advertising channels and community engagement programs to make potential\ncustomers aware of their new offering.\" Based on the information provided in the case\nstudy and the \"Annual Review of Credit Rating\" document, which of the following 'Ps' of\nthe marketing mix are Sunrise Bank's internal team actively addressing in the first two\nsentences of the case study (i.e., defining features and deciding on interest rate)?",
+"o": [
+"Product and Place",
+"Price and Promotion",
+"Product and Price",
+"People and Process"
+],
+"ans": "C",
+"w": "The core of the question lies in identifying which elements of the marketing mix (the 4 Ps: Product, Price, Place, Promotion) are being addressed in the first two sentences of the case study. Let's break down those sentences: \"Their internal team is debating how to define the features of this account, including its core benefits, how it will meet customer needs, and what ancillary services could be bundled with it.\" Defining features, core benefits, meeting customer needs, and bundling ancillary services all directly relate to the Product itself. The \"product\" here is the new savings account.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 57,
+"s": "With respect to Bank Business Correspondents (BC) and Bank Business Facilitators\n(BF), choose the option that correctly identifies the true statement(s) :\nStatements:\n1. Bank Business Correspondents (BCs) are permitted to make transactions on behalf of the\nbank.\n2. Bank Business Facilitators (BFs) are permitted to personally do financial transactions.\n3. One advantage of the BC channel is its cost-effectiveness in scaling the banking model.\n4. All BCs are required to undergo a mandatory certification process before functioning as a\nBusiness Correspondent.",
+"o": [
+"Statements 1, 2 and 3 are true.",
+"Statements 1, 3, and 4 are true.",
+"Statements 2 and 4 are true.",
+"Statements 1, 2, 3, and 4 are true."
+],
+"ans": "B",
+"w": "Bank Business Correspondents (BCs) are permitted to make transactions on behalf f the bank. This is true. BCs are essentially agents of the bank and are authorized to conduct various banking transactions like collecting small value deposits, disbursing small value credit, facilitating remittances, etc., on behalf of the bank. Bank Business Facilitators (BFs) are permitted to personally do financial transactions. This is false.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 58,
+"s": "Which of the following statements accurately describes a \"White Label ATM\" (WLA) ?",
+"o": [
+"WLAs are set up, owned, and operated exclusively by public sector banks.",
+"WLAs are ATMs set up, owned, and operated by non-bank entities permitted by RBI.",
+"WLAs provide banking services only to customers of the specific non-bank entity that\noperates them.",
+"The role of White Label ATM Operators (WLAO) extends to issuing their own debit/credit\ncards."
+],
+"ans": "B",
+"w": "WLAs are set up, owned, and operated exclusively by public sector banks. This is incorrect. WLAs are specifically operated by non-bank entities. WLAs are ATMs set up, owned, and operated by non-bank entities permitted by RBI. This is the correct definition. The key characteristic of a WLA is that it's deployed and perated by a non-bank entity, not by a bank itself. The Reserve Bank of India (RBI) grants permission for these operations. WLAs provide banking services only to customers of the specific non-bank entity that operates them. This is incorrect.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 59,
+"s": "Read the following statements regarding eligibility for internet banking accounts, and\nselect the option that correctly identifies the true statement(s) :\nStatements:\n1. Only individuals of networked branches are eligible to open internet banking accounts.\n2. Corporate customers, including Partnership firms and Trusts, must register through the\n'Corporate Banking' module.\n3. Accounts operated in 'Single' or 'Any One or Survivor' mode are eligible for individuals or\nproprietary concerns.\n4. Accounts operated jointly are always eligible for internet banking as long as KYC norms are\nmet.",
+"o": [
+"Statements 1 and 4 are true.",
+"Statements 2 and 3 are true.",
+"Statements 1, 2, and 3 are true.",
+"Statements 2, 3, and 4 are true."
+],
+"ans": "B",
+"w": "Only individuals of networked branches are eligible to open internet banking accounts. This statement is generally false. While some banks might have initial branch-based registration processes, internet banking is typically available to customers of all branches (especially CBS-enabled ones), and many banks now offer nline registration without a branch visit for individuals, especially with video KYC. The concept isn't limited to \"networked branches\" in the way it might imply a restrictive physical network.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 60,
+"s": "What is a mandatory step for merchants to be enrolled on an e-Gateway?",
+"o": [
+"Payment of an upfront integration fee.",
+"Successful KYC compliance verification process.",
+"Installation of bank-provided hardware.",
+"Attending a compulsory training session."
+],
+"ans": "B",
+"w": "Payment of an upfront integration fee: While some e-Gateways might charge an integration fee, it's not universally mandatory for all merchants to be enrolled. Some might have transaction-based fees, or waive upfront fees. It's a commercial term, not a universal compliance requirement for enrollment. Successful KYC compliance verification process: This is mandatory. Payment gateways handle financial transactions, and to prevent fraud, money laundering, and ther illicit activities, they are legally required to verify the identity and legitimacy of the merchants they onboard.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 61,
+"s": "Read the following statements regarding IMPS (Immediate Payment Service) and its\nfeatures, and select the option that correctly identifies the true statement(s)?\n1. For an IMPS transaction using Mobile-Money-ID (MMID), only the sender needs to register\nfor Mobile Banking and get an MMID.\n2. The Aadhaar Based Remittance Service (ABRS) facilitates IMPS payment initiation by using\nthe beneficiary's Aadhaar number, which is linked to their account.\n3. IMPS is available 24 hours a day, 7 days a week, and 365 days a year.\n4. When initiating an IMPS transaction through an ATM or Internet channel, mobile banking\nregistration for the remitting customer is mandatory.",
+"o": [
+"Statements 1 and 4 are true.",
+"Statements 2 and 3 are true.",
+"Statements 1, 2, and 3 are true.",
+"Statements II, III, and IV are true."
+],
+"ans": "B",
+"w": "For an IMPS transaction using Mobile-Money-ID (MMID), only the sender needs to register for Mobile Banking and get an MMID . This statement is false. For an IMPS transaction using MMID, both the sender and the beneficiary need to have an MMID linked to their respective bank accounts. The MMID is a 7-digit number issued by the bank to its mobile banking registered customers. The sender uses the beneficiary's MMID and mobile number to initiate the transaction, and the beneficiary's bank uses their MMID to identify the correct account.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 62,
+"s": "How is the compensation for DSAs primarily determined?",
+"o": [
+"Based on a fixed monthly salary regardless of performance.",
+"It basically depends on the volumes of business sourced.",
+"As a percentage of the bank's overall profit.",
+"Through a lottery system for top performers."
+],
+"ans": "B",
+"w": "DSAs (Direct Selling Agents) in banking are essentially commission-based agents. They act as intermediaries between banks and potential customers, primarily for sourcing loan applications and other financial products.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 63,
+"s": "Reserve Bank of India (RBI) has decided to dissolve the Banking Codes and\nStandards Board of India (BCSB). Out of the following, which will act as the nodal\ndepartment for BCSBI:",
+"o": [
+"Ombudsman Scheme for NBFCs",
+"Consumer Education and Protection Department (CEPD)",
+"Ombudsman Scheme for Digital Transactions, 2019",
+"None of the above"
+],
+"ans": "B",
+"w": "The Banking Codes and Standards Board of India (BCSBI) was an independent body that formulated codes of conduct for banks to ensure fair treatment of customers. However, it was dissolved by the RBI in September 2021. The Consumer Education and Protection Department (CEPD) of the RBI was established to safeguard the interests of bank customers, handle complaints, and promote consumer awareness. It also acts as a nodal department for consumer protection initiatives. Prior to the dissolution of BCSBI, the CEPD administered the Banking Ombudsman Scheme and acted as the nodal department for BCSBI.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 64,
+"s": "Consider the following statements about Data Mining and Data Warehouses:\n1. Data mining is used by banks to support sales and service.\n2.. A data warehouse serves as the central collective memory of a bank, holding customer\ninformation.\n3.. The learning cycle of a data warehouse means results obtained can be reused for future\nanalysis and marketing plans.\nWhich of the statements given above are correct?",
+"o": [
+"1 and 2 only",
+"1 and 3 only",
+"2 and 3 only",
+"1, 2, and 3"
+],
+"ans": "D",
+"w": "Data mining is used by banks to support sales and service. This statement is correct. Banks extensively use data mining techniques to identify customer segments, predict customer behavior, cross-sell and up-sell products, detect fraud, assess credit risk, and personalize services. This directly supports their sales and service objectives. A data warehouse serves as the central collective memory of a bank, holding customer information. This statement is correct.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 65,
+"s": "If a member bank scores 75 out of 100 in the BCSBI Code Compliance Rating, what\nwould be its rating category?",
+"o": [
+"High",
+"Above average",
+"Average",
+"Below average"
+],
+"ans": "B",
+"w": "The Banking Codes and Standards Board of India (BCSBI) used to conduct annual assessments of banks' compliance with their codes. These assessments resulted in ratings categories. Based on past reports and general knowledge of BCSBI's rating system: High: Typically scored above 80-85 marks. For instance, reports mention banks scoring 95 being in the 'high' category. Above Average: Generally in the range of 70-80 marks. Average: Scores around 60-70 marks. Below Average: Scores below 60 marks.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 67,
+"s": "Consider the appellate process under the Integrated Ombudsman Scheme:\n1. \"Deficiency in service\" is defined as a ground for filing a complaint.\n2. The Executive Director, in charge of Consumer Education and Protection Department of\nRBI, is the Appellate Authority.\n3. The Regulated Entity cannot appeal an Award if it is issued due to not furnishing satisfactory\nand timely information/documents.\nWhich of the statements given above are correct?",
+"o": [
+"I and II only",
+"I and III only",
+"II and III only",
+"I, II, and III"
+],
+"ans": "D",
+"w": "Deficiency in service\" is defined as a ground for filing a complaint. This statement is correct. The Integrated Ombudsman Scheme provides a broad definition of \"deficiency in service\" to cover various shortcomings by regulated entities (banks, NBFCs, etc.) in providing banking and other financial services, and this is indeed the primary ground for filing a complaint. The Executive Director, in charge of Consumer Education and Protection Department of RBI, is the Appellate Authority. This statement is correct.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 68,
+"s": "How is the nominal value of a Sovereign Gold Bond (SGB) calculated?",
+"o": [
+"Based on the average closing price of gold with 99 percent purity on the day of issuance.",
+"By calculating the simple average of the closing price of gold with 99 percent purity three\ndays prior to issuance.",
+"By taking the current market price of gold on the date of redemption.",
+"It is a fixed value set by the government at the time of the scheme's introduction.\n."
+],
+"ans": "B",
+"w": "According to the Reserve Bank of India (RBI) guidelines for Sovereign Gold Bonds: The nominal value of the bond is fixed in Indian Rupees on the basis of the simple average of the closing price of gold with 999 purity (99.9% purity), as published by the India Bullion and Jeweler’s Association Limited (IBJA), for the last three business days f the week preceding the subscription period.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 69,
+"s": "Which statement accurately differentiates Real Estate Funds and REITs ?",
+"o": [
+"Real Estate Funds primarily invest in physical property, while REITs only invest in linked\nsecurities.",
+"REITs distribute income as dividends, while Real Estate Funds do not.",
+"Both are investment vehicles for real estate, but REITs are specifically organizations that\nown and operate real estate to generate regular income for distribution.",
+"Real Estate Funds are less risky than direct property ownership, but REITs involve higher\nrisk due to market volatility."
+],
+"ans": "C",
+"w": "Real Estate Funds primarily invest in physical property, while REITs only invest in linked securities. Real Estate Funds can indeed invest in physical property (direct wnership) or real estate-related securities. REITs are companies that own, operate, r finance income-producing real estate. They invest directly in physical properties (like malls, office buildings, apartments) and derive income from rent. While their shares trade on stock exchanges, they are not only investing in linked securities; they are the owners of real estate. So, this statement is inaccurate.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 70,
+"s": "Investment management primarily involves:",
+"o": [
+"Only buying and selling financial assets.",
+"Handling financial assets and other investments, including devising acquisition and disposal\nstrategies.",
+"Strictly short-term strategies for portfolio holdings.",
+"Only banking and budgeting activities."
+],
+"ans": "B",
+"w": "Only buying and selling financial assets. This is too narrow. While buying and selling are components, investment management is a much broader discipline. It involves research, strategy, and ongoing monitoring, not just execution. Handling financial assets and other investments, including devising acquisition and disposal strategies. This accurately describes investment management. It encompasses the entire process of managing financial assets (like stocks, bonds, real estate, commodities, etc.) and other investment vehicles.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 71,
+"s": "Which of the following statements about PMS are correct?\n1. PMS requires a minimum investment of ₹50 lakh as mandated by SEBI.\n2. PMS is easily accessible to all income groups due to low capital requirements.\n3. Asset management fees under PMS typically range from 2% to 2.5% of the investment\namount.\n4. PMS providers may charge a share of profits above a hurdle rate, in addition to\nmanagement fees.",
+"o": [
+"1, 3, and 4 only",
+"1 and 2 only",
+"2 and 3 only",
+"All of the above"
+],
+"ans": "A",
+"w": "PMS requires a minimum investment of ₹50 lakh as mandated by SEBI. Correct: SEBI’s 2020 regulations set a ₹50 lakh minimum for PMS to target high-net-worth individuals. PMS is easily accessible to all income groups due to low capital requirements. Incorrect: The ₹50 lakh minimum makes PMS suitable only for wealthy investors, not all income groups. Asset management fees under PMS typically range from 2% to 2.5% of the investment amount.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 72,
+"s": "Mr. Sharma, an Indian citizen, stayed in India for 185 days during the financial year\n2023–24. In the previous 4 years, he stayed in India for 400 days in total. He is assessing\nwhether he qualifies as a resident for income tax purposes. Based on the Income Tax Act,\nhow will Mr. Sharma’s residential status be classified?",
+"o": [
+"Resident",
+"Non-Resident",
+"Resident but Not Ordinarily Resident",
+"Resident Indian Citizen (RIC)"
+],
+"ans": "C",
+"w": "Mr. Sharma’s residential status for the financial year 2023–24 under the Income Tax Act, 1961, is determined as follows: Residency Check: An individual is a Resident if they stay in India for ≥182 days in the financial year or ≥60 days in the year plus ≥365 days in the prior 4 years. Mr. Sharma’s 185 days in 2023–24 meets the 182-day condition, making him a Resident. ROR vs. RNOR: A Resident is Resident and Ordinarily Resident (ROR) if they were a resident in 2/10 prior years and stayed ≥730 days in the prior 7 years. Mr.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 73,
+"s": "Mr. Arjun is a self-employed architect who earned ₹15 lakhs during the financial year\nfrom his professional services. He also received ₹1 lakh as a partner’s salary from a firm.\nUnder which head will Mr. Arjun’s total income be taxed?",
+"o": [
+"Capital Gains",
+"Salary Income",
+"Income from Other Sources",
+"Profits and Gains from Business or Profession"
+],
+"ans": "D",
+"w": "Mr. Arjun’s total income, comprising ₹15 lakhs from professional services as a self- employed architect and ₹1 lakh as a partner’s salary from a firm, is taxed under the Income Tax Act, 1961, as follows: Professional Services (₹15 lakhs): Income from a self-employed profession is taxed under Profits and Gains from Business or Profession (Section 28). Partner’s Salary (₹1 lakh): Salary received as a partner from a firm, if allowed by the partnership deed, is also taxed under Profits and Gains from Business or Profession (Section 28(v))",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 74,
+"s": "Mr. Verma creates a Will that declares a trust for running his family business after his\ndemise. The trust's income supports his disabled son.\nWhat will be the tax treatment of income from this trust?",
+"o": [
+"It will be taxed at slab rates applicable to individuals",
+"It will be exempt from tax",
+"It will be taxed at the maximum marginal rate",
+"It will not be taxed at the maximum marginal rate if declared exclusively for the benefit of\na dependent relative"
+],
+"ans": "A",
+"w": "It will be taxed at slab rates applicable to individuals: Correct. As a determinate trust for a specific individual, the income is taxed in the hands of the trustee as if it were the beneficiary’s income, at individual slab rates (based on the son’s total income). It will be exempt from tax: Incorrect. Private trusts for specific individuals are not automatically exempt unless they qualify as charitable trusts or meet specific exemption criteria, which this trust does not appear to do. It will be taxed at the maximum marginal rate: Incorrect.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 75,
+"s": "Mr. Ramesh sold his residential property on 1st January 2024 and earned a long-term\ncapital gain of ₹40 lakh. He reinvested ₹40 lakh into specified bonds on 25th April 2024.\nWill Mr. Ramesh be eligible for exemption under Section 54EC?",
+"o": [
+"No, because he invested more than ₹30 lakh",
+"Yes, because investment was within 6 months of transfer",
+"No, because he did not purchase another house",
+"Yes, but only if he files income tax return before 31st March."
+],
+"ans": "B",
+"w": "No, because he invested more than ₹30 lakh: Incorrect. The cap for Section 54EC is ₹50 lakh per financial year, not ₹30 lakh. The ₹40 lakh investment is within the limit. Yes, because investment was within 6 months of transfer: Correct. The investment f ₹40 lakh in specified bonds was made within 6 months (3.8 months) of the sale, and it meets all other conditions (long-term asset, within ₹50 lakh cap). No, because he did not purchase another house: Incorrect. Section 54EC does not require purchasing another house; that condition applies to Section 54.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 76,
+"s": "Mr. Suresh buys an insurance plan where he receives a certain amount every 5 years.\nHe is also assured that in case of his untimely death, the full sum assured will be paid to his\nfamily. What type of policy has Mr. Suresh likely purchased?",
+"o": [
+"Endowment Policy",
+"Term Insurance Policy",
+"Money Back Policy",
+"Pension Plan"
+],
+"ans": "C",
+"w": "Asian Clearing Union Endowment Policy: An endowment policy combines savings and insurance. It pays a lump sum at maturity (if the policyholder survives the term) or the sum assured upon death during the term. However, endowment policies typically do not provide periodic payouts every few years; they focus on a single payout at maturity. This does not fully align with the feature of receiving payments every 5 years. Term Insurance Policy: A term insurance policy provides pure life cover, paying the sum assured only upon the policyholder’s death during the term.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 77,
+"s": "Which of the following statements about banks undertaking insurance business with\nrisk participation is/are correct?\n1.Banks can do so directly through their departments.\n2. Banks must form a subsidiary or joint venture to undertake insurance business with risk\nparticipation.\n3. A bank must have a net worth of ₹1000 crore and invest a minimum of ₹500 crore into the\nsubsidiary/JV.\n4. The bank must have a minimum of 5% net NPA.",
+"o": [
+"1 and 4 only",
+"2 and 3 only",
+"1, 3, and 4 only",
+"All of the above"
+],
+"ans": "B",
+"w": "Banks can do so directly through their departments: Incorrect. Banks cannot undertake insurance with risk participation departmentally; they must use a subsidiary or joint venture (JV). Banks must form a subsidiary or joint venture: Correct. RBI mandates a separate subsidiary/JV for insurance business with risk participation. Net worth of ₹1000 crore and invest ₹500 crore in subsidiary/JV: Incorrect. Banks need a ₹1000 crore net worth, but there’s no mandated ₹500 crore investment requirement. Minimum 5% net NPA: Incorrect. RBI requires net NPAs to be ≤3%, not a minimum of 5%.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 78,
+"s": "What is the role of internal customers (staff) in the cross-selling process?",
+"o": [
+"They design the products",
+"They provide feedback to regulatory authorities",
+"They are responsible for selling and communicating product relevance to target customers",
+"They create advertisements for cross-selling"
+],
+"ans": "C",
+"w": "They design the products: Incorrect. Staff involved in cross-selling (e.g., frontline employees, relationship managers) do not typically design the products. Product design is usually handled by specialized teams like product development or management, not the staff executing cross-selling. They provide feedback to regulatory authorities: Incorrect. Providing feedback to regulatory authorities is not a primary role of staff in the cross-selling process.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 79,
+"s": "What is the primary objective of the TReDS platform?",
+"o": [
+"Providing long-term loans to MSMEs",
+"Facilitating foreign exchange for exporters",
+"Enabling MSMEs to promptly encash receivables and reduce credit risk",
+"Supporting agricultural subsidies"
+],
+"ans": "C",
+"w": "Providing long-term loans to MSMEs: Incorrect. TReDS is not about providing long- term loans. It focuses on short-term financing by discounting trade receivables (invoices) to provide immediate liquidity to MSMEs, not long-term credit. Facilitating foreign exchange for exporters: Incorrect. TReDS is not designed for foreign exchange transactions or specifically for exporters. Its primary focus is on domestic trade receivables, enabling MSMEs to encash their invoices from buyers, regardless of whether the transactions are domestic or export related.",
+"ref": ""
+},
+{
+"sess": "May 2025",
+"n": 80,
+"s": "XYZ Pvt. Ltd., a mid-sized company, has surplus working capital for the next 2 months.\nThe CFO wants to earn some returns without compromising on liquidity. They consider\nputting the amount into a Money Market Mutual Fund. What benefit does a company like\nXYZ Pvt. Ltd. derive from investing in MMMFs?",
+"o": [
+"Guaranteed fixed interest and capital protection",
+"Exposure to high-growth equity segments",
+"Better returns than idle cash or savings account with high liquidity",
+"Long-term capital gains from infrastructure bonds"
+],
+"ans": "C",
+"w": "Guaranteed fixed interest and capital protection: Incorrect. MMMFs do not guarantee fixed interest or capital protection. Returns depend on the performance of underlying securities, and while they are low-risk due to investments in high-quality instruments, there is no absolute guarantee of capital preservation. Exposure to high-growth equity segments: Incorrect. MMMFs invest in short-term debt instruments, not equities. They are not designed to provide exposure to high- growth equity segments, which are associated with higher risk and volatility.",
+"ref": ""
+}
+]

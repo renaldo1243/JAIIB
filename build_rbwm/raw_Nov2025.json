@@ -1,0 +1,968 @@
+[
+{
+"sess": "Nov 2025",
+"n": 1,
+"s": "Prosperity Bank has separate departments for Savings, Loans, and Cards. Each\ndepartment uses different software. Customer data is not shared between systems. A\ncustomer's address update in Savings does not reflect in Loans. What is the core\norganizational model of Prosperity Bank?",
+"o": [
+"Vertical",
+"Horizontal",
+"Predominantly Vertical",
+"Hybrid"
+],
+"ans": "B",
+"w": "The core organizational model of Prosperity Bank is Horizontal. This conclusion is drawn by analysing the key characteristics described in the case study against the definitions of the different models. Let's break down the evidence from the case: 1. \"Has separate departments for Savings, Loans, and Cards.\" This is a classic structural feature of a horizontally organized bank. The organization is divided \"horizontally\" into product-based silos or lines of business. Each product department operates like a separate mini bank. 2.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 2,
+"s": "Which of the following statements are correct regarding Priority Centre’s?\n1. They focus on mass-market customers with standardized product offerings.\n2. They provide personalized services and exclusive banking amenities to privileged clients.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"ans": "B",
+"w": "Let's analyse each statement in detail: Analysis of Statement I: Statement: \"They focus on mass-market customers with standardized product fferings.\" This statement describes the exact opposite of a Priority Centre's function. The term \"Priority Centre\" itself indicates that the branch gives priority to a specific, select group of clients—not the mass market. Mass-market customers are served through General Centres, which provide standard, one-size-fits-all banking products (e.g., basic savings accounts, fixed deposits, personal loans).",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 3,
+"s": "Which of the following statements are correct regarding the risk and return profiles of\ndifferent banking segments?\n1. Retail banking has widespread risk and generally offers higher returns to the bank.\n2. Corporate banking has concentrated risk and generally offers lower returns to the bank.",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"ans": "C",
+"w": "Let's analyse each statement in detail: Analysis of Statement I: Statement: \"Retail banking has widespread risk and generally offers higher returns to the bank.\" Widespread Risk: Retail banking involves lending to a vast number of individual customers (e.g., for home loans, car loans, personal loans, credit cards). Because the loan portfolio is spread across thousands or millions of borrowers, the failure f a few accounts does not jeopardize the entire portfolio. This is the principle of diversification, which makes the risk \"widespread\" and lower in concentration.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 4,
+"s": "Based on the financial data provided below, which bank is more efficient in utilizing its\nassets while controlling costs?\nFinancial Metric       Bank C                 Bank D                 Interpretation of Metric\nReturn on Assets 1.5%                       1.2%                 Higher is Better\n(ROA)\nOperating Efficiency High                   Low                  Lower is Better.\nRatio",
+"o": [
+"Bank C",
+"Bank D",
+"Both are equally efficient",
+"Cannot be determined"
+],
+"ans": "A",
+"w": "The table shows a trade-off between the two banks: 1. Superior Asset Utilization (Bank C): Bank C has a higher Return on Assets (ROA). This means it is significantly more effective at using its assets (loans, investments) to generate profit. For every ₹100 in assets, Bank C earns ₹1.50, while Bank D earns only ₹1.20. 2. The Cost Control Trade-off: Bank D wins on cost control, indicated by its Low Operating Efficiency Ratio. This means it spends less to earn each rupee of revenue. Bank C has a High Operating Efficiency Ratio, meaning its operating expenses are high relative to its income.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 5,
+"s": "City Bank implemented a new system to track customer transactions. When a customer,\nPriya, makes a large payment to a jewellery store, the system flags it as a potential\n\"wedding\" moment. The Relationship Manager immediately contacts Priya to offer a pre-\napproved:\n1. Home Loan for a new house.\n2. Joint Savings Account.\n3. Travel Loan for her honeymoon.\nAdditionally, the bank allows its premium customers to easily redeem reward points for flight\nupgrades and hotel stays.\nBased on City Bank's strategy, which of the following statements is/are correct?\nI. The bank uses real-time events to identify cross-selling opportunities.\nII. Products are offered based on generalized customer demographics.\nIII. The strategy helps in improving customer relationship depth.\nIV. Reward point redemption is part of maintaining profitable customers.",
+"o": [
+"I and II only",
+"I, III and IV only",
+"II and III only",
+"I, II, III and IV"
+],
+"ans": "B",
+"w": "Analysis of Each Statement Statement I: \"The bank uses real-time events to identify cross-selling opportunities.\" Case Study Evidence: The case study begins by stating, \"City Bank implemented a new system to track customer transactions. When a customer, Priya, makes a large payment to a jewellery store, the system flags it as a potential 'wedding' moment.\" Detailed Justification: This is the literal definition of real-time cross-selling. The bank is not relying on periodic reviews but is using a live transaction as a trigger (a \"Moment of Truth\").",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 6,
+"s": "A bank has provided the following financial details for a particular product line for the\nyear:\n• Total Revenue (Sales) from Fees & Commissions: ₹ 8,00,000\n• Cost of Goods Sold (Direct Costs associated with the service): ₹ 3,50,000\n• Selling, General & Administrative Expenses (SG&A): ₹ 1,50,000\n• Interest Expenses on Borrowings: ₹ 50,000\n• Taxes Paid: ₹ 60,000\nWhat is the Net Profit Margin for this product line?",
+"o": [
+"12.5%",
+"18.75%",
+"23.75%",
+"30.0%"
+],
+"ans": "C",
+"w": "Step 1: Calculate Gross Profit (GP) Gross Profit = Sales - COGS = ₹ 8,00,000 - ₹ 3,50,000 = ₹ 4,50,000 Step 2: Calculate Operating Profit (OP) Operating Profit = Gross Profit - SG&A = ₹ 4,50,000 - ₹ 1,50,000 = ₹ 3,00,000 Step 3: Calculate Net Profit (NP) Net Profit = Operating Profit - Interest & Taxes = ₹ 3,00,000 - (₹ 50,000 + ₹ 60,000) = ₹ 3,00,000 - ₹ 1,10,000 = ₹ 1,90,000 Step 4: Calculate Net Profit Margin Net Profit Margin = (Net Profit / Sales) × 100 = (₹ 1,90,000 / ₹ 8,00,000) × 100 = 0.2375 × 100 = 23.75% Therefore, the Net Profit Margin is 23.75%. Module B",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 7,
+"s": "According to the application of Maslow's Need Hierarchy Theory in banking, which of\nthe following financial products is primarily aligned with a customer's 'Safety Needs'?",
+"o": [
+"Retirement Solutions",
+"Term Insurance",
+"Tax Planning",
+"Home Improvement Loans"
+],
+"ans": "C",
+"w": "In Maslow's hierarchy, Safety Needs include the desire for security, stability, and protection from financial harm. Tax Planning directly addresses this need by helping customers secure their finances, ensure regulatory compliance, and protect their income from unnecessary tax liabilities, thereby providing financial safety and stability.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 8,
+"s": "With reference to the deregulated interest rate framework on savings deposit accounts\nin India, which of the following statements is/are correct?\nI. The interest rate on savings accounts was deregulated in 2011, allowing banks to set their\nown rates.\nII. The interest rate policy for savings accounts must be approved by the individual branch\nmanagers based on local competition.\nIII. Banks must pay a uniform interest rate on the entire end-of-day balance in a savings\naccount.\nIV. Banks have the freedom to offer differential interest rates on savings account balances\nexceeding ₹1 lakh.",
+"o": [
+"I and II only",
+"I and IV only",
+"II and III only",
+"I, III, and IV only"
+],
+"ans": "B",
+"w": "Analysis of Each Statement Statement I is correct: \"Int. rate deregulated since 2011.\" This gave banks the autonomy to set their own interest rates on savings accounts. Statement II is incorrect: The policy is not set by branch managers. The interest rate policy must be approved by the \"Board of Directors/committee\" at the bank's corporate level. Statement III is incorrect: The rule is not uniform for the entire balance. The framework mandates a uniform rate only on balances up to ₹1 lakh. For higher balances, differential rates can be applied.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 9,
+"s": "Consider the following items from a bank's financial statement:\n1. Custodial fees for safeguarding a mutual fund's assets.\n2. Underwriting commissions for a corporate bond issue.\n3. Interest on a cash credit account of a manufacturing firm.\n4. Earnings from a cross-selling general insurance product.\nWhich of the pairs correctly represents Non-Interest Income sources?",
+"o": [
+"1 and 3",
+"2 and 4",
+"1, 2, and 4",
+"2, 3, and 4"
+],
+"ans": "C",
+"w": "To solve this, we need to categorize each item as either Interest Income or Non-Interest Income. 1. Custodial fees for safeguarding a mutual fund's assets. Nature of Income: This is a fee-based service. The bank is acting as a custodian, safeguarding securities and other assets for the mutual fund. Classification: The bank charges a fee for this service. It does not involve lending money or earning interest. Verdict: Non-Interest Income 2. Underwriting commissions for a corporate bond issue.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 10,
+"s": "Which of the following scenarios is the most direct example of a \"Market Risk\" for a\nbank?",
+"o": [
+"A business borrower is unable to repay its loan after a recession reduces its sales.",
+"A bank teller processes a fraudulent withdrawal from a customer's account.",
+"The value of the bank's investment portfolio declines due to a sudden fall in stock market\nprices.",
+"A retail customer loses their job and defaults on a personal loan."
+],
+"ans": "C",
+"w": "Market Risk simply as \"Change in market prices.\" market price, which leads to a loss in the value of the bank's holdings. This is a pure market risk.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 11,
+"s": "Consider the following statements regarding the features of a \"Bad Bank\":\nI. It is a specialized financial institution that purchases non-performing assets (NPAs) from\ncommercial banks at a discounted value.\nII. Its primary aim is to recover the maximum possible value from the acquired stressed\nassets over time.\nIII. By transferring bad loans, it helps the original bank reduce its provisioning burden and\nimprove its capital adequacy.\nIV. It helps in restoring confidence in the banking system by clearly segregating toxic assets\nfrom the healthy ones in the bank's balance sheet.\nWhich of the statements given above are correct?",
+"o": [
+"I and II only",
+"I, III, and IV only",
+"II and IV only",
+"I, II, III, and IV"
+],
+"ans": "D",
+"w": "All the statements correctly describe the core features and objectives of a Bad Bank: Statement I is correct: A Bad Bank, like India's NARCL, functions as a reconstruction company that acquires bad loans from banks, typically at a price below their book value (i.e., at a discount). Statement II is correct: The fundamental business model of a Bad Bank is to manage and resolve the stressed assets it purchases, aiming to recover as much money as possible ver a period of time. Statement III is correct: A key benefit for the selling bank is the cleansing of its balance sheet.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 12,
+"s": "Under the Recovery of Debts due to Banks and Financial Institutions Act, 1993, which\nof the following actions falls within the legal powers of a Debt Recovery Tribunal (DRT)?",
+"o": [
+"Awarding compensation to a borrower for deficiency in services by a bank.",
+"Entertaining a recovery application filed by a housing finance company for a defaulted\nloan.",
+"Prosecuting a bank manager for criminal negligence in the sanctioning of a loan.",
+"Adjudicating a borrower's claim for damages due to a breach of contract by a financial\ninstitution."
+],
+"ans": "B",
+"w": "from banks and financial institutions.\" A housing finance company is a recognized Financial Institution (FI), making its recovery application admissible in a DRT. Options A, C, & D are incorrect as they fall outside the DRT's jurisdiction. The DRTs cannot address claims of:",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 13,
+"s": "Under the Pradhan Mantri Awas Yojana (PMAY), what is the maximum carpet area\nallowed for a house eligible for credit-linked interest subsidy under the Economically\nWeaker Section (EWS) category? (Select the most appropriate answer from the options\ngiven below)",
+"o": [
+"30 sq. m",
+"60 sq. m",
+"120 sq. m",
+"150 sq. m"
+],
+"ans": "A",
+"w": "According to the PMAY guidelines, the maximum carpet area for each income category is clearly specified: EWS (Economically Weaker Section): 30 sq. m LIG (Low Income Group): 60 sq. m MIG I (Middle Income Group I): 120 sq. m MIG II (Middle Income Group II): 150 sq. m Therefore, for the EWS category, the maximum permissible carpet area is 30 square meters.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 14,
+"s": "Which of the following is a Credit Information Company (CIC) in India?",
+"o": [
+"National Payments Corporation of India (NPCI)",
+"TransUnion CIBIL Limited",
+"Clearing Corporation of India Limited (CCIL)",
+"Securities and Exchange Board of India (SEBI)"
+],
+"ans": "B",
+"w": "Experian, Equifax, and CRIF High Mark.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 15,
+"s": "Which of the following is NOT a physical component of an Automated Teller Machine\n(ATM)?",
+"o": [
+"Card Reader",
+"Cash Dispenser",
+"Encrypted PIN",
+"Keypad"
+],
+"ans": "C",
+"w": "An ATM is composed of various physical (hardware) components and logical (software/data) elements. magnetic stripe of the ATM card. dispensing unit, that counts and delivers banknotes to the user. transaction options. that is entered by the user and then converted into a secure, encrypted format by the ATM's software for transmission. It is an intangible, logical security measure, not a piece f hardware you can touch.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 16,
+"s": "According to RBI guidelines, which of the following statements regarding the opening\nand operation of a savings account for a minor is/are correct?\nI. A minor above 10 years of age, who can read and write and sign in the presence of an\nofficial, can open and operate the account themselves.\nII.     The maximum balance permitted in a minor's savings account at any time is\n₹1,00,000.\nIII.    For all minors (below 18 years), the PAN of the parent or guardian must be provided\nmandatorily during account opening.\nIV. A cheque book facility can be provided to a minor if they can understand and take\nnecessary precautions.",
+"o": [
+"I and II only",
+"I, II, and IV only",
+"I and IV only",
+"I, II, III, and IV"
+],
+"ans": "B",
+"w": "Let's verify each statement against the guidelines: Statement I is correct: The guidelines clearly state that a minor above 10 years can open and operate an account independently if they meet the conditions of being able to read and write, sign in the presence of an official, and provide the necessary documents. Statement II is correct: The guidelines explicitly mention \"Max Balance is Rs. 1,00,000\" for a minor's account. Statement III is incorrect: This statement is too absolute. The rule states that the PAN f the parent/guardian should be provided.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 17,
+"s": "Under what conditions is the restructuring of a loan typically considered by a bank?",
+"o": [
+"When a borrower requests a lower interest rate despite having a stable income and\nmaking regular payments.",
+"When a borrower is facing financial hardship that is temporary in nature, and there is a\nreasonable certainty of repayment in the future.",
+"When a bank wants to improve its profit margins by renegotiating terms with all its\nborrowers.",
+"When a borrower has fully repaid an existing loan and is eligible for a new, larger one."
+],
+"ans": "B",
+"w": "Loan restructuring is a relief mechanism for borrowers facing genuine financial stress, not a tool for general renegotiation. The core conditions are: Financial Hardship: The borrower must demonstrate a genuine inability to service the loan under the original terms due to issues like a business downturn, job loss, or industry-wide stress. Temporary Nature: The bank must be convinced that the borrower's financial problems are temporary and not permanent insolvency. Future Repayment Certainty: The most critical condition is that the revised repayment plan must be viable.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 18,
+"s": "An account is formally classified as 'Inoperative' based on which of the following\ncriteria?",
+"o": [
+"The account maintains a nil balance for a consecutive period exceeding six months.",
+"No customer-induced transactions are recorded in the account for a continuous period of\ntwo years.",
+"The account holder fails to comply with the bank's periodic KYC review requirements.",
+"The bank initiates closure proceedings due to dormant status and unsuccessful\ncommunication attempts."
+],
+"ans": "B",
+"w": "The guidelines explicitly state that an account is classified as 'Inoperative' after a \"Time period of no operations (2 years).\" The key determinant is the absence of any transactions initiated by the account holder (e.g., deposits, withdrawals, cheque clearances) over this two-year duration. It is critical to note that automated entries, such as the crediting of interest or the debiting of service charges by the bank, do not constitute customer- induced operations and thus do not reset this timeline.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 19,
+"s": "As per the KYC guidelines derived from the Prevention of Money Laundering Act\n(PMLA), 2002, which of the following constitutes a mandatory regulatory requirement for\nbanks?",
+"o": [
+"Accounts can be opened with fictitious names if supported by a declaration from the\nintroducer.",
+"A bank must refuse to open an account if the prospective customer is uncooperative\nduring the Customer Due Diligence (CDD) process.",
+"The bank's KYC policy requires approval from the Head of the Retail Banking division.",
+"The identity of a joint account holder need not be verified if the primary holder has a long-\nstanding relationship with the bank."
+],
+"ans": "B",
+"w": "The KYC guidelines clearly state the following principles, which align with the correct answer: measures not possible – customer’s non-reliability / non-cooperation.\" This is a fundamental requirement to mitigate money laundering risks. name account.\" specifically \"BOD approval\" (Board of Directors), not just the Head of Retail Banking. even in Joint Accounts,\" meaning CDD must be performed for all account holders.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 20,
+"s": "Under the SARFAESI Act, 2002, a bank issues a Demand Notice under Section 13(2) to\na borrower after classifying the account as an NPA. Which of the following statements\nregarding this notice is correct? (Select the most appropriate answer from the options given\nbelow)",
+"o": [
+"The borrower is required to discharge the full dues within 30 days from the receipt of the\nnotice.",
+"The borrower is legally restricted from transferring any of the secured assets without the\nbank's prior written consent after receiving the notice.",
+"If the borrower raises objections to the notice, the secured creditor has 30 days to\nconsider and respond to them.",
+"The notice is issued as a final step, just before filing a case in a civil court for recovery."
+],
+"ans": "B",
+"w": "SARFAESI Act clearly outlines the procedures: Borrower/Mortgagor/Guarantor is restricted from transferring any secured assets without the bank's prior written consent.\" days. within 15 days, not 30 days. security without court intervention. The demand notice is an initial step in this extra- judicial process, not a precursor to a civil court case.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 21,
+"s": "As per the simplified KYC guidelines, what is the maximum total period for which a\n'Small Account' can be maintained for a customer who lacks Officially Valid Documents\n(OVD)?",
+"o": [
+"12 months",
+"18 months",
+"24 months",
+"36 months"
+],
+"ans": "C",
+"w": "The provided guidelines for a 'Small Account' clearly state the validity period as: \"Max period = 12 m + 12 m (if proof of application for OVD)\" This means: The initial validity of the Small Account is 12 months. This can be extended for a further 12 months if the customer provides proof of having applied for an Officially Valid Document (OVD). Therefore, the maximum total period the account can remain operational is 12 + 12 = 24 months.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 22,
+"s": "Mr. Sharma, a retired government school teacher, holds a savings account with PNBH\nBank since 2010. His account is categorized as 'Low Risk'. He last updated his KYC in January\n2015.In December 2023, he receives an SMS from PNBH Bank stating, \"Dear Customer, your\nKYC records are due for a periodic update. Please visit your branch or use our digital V-CIP\nfacility at your earliest convenience to avoid operational restrictions on your account.\"\nMr. Sharma is confused. He believes that since he is a retired person with a simple savings\naccount and no large transactions, his KYC should be a one-time requirement. He ignores\nthe message. In March 2024, he tries to make an online fund transfer to pay his hospital\nbill, but the transaction fails. He visits the bank to inquire. Based on the RBI's Master\nDirections on KYC, what is the most likely reason for the transaction failure and the bank's\naction?",
+"o": [
+"The bank has made an error, as low-risk accounts like Mr. Sharma's never require KYC\nupdates after the initial submission.",
+"The transaction failed due to a technical glitch; it is unrelated to the KYC update notice he\nreceived.",
+"The bank has correctly imposed transaction restrictions because Mr. Sharma failed to\ncomplete his periodic KYC update, which was due by January 2025, as per the 10-year\ncycle.",
+"The bank has incorrectly classified him as a 'High-Risk' customer, triggering an early KYC\ndemand, which led to the restrictions."
+],
+"ans": "C",
+"w": "As per the RBI's risk-based KYC norms, Low-Risk customers must update their KYC at least once every ten years. Mr. Sharma's last KYC update was in January 2015. Therefore, his next KYC was due by January 2025. The bank, following a prudent practice, started notifying him well in advance from December 2023. His failure to comply with the periodic updation request led the bank to impose operational restrictions on his account, which would typically include blocking debit transactions (like online fund transfers), as mandated by RBI guidelines.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 23,
+"s": "Prospera Industries Ltd. defaulted on a term loan of ₹5 crore from ABC Bank. The bank\nfiled a recovery application with the Debt Recovery Tribunal (DRT) and obtained an order\nin its favour. Simultaneously, Prospera Industries has filed a separate lawsuit in a civil court\nagainst ABC Bank. They are claiming ₹1 crore in damages, alleging that the bank's gross\nnegligence in disbursing the loan in a delayed and piecemeal manner led to project cost\noverruns and ultimately caused the business to fail. ABC Bank's legal counsel is now advising\nthe bank on the maintainability of this lawsuit filed by the company. Based on the powers\nof the DRT, what is the most accurate legal advice the bank's counsel should give?",
+"o": [
+"The civil court is the correct forum for the company's lawsuit, as the DRT's order on the\nbank's recovery application is separate from the company's claim for damages.",
+"The company's lawsuit for damages should be transferred to the DRT that is already\nhearing the recovery case, as the DRT can comprehensively handle all interconnected\nmatters.",
+"The civil court lacks jurisdiction. The company's claim for damages is not maintainable\nbefore the DRT either, as such claims fall outside the DRT's statutory powers.",
+"The DRT must first settle the company's claim for damages before proceeding with the\nbank's recovery application to ensure complete justice."
+],
+"ans": "C",
+"w": "As per the provided statement and the Recovery of Debts and Bankruptcy Act, 1993 (RDB Act), the DRT has specific jurisdiction limited to the recovery of debts due to banks and financial institutions. The DRT's authority does not extend to handling ancillary claims such as damages, deficiency of services, or breach of contract filed against the lender. Therefore, the company's lawsuit for damages, being a separate cause of action, cannot be entertained by the DRT.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 24,
+"s": "What is the minimum amount of loan for which penalties in case of wilful defaults\ncan be invoked?",
+"o": [
+"50 lakhs",
+"25 lakhs",
+"30 lakhs",
+"45 lakhs"
+],
+"ans": "B",
+"w": "1. RBI Master Circular: This threshold is explicitly defined in the RBI's Master Circular on Wilful Defaulters, which is revised periodically. The ₹ 25 lakh limit includes the principal amount and its corresponding interest. 2. Applicability: This criterion applies uniformly to all banks and financial institutions regulated by the RBI.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 25,
+"s": "Which of the following is NOT typically considered a liability product for the bank?",
+"o": [
+"Savings Bank Deposits",
+"Recurring Deposits",
+"Credit Cards",
+"Current Account Deposits"
+],
+"ans": "C",
+"w": "A bank's liabilities are essentially the sources of its funds—the money it owes to others. Deposit products are the primary liabilities, as the bank is obligated to return this money to the depositors. all classic examples of liability products. The money deposited in these accounts represents funds that the bank must safeguard and return on demand or as per the contract. credit card, the bank is essentially extending a short-term unsecured loan. The utstanding amount on the card is a receivable (an asset) for the bank, as it represents money that the customer owes to the bank.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 26,
+"s": "Mr. Rajesh Kumar, a 58-year-old retired school teacher, has a Fixed Deposit of ₹10\nlakhs with your bank, which matures in 12 months. The annual interest rate is 6.5%. His\ntotal income for the financial year, including his pension and interest from other savings, is\nexpected to be below the taxable limit. He is concerned about the Tax Deducted at Source\n(TDS) on his FD interest and visits your branch for guidance.\nA few months later, Mrs. Savitri Devi, a 62-year-old widow and Mr. Kumar's neighbour, also\napproaches you. She has a similar Fixed Deposit and relies entirely on the interest income\nfor her monthly expenses. Her total annual income is also well within the non-taxable\nbracket. She has heard from Mr. Kumar that one can submit a form to stop TDS and wants\nto do the same.Based on the scenario and standard banking knowledge, which of the\nfollowing sequences of actions by the bank is MOST appropriate and correct?",
+"o": [
+"For Mr. Kumar: Accept his Form 15H. For Mrs. Savitri Devi: Accept her Form 15G. Issue\nForm 16A to both at the end of the financial year if TDS was deducted on any other\nincome.",
+"For Mr. Kumar: Accept his Form 15G. For Mrs. Savitri Devi: Accept her Form 15H. Ensure\nTDS deducted on their interest is paid to the government by the 7th of the subsequent\nmonth (or by 30th April for March quarter).",
+"For Mr. Kumar: Inform him he is not eligible for any form as he is below 60. For Mrs. Savitri\nDevi: Accept her Form 15H. Deposit the TDS collected from all such customers to the\ngovernment by the end of the financial year.",
+"For Mr. Kumar: Accept his Form 15G. For Mrs. Savitri Devi: Accept her Form 15H. Do not\ndeduct TDS on their interest income as the forms are on record, and issue Form 16A for\nany other TDS deductions made during the year."
+],
+"ans": "D",
+"w": "Eligibility of Forms: The core of the case study tests the knowledge of the correct form for different age groups. As per the provided content and banking regulations: Form 15G is for individuals below 60 years of age (Mr. Kumar, 58). Form 15H is for individuals aged 60 years or more (Mrs. Savitri Devi, 62). Purpose of Forms: The primary purpose of these forms is to intimate the bank that the declarant's total income is below the taxable limit. Once a valid form is submitted, the utcome (\"Do not deduct TDS...\").",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 28,
+"s": "Tech Corp India Pvt. Ltd., with offices in Pune, Hyderabad, and Delhi, uses ECS\n(Electronic Clearing Service) to disburse monthly salaries to its 2,000 employees across\nIndia. The company’s corporate bank is in Mumbai. Employees hold accounts in various\nbanks across different states. Tech Corp’s salary disbursement is an example of?",
+"o": [
+"NEFT transfer",
+"RTGS transfer",
+"ECS Credit",
+"BBPS collection"
+],
+"ans": "C",
+"w": "ECS Credit is designed specifically for one-to-many payments where a single entity (here, Tech Corp) needs to pay many recipients (employees) at once. Salaries are periodic and repetitive, fitting the ECS use case perfectly.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 29,
+"s": "How long must an account be classified as an NPA before it can be classified as a\nDoubtful Asset?",
+"o": [
+"6 months",
+"9 months",
+"More than 12 months",
+"3 months"
+],
+"ans": "C",
+"w": "Understanding NPA and Asset Classification: NPA = Non-Performing Asset. This means the borrower has not made principal or interest payments for a specified period (usually 90 days). Banks classify NPAs into three categories based on the duration they remain non-performing and the value of security: Substandard Asset Doubtful Asset Loss Asset Substandard Asset: NPA for up to 12 months & Doubtful Asset: NPA for more than 12 months This means: 0 to 12 months NPA → Substandard Beyond 12 months NPA → Doubtful",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 30,
+"s": "Consider the following Statements.\n1. Statement 1: Mr. Verma has a CIBIL score of 750 and applies for a personal loan. As per\nthe content, his application has a 90% approval chance.\n2. Statement 2: To maintain a favourable credit score, one should always pay only\nthe minimum amount due on their credit card.\n3. Statement 3: Defaulting as a guarantor on a loan can negatively impact your credit score.\n4. Statement 4: A high number of credit report enquiries has no effect on your credit score.\n5. Statement 5: Diversifying credit sources is a benefit of using CIR (Credit Information\nReport).\nWhich of the above statements are CORRECT?",
+"o": [
+"1, 2 and 3",
+"1, 3 and 5",
+"3, 4 and 5",
+"2, 3 and 4"
+],
+"ans": "B",
+"w": "Statement 1 is correct (CIBIL > 700 → 90% approval chance). Statement 2 is incorrect (paying in full is favourable, not minimum only). Statement 3 is correct (default as guarantor → unfavourable score). Statement 4 is incorrect (too many enquiries → unfavourable). Statement 5 is correct (diversifying credit is a benefit of CIR).",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 31,
+"s": "Which of the following technological services NOT originally evolved by IDRBT?",
+"o": [
+"Indian Financial Network (INFINET)",
+"Unified Payments Interface (UPI)",
+"Structured Financial Messaging System (SFMS)",
+"National Financial Switch (NFS)"
+],
+"ans": "B",
+"w": "\"Tech. Services evolved by IDRBT –\": Indian Financial Network (INFINET) Structured Financial Messaging System (SFMS) National Financial Switch (NFS) Indian Banking Community Cloud (IBCC) Promoted The Indian Financial Technology and Allied Services (IFTAS)",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 32,
+"s": "Which among the following is/are correct regarding Cross-Border PPIs?\n1. They can be used for outward fund transfers under the Liberalized Remittance Scheme\n(LRS).\n2. They must be issued by banks having an Authorized Dealer Category I license under FEMA.\n3. They require PIN compliance for security purposes.",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"ans": "B",
+"w": "Statement 1: \"They can be used for outward fund transfers under the Liberalized Remittance Scheme (LRS).\" This is a direct prohibition. Cross-border PPIs are not permitted for outward remittances under LRS. Their typical use is for inbound spending by foreign nationals or for Indians to spend while abroad, not for sending money out of the country. Statement 2: \"They must be issued by banks having an Authorized Dealer Category I license under FEMA.\" FEMA = Foreign Exchange Management Act, 1999. It regulates all foreign exchange transactions in India.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 33,
+"s": "Mr. Sharma applies for an educational loan of ₹6 lakh for his daughter's engineering\ncourse. The tuition fee is ₹4 lakh, and other estimated expenses are: lodging ₹1 lakh, books\n& instruments ₹50,000, and travel expenses ₹30,000. What is the maximum amount the\nbank can sanction for the purchase of books and instruments, considering the guidelines?",
+"o": [
+"₹50,000",
+"₹80,000 (20% of tuition fee)",
+"₹1,00,000",
+"No specific limit; realistic assessment only"
+],
+"ans": "B",
+"w": "1. Under \"Eligible Expenses for loan\", the last bullet says: Purchase of books/instruments/uniforms – Realistic assessments, with a cap of 20% of the tuition fee 2. Identify key figures from the case: Tuition fee (approved) = ₹4 lakh 20% of tuition fee = 4,00,000 × 20% = ₹80,000",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 34,
+"s": "Which of the following is/are correct regarding disbursement of personal loans?\n1. Disbursement is always made directly to the borrower's account.\n2. Disbursement can be made directly to the supplier wherever feasible.\n3. For secured loans, disbursement is made by crediting the borrower's account.\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"ans": "B",
+"w": "Statement 1: \"Disbursement is always made directly to the borrower's account.\" The word \"always\" makes this statement false. Disbursement is not always to the borrower’s account; it can also be made to the supplier. Statement 2: \"Disbursement can be made directly to the supplier wherever feasible. Yes, this is explicitly stated as: \"Directly to supplier wherever feasible. Statement 3: \"For secured loans, disbursement is made by crediting the borrower's account.\" Yes, it is written: \"Credit to account in respect of secured loan.\"",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 35,
+"s": "Mr. Sharma wants to purchase a residential property valued at ₹75,00,000 (75 lakh).\nHe has savings of ₹15,00,000 to contribute as a down payment. The bank follows the RBI\nguidelines for home loans, which allow an LTV ratio of up to 80% for this loan amount.\nWhat is the maximum loan amount Mr. Sharma can get based on the LTV ratio?",
+"o": [
+"₹60,00,000",
+"₹65,00,000",
+"₹70,00,000",
+"₹75,00,000"
+],
+"ans": "A",
+"w": "Property Value = ₹75,00,000 Max LTV = 80% Maximum Loan Amount = 80% of ₹75,00,000 = 75,00,000 × 0.80 = ₹60,00,000",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 36,
+"s": "Mr. Verma has defaulted on his personal loan for three months. The bank sent him\ntwo written reminders and made one telephonic call, but he has not responded. What\nshould the bank do next before initiating legal recovery measures?",
+"o": [
+"Immediately repossess his property",
+"File a police complaint",
+"Send a formal notice as per legal provisions",
+"Write off the loan"
+],
+"ans": "C",
+"w": "Step 1: Review the Recovery Policy 1. Follow-Up – written communications, telephonic reminders, or visits 2. Legal/Recovery measures – not to be initiated without notice This clearly states: Follow-up steps (written, telephonic) come first. Before legal recovery, a notice must be given. Step 2: Analyse the case scenario Mr. Verma defaulted → bank already did follow-up (written reminders + telephonic call). He hasn’t responded → follow-up is complete. Next step as per policy: Send a formal notice before starting legal actions. Module C",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 37,
+"s": "Which of the following is/are correct regarding the \"Price\" element in banking?\n1. For deposits, price is the interest rate offered to customers.\n2. For loans, price is the interest rate charged to borrowers.\n3. Price includes only monetary charges and no service fees.\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"ans": "A",
+"w": "Statement 1: \"For deposits, price is the interest rate offered to customers.\" In banking, \"price\" has a dual nature depending on the product. For deposit products (Savings Account, Fixed Deposit, Recurring Deposit), the bank is essentially \"buying\" money from customers. The \"price\" the bank pays to acquire these funds is the interest rate it offers to depositors. This is a cost to the bank but income to the customer. Statement 2: \"For loans, price is the interest rate charged to borrowers.\" For loan products (Home Loan, Personal Loan, Car Loan), the bank is \"selling\" money to customers.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 38,
+"s": "Which of the following is/are considered as human interventions in physical delivery\nchannels?\n1. Internal Customer – Staff of the Branch\n2. Automated Teller Machines (ATMs)\n3. Direct Selling Associates (DSAs)\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"ans": "C",
+"w": "Statement 1: \"Internal Customer – Staff of the Branch\" In banking terminology, \"internal customers\" refer to bank employees who serve external customers. Branch staff include tellers, relationship managers, branch managers, customer service representatives. They are considered \"human interventions\" because they personally interact with customers in physical branches. Statement 2: \"Automated Teller Machines (ATMs)\" ATMs are automated machines, not humans. They represent technology-based delivery channels, not human interventions.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 39,
+"s": "Metro Bank, a leading private sector bank, is implementing an aggressive retail\nexpansion strategy through strategic tie-ups in three key sectors: real estate, automotive,\nand education. The bank has designed separate partnership models for each sector.\nStatements:\n1. Metro Bank has tied up with \"Skyline Developers\" as a preferred financier for their\nupcoming luxury residential project \"Elite Towers.\"\n2. The bank offers special concessions to home loan applicants referred by Skyline\nDevelopers, including waiver of processing charges.\n3. Metro Bank has set up a dedicated counter desk inside \"City Motors\" showroom to\nfacilitate instant car loan approvals.\n4. The bank extends working capital loans to City Motors against their unsold inventory to\nstrengthen the partnership.\n5. During the admission season, Metro Bank establishes temporary counters at \"National\nLaw University\" to offer education loans.\n6. The bank approves education loans based solely on the income of parents, without\nconsidering the academic merit of students.\nWhich of the above statements is/are incorrect as per the tie-up models?\n(Select the most appropriate answer from the options below)",
+"o": [
+"4 and 6 only",
+"4, 5 and 6 only",
+"2, 3 and 5 only",
+"1, 2 and 3 only"
+],
+"ans": "A",
+"w": "Statement 1: \"Metro Bank has tied up with 'Skyline Developers' as a preferred financier for their upcoming luxury residential project 'Elite Towers.'\" This is exactly how builder tie-ups work. The bank becomes the preferred or recommended lender for a builder's project. Statement 2: \"The bank offers special concessions to home loan applicants referred by Skyline Developers, including waiver of processing charges.\" Waiver/reduction of processing fees is a common incentive in builder tie-ups to attract customers.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 40,
+"s": "Which of the following statements regarding co-lending between banks and NBFCs\nis/are CORRECT?\n1. The bank can have a maximum direct exposure of 80% in a co-lending arrangement.\n2. NBFCs must retain a minimum of 20% of the loan exposure in co-lending.\n3. All registered NBFCs are eligible counterparties for co-lending.\n4. Only housing loans qualify as eligible asset classes under co-lending.\n(Select the correct answer from the options below)",
+"o": [
+"1 and 2 only",
+"1, 2 and 3 only",
+"2, 3 and 4 only",
+"1, 2, 3 and 4"
+],
+"ans": "B",
+"w": "Statement 1: \"The bank can have a maximum direct exposure of 80% in a co-lending arrangement. In co-lending, the loan is shared between the bank and NBFC. The RBI guidelines cap the bank's share at 80% maximum, meaning the bank cannot take more than 80% of any co-lent loan on its books. Statement 2: \"NBFCs must retain a minimum of 20% of the loan exposure in co-lending.\" This is the flip side of Statement 1. If the bank can take maximum 80%, then the NBFC must keep at least 20% of the loan. This \"skin in the game\" ensures the NBFC has an ongoing interest in the loan's performance.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 41,
+"s": "What is the primary difference between a Banking Correspondent (BC) and a\nBusiness Facilitator (BF)? (Select the most appropriate answer from the options given\nbelow)",
+"o": [
+"BCs work in urban areas, BFs in rural areas",
+"BCs can undertake transactions; BFs can only refer clients",
+"BCs are employees of banks; BFs are contractors",
+"BCs handle only deposits; BFs handle only loans"
+],
+"ans": "B",
+"w": "BCs can undertake transactions on behalf of the bank & and act as agents of the bank. While BFs are permitted to refer clients but they cannot personally do transactions.\" This is a direct and explicit statement of the functional difference.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 42,
+"s": "Which type of CRM system would a bank use to run targeted email campaigns for\npre-approved loans?",
+"o": [
+"Analytical CRM",
+"Operational CRM",
+"Marketing CRM",
+"Collaborative CRM"
+],
+"ans": "C",
+"w": "\"Analytical CRM\" Function: Focuses on data analysis, prediction, and insights. Typical banking use: Churn prediction, credit risk assessment, customer lifetime value calculation. \"Operational CRM\" Function: Automates daily business processes and customer touchpoints. Typical banking use: Automated birthday greetings, document renewal reminders, service request tracking. \"Marketing CRM\" Function: Specifically designed for managing marketing campaigns, segmentation, and customer outreach. Typical banking use: Targeted email campaigns, promotional offers, product launch communications.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 43,
+"s": "Which of the following factors is emphasized in the delivery of retail banking products?",
+"o": [
+"Only digital platforms",
+"Only physical infrastructure",
+"The people delivering the services",
+"Only regulatory compliance"
+],
+"ans": "C",
+"w": "In retail banking, while digital platforms, physical infrastructure, and regulatory compliance are all important, the most emphasized factor in the delivery of services is typically the human element — the people interacting with customers, building trust, and providing personalized solutions.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 44,
+"s": "Which of the following is/are key issues related to Direct Selling Agents (DSAs) in\nbanking?\n1. Mis-selling of credit card products leading customers into debt traps.\n2. Over-emphasis on regulatory compliance by DSAs.\n3. DSAs making false promises regarding turnaround time for services.\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"ans": "C",
+"w": "Statement 1: \"Reputation risk due to false promises made by DSAs.\" When DSAs make false promises (e.g., \"Your loan will be approved in 24 hours\" or \"No hidden charges\"), and those promises are not fulfilled: 1. Customers blame the bank, not just the DSA 2. Negative word-of-mouth spreads 3. Social media complaints damage brand image 4.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 45,
+"s": "Within what timeframe must the bank provide a final response after escalating an\nunresolved complaint to the highest grievance redressal authority?",
+"o": [
+"15 days",
+"30 days",
+"45 days",
+"60 days"
+],
+"ans": "B",
+"w": "This 30-day rule comes from RBI's Banking Ombudsman Scheme and Code of Bank's Commitment to Customers Aligns with regulatory requirement: If bank doesn't respond in 30 days, customer can approach Banking Ombudsman Module D",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 46,
+"s": "Which of the following is/are correct regarding the role of Investment Banking?\n1. Investment banking serves institutions like governments and corporations.\n2. Investment banks provide underwriting and M&A advisory services.\n3. Investment banks primarily serve individual retail investors for savings accounts.\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"ans": "A",
+"w": "Statement 1: \"Investment banking serves institutions like governments and corporations.\" Government clients: Help governments raise debt (sovereign bonds), manage public fferings, advise on privatization Corporate clients: Help companies with IPOs, bond issuances, acquisitions, restructuring Institutional focus: Deals with large entities requiring substantial capital or complex financial solutions Statement 2: \"Investment banks provide underwriting and M&A advisory services.\" Underwriting Services: IPO Underwriting: When a company goes public, investment banks buy shares and resell to investor…",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 47,
+"s": "Which of the following functions is performed by the Middle Office of an investment\nbank?",
+"o": [
+"Generating revenue through trading",
+"Risk management and financial control",
+"Operations and Technology support",
+"Sales and client relationship management"
+],
+"ans": "B",
+"w": "Revenue generation is explicitly stated as a Front Office function: \"The revenue for an Investment Bank is generated by the front office.\" Trading is listed as one of the \"3 primary divisions: investment banking, sales & trading, research\" in Front Office. Middle Office does not generate revenue; it controls and monitors revenue- generating activities.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 48,
+"s": "Which of the following is/are correct about the pricing and eligibility of Sovereign Gold\nBonds?\n1. The nominal value is based on gold with 99% purity.\n2. Only individuals can invest in SGBs; entities are not eligible.\n3. The price is based on the simple average of closing prices for 3 days prior to issuance.\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"ans": "C",
+"w": "Statement 1: \"The nominal value is based on gold with 99% purity.\" Why 99% purity matters: This refers to 24-karat gold (99% pure = 24 karats) Standard benchmark for gold pricing in India Ensures uniformity and comparability across all SGB issuances Statement 2: \"Only individuals can invest in SGBs; entities are not eligible.\" Eligible investors include: Individuals (Resident individuals, HUFs, NRIs) Entities (Trusts, universities, charitable institutions) Other eligible entities as specified by RBI Statement 3: \"The price is based on the simple average of closing prices for 3 days prior to is…",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 49,
+"s": "What is the primary purpose of a Systematic Withdrawal Plan (SWP)?",
+"o": [
+"To invest more money in mutual funds periodically",
+"To withdraw a fixed amount from mutual funds at regular intervals",
+"To transfer funds between different mutual fund schemes",
+"To get a loan against mutual fund holding"
+],
+"ans": "B",
+"w": "\"A Systematic Withdrawal Plan (SWP) enables investors to withdraw a fixed amount at specified intervals, with flexibility in choosing the withdrawal amount and frequency. On predetermined dates, units from the portfolio are sold, and funds are transferred to your account.\"",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 50,
+"s": "Which of the following is/are correct regarding Passive Portfolio Management?\n1. It seeks to mimic index performance by investing in the same securities with similar\nweights.\n2. Portfolio managers actively buy and sell securities to beat the market.\n3. It typically results in returns closely tracking the market with lower transaction costs.\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1 and 3 only",
+"1, 2 and 3"
+],
+"ans": "C",
+"w": "Statement 1: \"It seeks to mimic index performance by investing in the same securities with similar weights.\" What \"mimic index performance\" means: If tracking Nifty 50 → Invest in the same 50 stocks If tracking Sensex → Invest in the same 30 stocks Maintain same weightage as the index (e.g., Reliance 10% in index → 10% in portfolio) Statement 2: \"Portfolio managers actively buy and sell securities to beat the market.\" Key differences: Aspect Passive Management Active Management Objective Match index Beat index Trading Activity Minimal (only for rebalancing) Frequent buying/selling Manager's Ro…",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 51,
+"s": "How is interest earned on a zero-coupon bond?",
+"o": [
+"Through regular semi-annual interest payments",
+"Through dividend payments",
+"Through the difference between discounted purchase price and face value at maturity",
+"Through floating interest linked to inflation"
+],
+"ans": "C",
+"w": "A zero-coupon bond is a type of fixed-income security that: Does not pay periodic interest (no coupon payments). Is sold at a discount to its face value (par value). At maturity, the investor receives the full-face value.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 52,
+"s": "Consider the following statements regarding Portfolio Management Services (PMS)\nand Mutual Funds (MF):\n1. PMS offers a high degree of customization aligned with individual financial goals, while\nMutual Funds are limited to predefined fund categories.\n2. Under PMS, investors directly own the securities in their portfolio, whereas in Mutual\nFunds, investors own units of the fund, not the underlying assets.\n3. The minimum investment required for PMS is set by SEBI at around ₹25 lakh, whereas\nMutual Funds have no minimum investment limit.\n4. Mutual Funds typically charge a hurdle rate-based profit-sharing model, while PMS\ncharges a fixed expense ratio.\nWhich of the above statements are correct?\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 and 2 only",
+"2 and 3 only",
+"1, 2, and 3 only",
+"1, 2, and 4 only"
+],
+"ans": "A",
+"w": "Statement 1: PMS offers a high degree of customization aligned with individual financial goals, while Mutual Funds are limited to predefined fund categories. PMS is personalized portfolios are tailored to individual risk appetite, goals, and preferences. Mutual Funds offer schemes (e.g., equity, debt, hybrid) but no customization within a scheme—all investors in a fund get the same portfolio. Statement 2: Under PMS, investors directly own the securities in their portfolio, whereas in Mutual Funds, investors own units of the fund, not the underlying assets.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 53,
+"s": "Mr. X, an Indian citizen, stayed in India for 150 days in FY 2024–25. In the preceding 4\nyears (FY 2020–21 to 2023–24), he stayed in India for 400 days. His total income is ₹20 lakh,\nand he has no tax liability in any other country. Based on the above scenario, which of the\nfollowing is correct? (Select the most appropriate answer from the options below)",
+"o": [
+"He is a Resident as he satisfies the 365-day condition of the preceding 4 years and 60 days\nin the current year.",
+"He is a Non-Resident as he did not stay for 182 days in the current year.",
+"He is a Deemed Resident under the new amendment.",
+"Both A and C."
+],
+"ans": "D",
+"w": "Statement 1: An individual’s residential status is determined based on citizenship and physical stay in India during the relevant financial year. Residential status is determined primarily based on physical stay in India during the relevant financial year and preceding years, not citizenship. Citizenship affects deemed residency under new rules, but the basic test is only stay duration. For example, a foreign citizen can be a Resident if stay conditions are met; an Indian citizen can be Non-Resident if stay conditions are not met.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 54,
+"s": "Mr. Rohan Mehta, aged 42, a resident individual, had the following receipts during the\nFY 2024–25:\n1. Interest on fixed deposits: ₹85,000\n2. Dividend from Indian companies: ₹1,20,000\n3. Gift from a friend (non-relative): ₹2,50,000\n4. Winnings from online gambling: ₹60,000\nWhich of the above receipts are taxable under the head “Income from Other Sources” as\nper Section 56 of the Income Tax Act, 1961?\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 and 2 only",
+"1, 2, and 3 only",
+"1, 2, 3, and 4",
+"2 and 4 only"
+],
+"ans": "C",
+"w": "Interest on FD → Taxable under Other Sources u/s 56. Dividend → Taxable in recipient’s hands under Other Sources. Gift from non-relative → Taxable if > ₹50,000 u/s 56(2)(x). Winnings from gambling → Taxable under Other Sources u/s 56, taxed u/s 115BB.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 55,
+"s": "Consider the following statements regarding the New Tax Regime (Section 115BAC) in\nIndia:\n1. Under the New Tax Regime, the Standard Deduction on salary is not available to salaried\nemployees.\n2. Deductions under Chapter VI-A, such as Section 80C and Section 80D, are fully disallowed\nin the New Tax Regime.\n3. Leave Travel Allowance (LTA) and House Rent Allowance (HRA) continue to be fully\nexempt even under the New Tax Regime.\nWhich of the above statements is/are correct?\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 only",
+"1 and 2 only",
+"2 and 3 only",
+"1, 2, and 3"
+],
+"ans": "B",
+"w": "Statement 1: Under the New Tax Regime, the Standard Deduction on salary is not available to salaried employees. Standard deduction on salary is not allowed under the New Tax Regime (for FY 2020-21 to FY 2022-23, it was not allowed; from FY 2023-24, a standard deduction of ₹50,000 has been introduced for salaried under the New Regime, but if the question is based on the riginal list, it is considered disallowed). However, if considering updated rules, it's allowed now. Given the list provided, it states it is \"not allowed,\" so the statement is correct as per that list.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 56,
+"s": "Consider the following statements regarding tax-saving options under Section 80C of\nthe Income Tax Act, 1961:\n1. The total maximum deduction allowed under Section 80C is ₹1.5 lakh per financial year,\nregardless of the number of investment instruments used.\n2. Employee Provident Fund (EPF) contributions, Public Provident Fund (PPF), and Equity\nLinked Savings Scheme (ELSS) are all eligible for deduction under Section 80C.\nWhich of the above statements is/are correct?\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 only",
+"2 only",
+"Both 1 and 2",
+"Neither 1 nor 2"
+],
+"ans": "C",
+"w": "Statement 1: “The total maximum deduction allowed under Section 80C is ₹1.5 lakh per financial year, regardless of the number of investment instruments used.” Section 80C Limit: Under Section 80C of the Income Tax Act, the maximum aggregate deduction allowed for a financial year is ₹1,50,000. This limit is not per instrument but for the total sum of all eligible investments/expenditure claimed under this section.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 57,
+"s": "Identify the correct statements about SEBI’s classification of equity mutual fund\nschemes based on market capitalization:\n1. Large-cap funds invest in the top 100 companies by full market capitalization.\n2. Mid-cap funds include companies ranked between 101st and 250th by market\ncapitalization.\n3. Small-cap funds invest in companies from the 251st rank onwards.\n4. Equity funds can be classified only by market cap and not by investment objective.\nWhich of the above statements are correct?\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 and 3 only",
+"1, 2, and 3",
+"2 and 4 only",
+"All of the above"
+],
+"ans": "A",
+"w": "Statement 1: Equity schemes are the largest category of mutual funds and aim for long-term capital growth with some income. As per SEBI's mutual fund categorization norms, equity schemes indeed constitute the largest category in terms of number of schemes and assets under management (AUM) in India. The primary objective of equity schemes is long-term capital appreciation (growth) along with some income from dividends.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 58,
+"s": "Mr. Sharma, 35 years old, married with two children, wants to secure his family's\nfinancial future while also saving for retirement. He has the following life insurance options:\n1. Plan A: Pays a lump sum after 20 years or on death, with critical illness payout.\n2. Plan B: Provides high coverage at low cost, pays only on death during policy term.\n3. Plan C: Offers periodic payouts every 5 years during the policy term and full sum assured\non death.\n4. Plan D: Designed to provide regular income after retirement age.\nBased on the given types of life insurance policies, which of the following correctly matches\nthe plans with their insurance types?\n(Select the most appropriate answer from the options below)",
+"o": [
+"Plan A – Term Insurance, Plan B – Endowment Policy, Plan C – Pension Plan, Plan D –\nMoney-back Policy",
+"Plan A – Endowment Policy, Plan B – Term Insurance, Plan C – Money-back Policy, Plan D\n– Pension Plan",
+"Plan A – Money-back Policy, Plan B – Pension Plan, Plan C – Endowment Policy, Plan D –\nTerm Insurance.",
+"Plan A – Pension Plan, Plan B – Money-back Policy, Plan C – Term Insurance, Plan D –\nEndowment Policy"
+],
+"ans": "B",
+"w": "Plan A → Endowment Policy Endowment policies are described in the content as: \"designed to pay a lump sum after a specific term or on death\" They often have \"maturities of ten, fifteen, or twenty years\" Some offer \"payouts for critical illness\" Plan A characteristics: Lump sum after 20 years (specific term) OR on death + critical illness payout → Exactly matches endowment policy features Plan B → Term Insurance Term insurance is described as providing \"immediate financial security to beneficiaries upon the sudden death of the policyholder\" \"No monetary benefits at the end of the policy term\" \"…",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 59,
+"s": "Consider the following statements regarding Pradhan Mantri Suraksha Bima Yojana\n(PMSBY):\n1. It provides accidental death coverage of ₹2 lakh and permanent partial disability coverage\nof ₹1 lakh.\n2. The annual premium is ₹20 per member, auto-debited from the subscriber's bank\naccount.\n3. Enrollment is open throughout the year and can be done through multiple bank accounts.\n4. Coverage terminates when the subscriber attains the age of 75 years.\nWhich of the above statements are correct?\n(Select the most appropriate answer from the options below)",
+"o": [
+"1 and 2 only",
+"1, 2, and 3",
+"2 and 4 only",
+"1, 3, and 4."
+],
+"ans": "A",
+"w": "Statement 1: It provides accidental death coverage of ₹2 lakh and permanent partial disability coverage of ₹1 lakh. As per Pradhan Mantri Suraksha Bima Yojna, coverage : Death: ₹2 lakh Total and irreversible loss of both eyes or loss of use of both hands or feet or loss of sight of one eye and loss of use of hand or foot: ₹2 lakh Total and irreversible loss of sight of one eye or loss of use of one hand or foot: ₹1 lakh The ₹1 lakh benefit is for permanent partial disability (loss of one eye/one hand/one foot). This matches exactly with Statement 1.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 60,
+"s": "Who acts as an agent of a depository and provides demat account services?\n(Select the most appropriate answer from the options below)",
+"o": [
+"Stock Exchange",
+"Depository Participant",
+"Registrar and Transfer Agent",
+"Asset Management Company"
+],
+"ans": "B",
+"w": "A Depository Participant (DP) is an agent of the depository. They act as an intermediary between the depository and the investor. Services provided by DP include: Opening and maintaining demat accounts Dematerialization (converting physical certificates to electronic form) Dematerialization (converting electronic holdings back to physical form) Maintaining electronic records of holdings Facilitating transfer of securities between investors Subscription to mutual funds and other securities",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 61,
+"s": "Which of the following is NOT a type of factoring arrangement?\n(Select the most appropriate answer from the options below)",
+"o": [
+"With recourse",
+"Without recourse",
+"On a limited recourse basis",
+"With collateral security\nModule E"
+],
+"ans": "D",
+"w": "\"Factoring services can be provided with or without recourse, or on a limited recourse basis.\" Let's understand each: A) With recourse: In this arrangement, the risk of non-payment by the debtor (customer) remains with the client company. If the debtor doesn't pay, the factor can recover the amount from the client. B) Without recourse: Here, the factor bears the risk of non-payment. If the debtor defaults, the factor cannot recover from the client. The content mentions: \"In case of without recourse – board approved limits for risk\".",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 62,
+"s": "Which of the following loan purposes is NOT eligible for deduction under Section\n24(b)? (Select the most appropriate answer from the options below)",
+"o": [
+"Purchase of residential property",
+"Construction of residential property",
+"Renovation of a commercial property",
+"Refinancing of an earlier loan for property purchase"
+],
+"ans": "C",
+"w": "loan is taken for the following purposes and the property is residential: Purchase or construction of a residential house property Repair, renewal, or reconstruction of a residential house property Refinancing of an earlier loan taken for any of the above eligible purposes",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 63,
+"s": "Under Section 80EE, the deduction is available for which component of a home loan?\n(Select the most appropriate answer from the options below)",
+"o": [
+"Principal repayment",
+"Stamp duty and registration charges",
+"Interest paid",
+"Processing fee"
+],
+"ans": "C",
+"w": "The Core of Section 80EE: Purpose: Section 80EE is specifically an additional interest benefit for first-time home buyers. What it says: The first line of the provided content states: \"Deduction for interest paid on a home loan.\" The ₹50,000 limit: This annual deduction is a cap on the interest portion you can claim under this specific section.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 64,
+"s": "Which compounding frequency calculates interest the most frequently in a given year?\n(Select the most appropriate answer from the options below)",
+"o": [
+"Annual",
+"Semi-annual",
+"Quarterly",
+"Monthly"
+],
+"ans": "D",
+"w": "Compounding frequency refers to how often the earned interest is calculated and added back to the principal balance. The more frequently this happens, the more opportunities there are for interest to earn further interest—this is the core principle of compound interest. Comparison of Frequencies: Let’s list them in order of least frequent to most frequent calculations per year: Annual: 1 time per year → Least frequent Quarterly: 4 times per year → More frequent than annual Monthly: 12 times per year → Most frequent among the given options",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 65,
+"s": "An investment earns an annual interest rate of 9%. How long will it take for the\ninvestment to double in value using the Rule of 72?\n(Select the most appropriate answer from the options below)",
+"o": [
+"6 years",
+"8 years",
+"10 years",
+"12 years"
+],
+"ans": "B",
+"w": "The Rule of 72 is a simple mathematical shortcut used to estimate how long it will take for an investment to double in value at a given fixed annual rate of compound interest. It is an approximation, not an exact calculation, but it is remarkably accurate for interest rates in the typical range (about 6% to 10%). The formula is: Years to Double ≈ Annual Interest Rate (%) The number 72 is used because it has many divisors, making mental calculations easy.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 66,
+"s": "Consider the following statements about Annuities:\nI. Annuities are a series of fixed payments made at regular intervals.\nII. The timing of payments does not affect the future value of the annuity.\nIII. Annuity Due payments are made at the end of each period.\nWhich of the above statements is/are CORRECT?\n(Select the most appropriate answer from the options below)",
+"o": [
+"Only I",
+"I and II",
+"II and III",
+"I, II, and III"
+],
+"ans": "A",
+"w": "Statement I: \"Annuities are a series of fixed payments made at regular intervals.\" Annuities refer to a series of fixed payments that are made or received at regular intervals ver a set period of time.\" This is a textbook definition that applies to both Ordinary Annuities and Annuities Due. Statement II: \"The timing of payments does not affect the future value of the annuity.\" Annuity due usually result in a higher future value than ordinary annuities because the first payment earns interest for the entire period.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 67,
+"s": "Mr. Sharma, a resident individual, purchased a residential flat in Mumbai on 1st June\n2022 for ₹80 lakh. He sold this flat on 15th March 2024 for ₹1.10 crore. He also sold some\nequity shares of a listed company on 20th January 2024, which he had purchased on 1st\nMarch 2023. Additionally, he sold unlisted shares of a private company on 1st May 2024,\nwhich he had purchased on 1st August 2022. What is the nature of the capital gain on the\nsale of the Mumbai flat for Mr. Sharma?\n(Select the most appropriate answer from the options below)",
+"o": [
+"Long-Term Capital Gain (LTCG) since it was held for more than 24 months",
+"Short-Term Capital Gain (STCG) since it was held for less than 36 months",
+"Short-Term Capital Gain (STCG) since it was held for less than 24 months",
+"Business income since it was a short-term transaction"
+],
+"ans": "C",
+"w": "\"Immovable property (land or building) period of holding is 24 months instead of 36 months from Assessment Year 2018-19.\"* \"STCG on Property is the profit earned when you sell a property (land or building) that you held for less than 24 months.\" *\"If you hold the property for 24 months or more, the gain is classified as Long-Term Capital Gain (LTCG).\"* Calculate the Holding Period: From: 1st June 2022 To: 15th March 2024 Year-wise calculation: Year 1: 1st June 2022 to 31st May 2023 = 12 months Year 2: 1st June 2023 to 31st May 2024 = 12 months But he sold on 15th March 2024, which is 2.5 month…",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 68,
+"s": "Which factor does the Belting Method NOT primarily consider?\n(Select the most appropriate answer from the options below)",
+"o": [
+"Accessibility to the road",
+"Depth from the main road",
+"Frontage along the road",
+"Future town planning proposals"
+],
+"ans": "D",
+"w": "The Belting Method is a valuation technique used to determine the value of a plot of land by dividing it into parallel belts or zones from the road frontage inward. Each belt is assigned a different value per unit area based primarily on two key factors: Frontage: The length of the plot along the road. Depth: The distance from the road into the plot. The method operates on the principle that land closer to the road is more valuable due to better accessibility, visibility, and commercial potential.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 69,
+"s": "What happens if no sinking fund is maintained for a property?\n(Select the most appropriate answer from the options below)",
+"o": [
+"The property’s life automatically extends",
+"The owner may lack funds to recover the capital at the end of its life",
+"The property becomes tax-exempt",
+"The property earns higher rental income"
+],
+"ans": "B",
+"w": "A sinking fund is “used to set aside money for the purpose of recovering the original capital of a property at the end of its useful life.” If no sinking fund is maintained: No systematic savings: There is no periodic setting aside of money for the property’s end- f-life needs. Capital recovery risk: When the property reaches the end of its useful life: The owner must find a large lump sum suddenly. This could require taking a loan, selling other assets, or facing financial strain. There is no dedicated fund to fall back on.",
+"ref": ""
+},
+{
+"sess": "Nov 2025",
+"n": 70,
+"s": "A commercial building has an original cost of ₹80,00,000, a salvage value of\n₹20,00,000, and a useful life of 20 years. What is the annual depreciation under the Straight-\nLine Method?",
+"o": [
+"₹2,00,000",
+"₹3,00,000",
+"₹4,00,000",
+"₹5,00,000"
+],
+"ans": "B",
+"w": "1. Identify the Given Values: From the question: Salvage Value (S) = ₹20,00,000 Useful Life (n) = 20 years 2. Recall the Straight-Line Formula: 𝐶−𝑆 The formula is: 𝐷 = 𝑛 Where: 𝐷 = Annual Depreciation 𝐶 = Original Cost 𝑆 = Salvage Value 𝑛 = Useful Life (years) 3. Calculate Total Depreciable Amount: First, find (𝐶 − 𝑆): 𝐶 − 𝑆 = 80,00,000 − 20,00,000 = ₹60,00,000 This ₹60,00,000 is the total amount to be depreciated over the asset's life. 4. Apply the Formula: 60,00,000 𝐷= = ₹3,00,000",
+"ref": ""
+}
+]
