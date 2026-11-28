@@ -10,8 +10,9 @@ bank = [dict(q) for q in base if not is_basic(q)]
 import rb_pyq
 bank += rb_pyq.QS
 for m in ['rb_case_A', 'rb_case_B', 'rb_case_C', 'rb_case_D', 'rb_case_E']:
-    if os.path.exists(os.path.join(HERE, m + '.py')):
-        bank += importlib.import_module(m).QS
+    if os.path.exists(os.path.join(HERE, m + '.py')): importlib.import_module(m)
+import rb_qb
+bank += rb_qb.QS
 for q in bank: q['lv'] = 'exam'
 ids = [q['id'] for q in bank]; assert len(ids) == len(set(ids)), [i for i, c in Counter(ids).items() if c > 1]
 for q in bank:
