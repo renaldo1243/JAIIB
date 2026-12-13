@@ -218,9 +218,9 @@ function buildDaily(){
   let qs=due.concat(fresh);
   if(qs.length<DAILY){const pool=BANK.filter(q=>S.studied.includes(q.ch)&&card(q.id)&&!qs.includes(q)).sort((a,b)=>card(a.id).b-card(b.id).b); qs=qs.concat(pool.slice(0,DAILY-qs.length))}
   return {due:due.length,fresh:fresh.length,qs:shuffle(qs).map(q=>q.id)}}
-function buildTopic(ch){const all=BANK.filter(q=>q.ch===ch);
+function buildTopic(ch){const all=BANK.filter(q=>ch.length===1?q.ch[0]===ch:q.ch===ch);
   const unseen=shuffle(all.filter(q=>!card(q.id))), weak=shuffle(all.filter(q=>card(q.id)&&card(q.id).b<3)), rest=shuffle(all.filter(q=>card(q.id)&&card(q.id).b>=3));
-  return unseen.concat(weak,rest).slice(0,TOPIC).map(q=>q.id)}
+  return unseen.concat(weak,rest).map(q=>q.id)}
 function mistakes(){return BANK.filter(q=>{const c=card(q.id);return c&&c.lw})}
 function grade(id,ok,guessed){const t=today(); const c=S.cards[id]||{b:0,r:0,w:0};
   if(ok&&!guessed){c.b=Math.min((c.lw?0:c.b)+1,INTERVALS.length-1); c.r++; c.lw=false; c.d=addDays(t,INTERVALS[c.b])}
@@ -366,12 +366,12 @@ function render(){
   let ledger='';
   MODS.forEach(([m,title])=>{
     const chs=Object.keys(CH).filter(c=>c[0]===m);
-    ledger+=`<div class="mod">${esc(title)}</div>`;
+    ledger+=`<div class="mod" style="display:flex;align-items:center;gap:8px"><span>${esc(title)}</span><button data-topic="${m}" class="small" style="margin-left:auto;padding:4px 10px;min-height:34px">Practise all ${BANK.filter(q=>q.ch[0]===m).length}</button></div>`;
     chs.forEach(c=>{const s=chStats(c); const pct=x=>s.n?(100*x/s.n):0; const st=S.studied.includes(c);
       ledger+=`<div class="ch"><span class="code">${c}</span><div class="name"><div>${esc(CH[c])}</div>
       <div class="bar" title="${s.solid} solid, ${s.learn} learning, ${s.weak} to fix, of ${s.n}"><i class="s" style="width:${pct(s.solid)}%"></i><i class="l" style="width:${pct(s.learn)}%"></i><i class="w" style="width:${pct(s.weak)}%"></i></div>
       <div class="note">${s.seen}/${s.n} attempted${s.weak?` · <span style="color:var(--bad)">${s.weak} to fix</span>`:''}</div></div>
-      <div class="act"><button data-notes="${c}">Notes</button><button data-topic="${c}">Practise</button><button class="studied" data-st="${c}" aria-pressed="${st}">${st?'✓ Studied':'Mark studied'}</button></div></div>`});
+      <div class="act"><button data-notes="${c}">Notes</button><button data-topic="${c}">Practise all ${s.n}</button><button class="studied" data-st="${c}" aria-pressed="${st}">${st?'✓ Studied':'Mark studied'}</button></div></div>`});
   });
   app.innerHTML=hdr()+`
   <section class="card today"><div class="eyebrow">Today · ${new Date().toLocaleDateString('en-IN',{weekday:'long',day:'numeric',month:'short'})}</div><h2>Daily quiz</h2>${body}</section>
@@ -384,7 +384,7 @@ function render(){
   ${planHtml()}
   ${mockCardHtml()}
   ${analysisHtml()}
-  <section class="card"><div class="row" style="justify-content:space-between"><h2>Chapters</h2><span class="note">Notes → practise ${TOPIC} → mark studied</span></div>
+  <section class="card"><div class="row" style="justify-content:space-between"><h2>Chapters</h2><span class="note">Notes → practise all questions → mark studied</span></div>
   <div class="note">Bar: <span style="color:var(--good)">■</span> solid (right 3+ times) · <span style="color:var(--gold)">■</span> learning · <span style="color:var(--bad)">■</span> wrong last time. Gold tag = asked in a past paper.</div>
   <div class="ledger">${ledger}</div></section>
   ${recentHtml()}
@@ -409,7 +409,7 @@ function quiz(){
   if(Q.i>=Q.ids.length) return finish();
   const q=BYID[Q.ids[Q.i]]; if(!q){Q.i++; return quiz()}
   const c=card(q.id);
-  const label=Q.m==='topic'?'Topic '+Q.ch:Q.m==='mistakes'?'Mistake review':'Daily quiz';
+  const label=Q.m==='topic'?(Q.ch.length===1?(Q.ch==='F'?'All Financial Awareness':'All Computer'):'Topic '+Q.ch):Q.m==='mistakes'?'Mistake review':'Daily quiz';
   $('#app').innerHTML=hdr()+`<section class="card">
   <div class="qtop"><span class="eyebrow">${esc(label)} · ${Q.i+1} of ${Q.ids.length}</span><button class="ghost small" id="quit">Save &amp; exit</button></div>
   <div class="prog"><i style="width:${100*Q.i/Q.ids.length}%"></i></div>
