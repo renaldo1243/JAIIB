@@ -98,7 +98,7 @@ label.guess{display:flex;gap:8px;align-items:center;font-size:.92rem;color:var(-
 .notes th{background:var(--chip);text-align:left}
 .notes th,.notes td{border-bottom:1px solid var(--line);padding:6px 8px;vertical-align:top}
 .notes .box{background:var(--chip);border-radius:8px;padding:10px 12px}
-.notes .entry{border:1px solid var(--line,#d6e2df);border-radius:8px;padding:9px 11px;margin:9px 0}.notes .et{font-weight:700}.notes .em{font-size:.82rem;opacity:.75;margin-bottom:3px}.notes .nums,.notes .stat,.notes .eq,.notes .fact table{min-width:0}.notes .fact td:first-child{width:32%;font-weight:600}.notes .upd{margin-top:4px;font-size:.92rem}.notes .fact{border:1px solid var(--line,#d6e2df);border-radius:8px;padding:9px 11px;margin:10px 0}.notes .ft{font-weight:700;margin-bottom:4px}.notes .upd{background:#e9f6ee;border-radius:6px;padding:6px 8px}.notes .box.ask{border-left:4px solid var(--accent)}.notes h1.part{font-size:1.2rem}
+.notes .entry{border:1px solid var(--line,#d6e2df);border-radius:8px;padding:9px 11px;margin:9px 0}.notes .et{font-weight:700}.notes .em{font-size:.82rem;opacity:.75;margin-bottom:3px}.notes .nums,.notes .stat,.notes .eq,.notes .fact table{min-width:0}.notes table.fit{min-width:0;width:100%}.notes table.fit td:first-child{width:30%;font-weight:600}.notes table.fit td{word-break:break-word}.notes .fact td:first-child{width:32%;font-weight:600}.notes .upd{margin-top:4px;font-size:.92rem}.notes .fact{border:1px solid var(--line,#d6e2df);border-radius:8px;padding:9px 11px;margin:10px 0}.notes .ft{font-weight:700;margin-bottom:4px}.notes .upd{background:#e9f6ee;border-radius:6px;padding:6px 8px}.notes .box.ask{border-left:4px solid var(--accent)}.notes h1.part{font-size:1.2rem}
 .notes .box.key{border-left:4px solid var(--accent)}
 .notes .box.trap{border-left:4px solid var(--bad);background:var(--bad-bg)}
 .notes .ganl{list-style:none;padding-left:0}.notes .ganl li{margin:0 0 9px}.notes .ga{margin:2px 0 0 14px;color:var(--ink)}
@@ -140,7 +140,7 @@ label.guess{display:flex;gap:8px;align-items:center;font-size:.92rem;color:var(-
 const CH={
 F1:'RBI, Currency & Monetary Policy',F2:'Banking Structure, RRBs, DFIs & NBFCs',F3:'Banking Laws, Recovery & Securities',F4:'Payment Systems & Digital Banking',
 F5:'Credit: PSL, MSME, NPA, Basel',F6:'Govt Schemes, SHGs & Small Savings',F7:'Money Market, Investments & Forex',F8:'Economy, Budget & Current Affairs 2026',
-F9:'Companies Act 2013 & SEBI',F10:'Insurance & Pension (IRDAI, NPS, UPS)',F11:'Deposits, KYC, Lockers & Customer Service',F12:'RBI & SEBI Circulars + Current Affairs (Jun–Dec 2026)',F13:'Finance News Month by Month (Feb–Dec 2026)',F14:'Budget 2026-27 & Economic Survey 2025-26',F15:'2026 Scheme Updates, Current Values & Who Heads What',
+F9:'Companies Act 2013 & SEBI',F10:'Insurance & Pension (IRDAI, NPS, UPS)',F11:'Deposits, KYC, Lockers & Customer Service',F12:'RBI & SEBI Circulars + Current Affairs (Jun–Dec 2026)',F13:'Finance News Month by Month (Feb–Dec 2026)',F14:'Budget 2026-27 & Economic Survey 2025-26',F15:'2026 Scheme Updates, Current Values & Who Heads What',F16:'YouTube Class Questions: 2026 Circulars, PSL/KCC & Schemes',
 C1:'Fundamentals, CPU & Number Systems',C2:'Memory & Storage',C3:'Input/Output Devices & Ports',C4:'Software & Operating Systems',
 C5:'MS Word, Excel, PowerPoint & Shortcuts',C6:'Networking, Internet & Email',C7:'Cyber Security',C8:'DBMS, Abbreviations & New Tech'};
 const MODS=[['F','Financial Awareness — 40 Qs × 1 mark'],['C','Computer Knowledge — 40 Qs × 0.5 mark']];
@@ -155,10 +155,10 @@ const PLAN=[
  {d:'2026-12-12',t:'Weekend: payments + credit (PSL, MSME, Basel) + OS & software',ch:['F4','F5','C4']},
  {d:'2026-12-13',t:'Weekend: schemes & SHGs + insurance & pension + MS Office. Then Mock 1',ch:['F6','F10','C5'],mock:true},
  {d:'2026-12-14',t:'Companies Act & SEBI + markets & forex + networking',ch:['F9','F7','C6']},
- {d:'2026-12-15',t:'Economy, Budget & 2026 news + cyber security. Read the circulars chapter (F12) and the Aug–Nov monthly news (F13)',ch:['F8','F12','F13','F14','F15','C7']},
+ {d:'2026-12-15',t:'Economy, Budget & 2026 news + cyber security. Read the circulars chapter (F12) and the Aug–Nov monthly news (F13)',ch:['F8','F12','F13','F14','F15','F16','C7']},
  {d:'2026-12-16',t:'DBMS & abbreviations. Then Mock 2 and fix wrong answers',ch:['C8'],mock:true},
- {d:'2026-12-17',t:'Re-read the high-yield notes: schemes, laws, deposits, credit; practise weakest 3',ch:['F6','F3','F11','F5']},
- {d:'2026-12-18',t:'December current affairs + Mock 3. Revise circulars & monthly news (F12, F13)',ch:['F8','F12','F13','F14','F15'],mock:true},
+ {d:'2026-12-17',t:'Read the YouTube-questions chapter (F16), then the high-yield notes: schemes, laws, deposits, credit',ch:['F16','F6','F3','F11','F5']},
+ {d:'2026-12-18',t:'December current affairs + Mock 3. Revise circulars & monthly news (F12, F13)',ch:['F8','F12','F13','F14','F15','F16'],mock:true},
  {d:'2026-12-19',t:'Mock 4 in the morning, then mistakes only + cheat sheet. Sleep early',ch:[],mock:true,cheat:true},
  {d:'2026-12-20',t:'Exam day — cheat sheet only. Computer in ~10 min, then FA',ch:[],cheat:true}];
 
