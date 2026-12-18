@@ -140,7 +140,7 @@ label.guess{display:flex;gap:8px;align-items:center;font-size:.92rem;color:var(-
 const CH={
 F1:'RBI, Currency & Monetary Policy',F2:'Banking Structure, RRBs, DFIs & NBFCs',F3:'Banking Laws, Recovery & Securities',F4:'Payment Systems & Digital Banking',
 F5:'Credit: PSL, MSME, NPA, Basel',F6:'Govt Schemes, SHGs & Small Savings',F7:'Money Market, Investments & Forex',F8:'Economy, Budget & Current Affairs 2026',
-F9:'Companies Act 2013 & SEBI',F10:'Insurance & Pension (IRDAI, NPS, UPS)',F11:'Deposits, KYC, Lockers & Customer Service',F12:'RBI & SEBI Circulars + Current Affairs (Jun–Dec 2026)',F13:'Finance News Month by Month (Feb–Dec 2026)',F14:'Budget 2026-27 & Economic Survey 2025-26',F15:'2026 Scheme Updates, Current Values & Who Heads What',F16:'YouTube Class Questions: 2026 Circulars, PSL/KCC & Schemes',
+F9:'Companies Act 2013 & SEBI',F10:'Insurance & Pension (IRDAI, NPS, UPS)',F11:'Deposits, KYC, Lockers & Customer Service',F12:'RBI & SEBI Circulars + Current Affairs (Jun–Dec 2026)',F13:'Finance News Month by Month (Feb–Dec 2026)',F14:'Budget 2026-27 & Economic Survey 2025-26',F15:'2026 Scheme Updates, Current Values & Who Heads What',F16:'YouTube Class Questions: 2026 Circulars, PSL/KCC & Schemes',F17:"Examiner's Question Bank (news hooks Jul–Dec 2026)",
 C1:'Fundamentals, CPU & Number Systems',C2:'Memory & Storage',C3:'Input/Output Devices & Ports',C4:'Software & Operating Systems',
 C5:'MS Word, Excel, PowerPoint & Shortcuts',C6:'Networking, Internet & Email',C7:'Cyber Security',C8:'DBMS, Abbreviations & New Tech'};
 const MODS=[['F','Financial Awareness — 40 Qs × 1 mark'],['C','Computer Knowledge — 40 Qs × 0.5 mark']];
@@ -158,8 +158,8 @@ const PLAN=[
  {d:'2026-12-15',t:'Economy, Budget & 2026 news + cyber security. Read the circulars chapter (F12) and the Aug–Nov monthly news (F13)',ch:['F8','F12','F13','F14','F15','F16','C7']},
  {d:'2026-12-16',t:'DBMS & abbreviations. Then Mock 2 and fix wrong answers',ch:['C8'],mock:true},
  {d:'2026-12-17',t:'Read the YouTube-questions chapter (F16), then the high-yield notes: schemes, laws, deposits, credit',ch:['F16','F6','F3','F11','F5']},
- {d:'2026-12-18',t:'December current affairs + Mock 3. Revise circulars & monthly news (F12, F13)',ch:['F8','F12','F13','F14','F15','F16'],mock:true},
- {d:'2026-12-19',t:'Mock 4 in the morning, then mistakes only + cheat sheet. Sleep early',ch:[],mock:true,cheat:true},
+ {d:'2026-12-18',t:'December current affairs + Mock 3. Revise circulars & monthly news (F12, F13)',ch:['F17','F8','F12','F13','F14','F15','F16'],mock:true},
+ {d:'2026-12-19',t:'Examiner mock papers 1–3 (15 min each), then mistakes only + cheat sheet. Sleep early',ch:['F17'],mock:true,cheat:true},
  {d:'2026-12-20',t:'Exam day — cheat sheet only. Computer in ~10 min, then FA',ch:[],cheat:true}];
 
 let BANK=[], BYID={}, S=null, db=null, view='home', Q=null, NOTES=null;
@@ -261,10 +261,21 @@ function planHtml(){
 // mock
 function fmtLeft(ms){ms=Math.max(0,ms);const m=Math.floor(ms/60000),s=Math.floor(ms%60000/1000);return m+':'+String(s).padStart(2,'0')}
 function mockCardHtml(){
-  const m=S.mock; const last=(S.mocks||[]).slice(-4).reverse();
+  const m=S.mock; const last=(S.mocks||[]).filter(x=>!x.x).slice(-4).reverse();
   const body=m&&!m.done?`<p style="margin:0">Mock in progress — <b>${Object.keys(m.ans).length}/${m.ids.length}</b> answered, ${fmtLeft(m.end-Date.now())} left.</p><div class="row"><button class="primary" id="mockresume">Resume mock</button></div>`
    :`<p style="margin:0">40 Computer + 40 Financial Awareness · ${MOCK_MIN} minutes · exam marking: FA 1 mark, Computer 0.5, minus ¼ for each wrong answer · out of 60. Target: 42+.</p><div class="row"><button id="mock">Start a sectional mock</button></div>`;
   return `<section class="card"><h2>Sectional mock</h2>${body}${last.length?`<div class="list">${last.map(x=>`<div class="li"><span class="mono">${x.t.slice(5)}</span><span>FA ${x.f} · CK ${x.k}</span><b class="mono" style="margin-left:auto;color:${x.m>=42?'var(--good)':x.m>=33?'var(--gold)':'var(--bad)'}">${x.m}/60</b></div>`).join('')}</div>`:''}</section>`;
+}
+function xmockCardHtml(){
+  const done=(S.mocks||[]).filter(x=>x.x);
+  const btn=k=>{const last=done.filter(x=>x.x===k).slice(-1)[0];return `<button data-xmock="${k}">Paper ${k}${last?` · last ${last.m}/40`:''}</button>`};
+  return `<section class="card"><h2>Examiner mock papers</h2><p style="margin:0">40 Financial Awareness questions · 15 minutes · exam mix (schemes 9, laws 7, markets 6, payments 6, credit 5, RBI 4, news 3) · ¼ negative. Target: 28+.</p><div class="row">${[1,2,3].map(btn).join('')}</div></section>`;
+}
+function xmockStart(k){
+  if(S.mock&&!S.mock.done) return mockView();
+  const ids=shuffle(BANK.filter(q=>q.m===k)).map(q=>q.id);
+  S.mock={ids,ans:{},flag:{},i:0,start:Date.now(),end:Date.now()+15*60000,t:today(),done:false,x:k};
+  save(); mockView();
 }
 function mockStart(){
   const by={}; BANK.forEach(q=>(by[q.ch[0]]=by[q.ch[0]]||[]).push(q));
@@ -288,7 +299,7 @@ function mockView(){
   <div class="opts">${q.o.map((o,i)=>`<button class="opt ${m.ans[q.id]===i?'sel':''}" data-i="${i}" id="opt${i}"><span class="l">${L[i]}</span><span>${esc(o)}</span></button>`).join('')}</div>
   <div class="navrow"><button id="mp" ${m.i?'':'disabled'}>← Previous</button>${m.ans[q.id]!==undefined?'<button class="ghost" id="clr">Clear answer</button>':''}<button class="primary" id="mn">${m.i<m.ids.length-1?'Next →':'Review'}</button></div>
   </section>
-  <section class="card"><div class="row" style="justify-content:space-between"><h2>Question palette</h2><span class="note">${Object.keys(m.ans).length} answered · ${Object.values(m.flag).filter(Boolean).length} marked · 1–40 Computer, 41–80 FA</span></div>
+  <section class="card"><div class="row" style="justify-content:space-between"><h2>Question palette</h2><span class="note">${Object.keys(m.ans).length} answered · ${Object.values(m.flag).filter(Boolean).length} marked · ${m.x?'Examiner paper '+m.x+' · FA only':'1–40 Computer, 41–80 FA'}</span></div>
   <div class="grid">${m.ids.map((id,k)=>`<button data-go="${k}" class="${m.ans[id]!==undefined?'ans':''} ${m.flag[id]?'flag':''} ${k===m.i?'cur':''}" aria-label="Question ${k+1}">${k+1}</button>`).join('')}</div>
   <div class="row"><button class="primary" id="sub">Submit mock</button><button class="ghost" id="pause">Save &amp; exit (timer keeps running)</button></div><div id="confirm"></div></section>`;
   app.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{m.ans[q.id]=+b.dataset.i; save(); mockView()});
@@ -310,19 +321,19 @@ function mockSubmit(timeUp){
   const mk=k=>+(sec[k].c*MARK[k]-sec[k].w*MARK[k]/4).toFixed(2);
   const f=mk('F'), kk=mk('C'), tot=+(f+kk).toFixed(2);
   const wrong=res.filter(r=>!r.ok);
-  S.mocks=(S.mocks||[]).concat([{t:m.t,m:tot,f,k:kk,wrong:wrong.map(r=>r.id)}]).slice(-30);
+  S.mocks=(S.mocks||[]).concat([m.x?{t:m.t,m:f,f,k:0,x:m.x,wrong:wrong.map(r=>r.id)}:{t:m.t,m:tot,f,k:kk,wrong:wrong.map(r=>r.id)}]).slice(-30);
   S.sessions.push({t:today(),m:'mock',n:m.ids.length,c:sec.F.c+sec.C.c,wrong:wrong.map(r=>r.id)});
   S.mock=null; save();
   const byC={}; res.forEach(r=>{const k=BYID[r.id].ch; byC[k]=byC[k]||[0,0]; byC[k][1]++; if(r.ok) byC[k][0]++});
   const weak=Object.entries(byC).filter(([k,[a,b]])=>b>=2&&a/b<0.6).sort((x,y)=>x[1][0]/x[1][1]-y[1][0]/y[1][1]).slice(0,6);
   view='result'; window.scrollTo(0,0);
-  const verdict=tot>=42?'Strong — this is a safe score for these two sections.':tot>=33?'Decent, but cut wrong answers: each one costs a quarter mark.':'Below target. Re-read the notes for the chapters below before the next mock.';
-  $('#app').innerHTML=hdr()+`<section class="card today"><div class="eyebrow">Mock result${timeUp?' · time up, auto-submitted':''}</div>
-  <div class="row" style="align-items:baseline"><span class="result-big mono">${tot}</span><span class="muted">out of 60 · target 42+</span></div>
+  const X=m.x; const verdict=X?(f>=28?'Strong — 28+ in FA is a safe score.':f>=22?'Decent, but cut wrong answers: each one costs a quarter mark.':'Below target. Re-read the F17 hook table and the chapters below.'):tot>=42?'Strong — this is a safe score for these two sections.':tot>=33?'Decent, but cut wrong answers: each one costs a quarter mark.':'Below target. Re-read the notes for the chapters below before the next mock.';
+  $('#app').innerHTML=hdr()+`<section class="card today"><div class="eyebrow">${X?'Examiner paper '+X+' result':'Mock result'}${timeUp?' · time up, auto-submitted':''}</div>
+  <div class="row" style="align-items:baseline"><span class="result-big mono">${X?f:tot}</span><span class="muted">${X?'out of 40 · target 28+':'out of 60 · target 42+'}</span></div>
   <p style="margin:0">${verdict}</p>
   <div class="list">
    <div class="li"><span>Financial Awareness</span><span class="note">${sec.F.c} right · ${sec.F.w} wrong · ${sec.F.n-sec.F.c-sec.F.w} skipped</span><b class="mono" style="margin-left:auto">${f}/40</b></div>
-   <div class="li"><span>Computer Knowledge</span><span class="note">${sec.C.c} right · ${sec.C.w} wrong · ${sec.C.n-sec.C.c-sec.C.w} skipped</span><b class="mono" style="margin-left:auto">${kk}/20</b></div></div>
+   ${X?'':`<div class="li"><span>Computer Knowledge</span><span class="note">${sec.C.c} right · ${sec.C.w} wrong · ${sec.C.n-sec.C.c-sec.C.w} skipped</span><b class="mono" style="margin-left:auto">${kk}/20</b></div>`}</div>
   ${weak.length?`<div><div class="eyebrow" style="margin-bottom:4px">Chapters to revise</div><div class="list">${weak.map(([k,[a,b]])=>`<div class="li g"><span class="code">${k}</span><span>${esc(CH[k])}</span><b class="mono" style="margin-left:auto;color:var(--bad)">${a}/${b}</b><button data-notes="${k}" class="small" style="padding:4px 9px;min-height:34px">Notes</button></div>`).join('')}</div></div>`:''}
   <div class="row"><button class="primary" id="home">Back to home</button></div></section>
   <section class="card"><h2>Review wrong & skipped</h2><div class="list">${wrong.map(r=>{const q=BYID[r.id];return `<details><summary class="small">${esc(q.ch)} · ${r.pick===undefined?'skipped':'you chose '+L[r.pick]} · answer ${L[q.a]} — ${esc(q.s.split('\n')[0].slice(0,90))}${q.s.length>90?'…':''}</summary><div class="exp bad" style="margin-top:6px"><div class="stem small">${esc(q.s)}</div><div class="small">${q.o.map((o,i)=>`<div style="margin-bottom:4px;${i===q.a?'color:var(--good);font-weight:700':''}">${L[i]}. ${esc(o)}${q.e&&q.e[i]?`<span class="oe" style="font-weight:400">${esc(q.e[i])}</span>`:''}</div>`).join('')}</div>${q.w?`<p><b>Why:</b> ${esc(q.w)}</p>`:''}${q.r?`<p class="rem">Remember: ${esc(q.r)}</p>`:''}</div></details>`}).join('')||'<p class="muted">All correct.</p>'}</div></section>`;
@@ -384,6 +395,7 @@ function render(){
   </section>
   ${planHtml()}
   ${mockCardHtml()}
+  ${xmockCardHtml()}
   ${analysisHtml()}
   <section class="card"><div class="row" style="justify-content:space-between"><h2>Chapters</h2><span class="note">Notes → practise all questions → mark studied</span></div>
   <div class="note">Bar: <span style="color:var(--good)">■</span> solid (right 3+ times) · <span style="color:var(--gold)">■</span> learning · <span style="color:var(--bad)">■</span> wrong last time. Gold tag = asked in a past paper.</div>
@@ -394,6 +406,7 @@ function render(){
   app.querySelectorAll('[data-st]').forEach(b=>b.onclick=()=>{const c=b.dataset.st; const i=S.studied.indexOf(c); if(i<0) S.studied.push(c); else S.studied.splice(i,1); save(); render()});
   app.querySelectorAll('[data-topic]').forEach(b=>b.onclick=()=>start('topic',buildTopic(b.dataset.topic),b.dataset.topic));
   app.querySelectorAll('[data-notes]').forEach(b=>b.onclick=()=>notesView(b.dataset.notes));
+  app.querySelectorAll('[data-xmock]').forEach(b=>b.onclick=()=>xmockStart(+b.dataset.xmock));
   app.querySelectorAll('[data-mockgo]').forEach(b=>b.onclick=()=>{if(S.mock) mockView(); else mockStart()});
   app.querySelectorAll('[data-plan]').forEach(b=>b.onchange=()=>{S.plan[b.dataset.plan]=b.checked; save(); render()});
   on2('mock',mockStart); on2('mockresume',mockView);
